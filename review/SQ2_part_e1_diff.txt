@@ -1,0 +1,63 @@
+--- /workspace/SQ2_review/SQ2_part_cd_input/certify_bound.py	2026-12-22 20:07:42.000000000 -0500
++++ /workspace/SQ2_review/SQ2_part_e_input/certify_bound_v2.py	2026-12-23 17:28:24.000000000 -0500
+@@ -1,20 +1,23 @@
+-"""certify_bound.py -- interval-arithmetic certificate for single cases of the loop bound.  Needs python-flint (Arb).
+-   python certify_bound.py                          the nine cases
+-   python certify_bound.py c beta m delta p0 p1 p2  one case (decimal strings, taken as exact numbers)
++"""certify_bound_v2.py -- interval-arithmetic certificate for single cases of the loop bound.  Needs python-flint (Arb).
++   python certify_bound_v2.py                          the nine cases
++   python certify_bound_v2.py c beta m delta p0 p1 p2  one case (plain decimal numbers, taken as exact)
+ Loop z(t) = exp(p0 + p1 cos 2t + p2 cos 4t) e^{it}: |z| > 0 with argument t, so it is simple, goes round 0 and has both symmetries.
+ PROVED BY THE RUN, up to the correctness of Arb, python-flint and this file: H1-H6; an enclosure of S = I0+I2+I4; an upper bound of B.
+ TAKEN FROM THE WRITTEN PROOF: |Theta - S| <= B.
+ Method.  By symmetry only 0 <= t <= pi/2 is needed.  Q and g^2 have the two symmetries, so y0(-z) = -y0(z) once H2 holds, and
+ y0(conj z) = -conj y0(z) because Q(x+) < 0 is checked directly (no use of H4).  The quarter is cut into pieces.  On each piece a
+ function f of t is enclosed by its Taylor polynomial at the midpoint plus f_n(whole piece) w^n, where f_n is the n-th Taylor
+-coefficient evaluated on an interval containing the piece.  A piece on which any test fails is halved; nothing is ever sampled."""
+-import sys, time
++coefficient evaluated on an interval containing the piece.  A piece on which any test fails is halved; nothing is ever sampled.
++VERSION 2 differs from certify_bound.py in four places marked [v2], all asked for by the independent review.  No formula changed."""
++import re, sys, time
+ from flint import arb, acb, arb_series, acb_series, fmpq, ctx
+ N0, ORD, SUB, DEPTH = 64, 14, 8, 14                 # first pieces, Taylor order n, sub-pieces for sign and J, most halvings
+ ctx.prec = 160
+ class Fail(Exception): pass
+ def exact(s):
+-    s = str(s); neg = s.startswith('-'); s = s.lstrip('+-'); a, _, b = s.partition('.'); q = fmpq(int((a or '0')+b), 10**len(b)); return -q if neg else q
++    s = str(s)
++    if not re.fullmatch(r'[+-]?([0-9]+[.]?[0-9]*|[.][0-9]+)', s): raise ValueError('not a plain decimal number: %r' % s)   # [v2]
++    neg = s.startswith('-'); s = s.lstrip('+-'); a, _, b = s.partition('.'); q = fmpq(int((a or '0')+b), 10**len(b)); return -q if neg else q
+ def ball(a, b): return arb(a).union(arb(b))
+ def coef(f, k): return f[k]
+ def point(x): return acb(x.real.mid(), x.imag.mid())
+@@ -22,7 +25,9 @@
+ class Loop:
+     def __init__(s, c, b, m, d, p0, p1, p2):
+         s.name = 'c=%s beta=%s m=%s delta=%s loop=(%s, %s, %s)' % (c, b, m, d, p0, p1, p2)
+-        s.c, s.b, s.m, s.d, s.p0, s.p1, s.p2 = [arb(exact(x)) for x in (c, b, m, d, p0, p1, p2)]
++        q = [exact(x) for x in (c, b, m, d, p0, p1, p2)]
++        if not (q[0] > 0 and q[1] > 0 and q[2] > 0 and q[3] >= 0): raise ValueError('need c > 0, beta > 0, m > 0 and delta >= 0')   # [v2]
++        s.c, s.b, s.m, s.d, s.p0, s.p1, s.p2 = [arb(x) for x in q]
+     def surface(s, T, n):
+         """Taylor series in t at T (a number or an interval) of z', r, g^2, Q"""
+         ctx.cap = n; t = acb_series([acb(T), 1], n); I = acb(0, 1)
+@@ -96,7 +101,9 @@
+         e0, e1 = P['ends']
+         if a == 0:                                                                             # the crossing x+: all real there
+             if not e0['Q'].real < 0: out.update(ok=False, why='Q(x+) not negative'); return out
+-            sgn_g = 1 if e0['g'].real > 0 else -1; sgn_y = 1 if e0['y0'].imag > 0 else -1
++            rg, iy = e0['g'].real, e0['y0'].imag
++            if not ((rg > 0 or rg < 0) and (iy > 0 or iy < 0)): out.update(ok=False, why='branch at x+ undecided'); return out   # [v2]
++            sgn_g = 1 if rg > 0 else -1; sgn_y = 1 if iy > 0 else -1
+             br = [(point(e0['g2']), point(e0['g2']).sqrt()), (point(e0['Q']), point(e0['Q']).sqrt())]; W = L.wkb(L.surface(arb(0), M), br); R = (W['E'][0]/W['y0'][0]).real; out['R'] = R
+             if not R > 0: out.update(ok=False, why='H6 fails or is undecided'); return out
+         else:
+@@ -115,7 +122,7 @@
+         out.update(ok=False, why='H4 not proved: signs of h do not change exactly once'); return out
+     s1 = -sg[0]; J2 = 2*sum((P['J'] for P in done[:z[-1]+1]), arb(0)); J1 = 2*sum((P['J'] for P in done[z[0]:]), arb(0)); J1, J2 = arb(J1.upper()), arb(J2.upper())
+     fl = lambda q: H*arb(q); out['t1'] = ball(fl(done[z[0]]['a']), fl(done[z[-1]]['b']))
+-    out.update(J1=J1, J2=J2, minE=min((P['minE'] for P in done), key=lambda x: float(x)), stats=stats, sigma1=s1, S=2*s1*K)
++    out.update(J1=J1, J2=J2, minE=min(P['minE'] for P in done), stats=stats, sigma1=s1, S=2*s1*K)   # [v2] abs_lower() is an exact number, so min compares exactly
+     if not (J1 < arb(3).log() and J2 < arb(3).log()): out.update(ok=False, why='H5 not proved: J1 <= %s, J2 <= %s' % (J1.str(6), J2.str(6))); return out
+     B = -(1-(J1.exp()-1)/2).log()-(1-(J2.exp()-1)/2).log(); out['B'] = arb(B.upper()); out['ok'] = True
+     S = out['S']; out['Theta'] = (S-out['B']).lower().union((S+out['B']).upper()); return out

@@ -1,0 +1,13 @@
+c=0.5 m=80 delta=-0.5: H1-H6 hold  I0 0.0  I0+I2+I4 -0.0153272231615  Theta -0.015327550823  true error 3.27662e-7  bound 9.6872e-5  ratio 295.6  HOLDS
+c=0.5 m=80 delta=-1: H1-H6 hold  I0 -0.00981342837  I0+I2+I4 -0.0251430879047  Theta -0.0251434164044  true error 3.285e-7  bound 9.73759e-5  ratio 296.4  HOLDS
+c=0.5 m=80 delta=-10: H1-H6 hold  I0 -0.18625062  I0+I2+I4 -0.201624369549  Theta -0.201624713461  true error 3.43911e-7  bound 0.000106935  ratio 310.9  HOLDS
+c=0.5 m=80 delta=-60: H1-H6 hold  I0 -1.15947508  I0+I2+I4 -1.17510191601  Theta -1.17510235774  true error 4.41729e-7  bound 0.000180765  ratio 409.2  HOLDS
+c=0.5 m=80 delta=-160: H1-H6 hold  I0 -3.0713905  I0+I2+I4 -3.08756544693  Theta -3.08756616255  true error 7.15622e-7  bound 0.000518941  ratio 725.2  HOLDS
+c=0.5 m=40 delta=-20: H1-H6 hold  I0 -0.75750347  I0+I2+I4 -0.788856160474  Theta -0.788870504905  true error 1.43444e-5  bound 0.00697244  ratio 486.1  HOLDS
+c=1 m=80 delta=-1: H1-H6 hold  I0 0.0  I0+I2+I4 -0.0199069158658  Theta -0.0199111180775  true error 4.20221e-6  bound 0.00123457  ratio 293.8  HOLDS
+c=1 m=80 delta=-100: H1-H6 hold  I0 -1.35852938  I0+I2+I4 -1.37961024855  Theta -1.37961788751  true error 7.63896e-6  bound 0.00420473  ratio 550.4  HOLDS
+c=1 m=80 delta=-250: H1-H6 hold  I0 -3.36074025  I0+I2+I4 -3.38382873641  Theta -3.38384685255  true error 1.81161e-5  bound 0.0302376  ratio 1669.0  HOLDS
+c=0.5 m=80 delta=-50: H1-H6 hold  I0 -0.965768729  I0+I2+I4 -0.981343840088  Theta -0.981344260481  true error 4.20394e-7  bound 0.000162696  ratio 387.0  HOLDS
+c=0.5 m=40 delta=-3: H1-H6 hold  I0 -0.0979174768  I0+I2+I4 -0.128588815824  Theta -0.12859914686  true error 1.0331e-5  bound 0.00344929  ratio 333.9  HOLDS
+c=0.3 m=40 delta=-5: H1-H6 hold  I0 -0.237322973  I0+I2+I4 -0.267156815537  Theta -0.267159957584  true error 3.14205e-6  bound 0.00483834  ratio 1540.0  HOLDS
+the bound holds in 12 of 12 settings; bound/true error from 293.8 to 1669.0

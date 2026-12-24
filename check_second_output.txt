@@ -1,0 +1,10 @@
+c=0.5 m=20 delta=0: CERTIFIED  S in [-0.021183368 +/- 5.01e-10]  overlaps ours: True  B <= 0.1234670 (ours 0.11967717)
+c=0.5 m=40 delta=0: CERTIFIED  S in [-0.010943909 +/- 8.51e-10]  overlaps ours: True  B <= 0.003998915 (ours 0.0030623426)
+c=0.5 m=80 delta=0: CERTIFIED  S in [-0.0055101616 +/- 8.54e-11]  overlaps ours: True  B <= 0.0001097264 (ours 9.6669315e-5)
+c=0.5 m=160 delta=0: CERTIFIED  S in [-0.002759658 +/- 4.60e-10]  overlaps ours: True  B <= 1.093852e-5 (ours 3.0364027e-6)
+c=1 m=40 delta=0: CERTIFIED  S in [-0.01166855 +/- 5.87e-9]  overlaps ours: True  B <= 0.04534831 (ours 0.043867786)
+c=1 m=80 delta=0: CERTIFIED  S in [-0.006018712 +/- 3.25e-10]  overlaps ours: True  B <= 0.001246629 (ours 0.0012222865)
+c=1 m=160 delta=0: CERTIFIED  S in [-0.003030330 +/- 5.70e-10]  overlaps ours: True  B <= 5.431467e-5 (ours 3.8293134e-5)
+c=0.5 m=80 delta=152.8: CERTIFIED  S in [3.0522739328 +/- 8.02e-11]  overlaps ours: True  B <= 4.608393e-5 (ours 3.1939125e-5)
+c=1 m=80 delta=216.1: CERTIFIED  S in [3.069991798 +/- 2.35e-10]  overlaps ours: True  B <= 0.0004571389 (ours 0.00044018011)
+both programs certify 9 of 9 cases, with overlapping ranges

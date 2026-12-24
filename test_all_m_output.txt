@@ -1,0 +1,16 @@
+1  scaled against unscaled formulas, 15 Taylor coefficients at 80 random points, half of them on random surfaces: agree to 20 digits
+2  Taylor boxes on 1/(1-x): right
+2  boxes for random ranges and pieces contain the unscaled values: yes, 480 of 480
+3  m^5 J1 and m^5 J2 at 36 random real m: largest value/bound 0.9685; for J1 never below 0.942 with eight ranges, 0.738 with one: True
+4  c=0.5 m=23.71: true error 0.0001173, certified bound 0.04801, ratio 409: True
+4  c=0.5 m=61.3: true error 1.214e-06, certified bound 0.0003806, ratio 313: True
+4  c=0.5 m=333.3: true error 2.677e-10, certified bound 8.035e-08, ratio 300: True
+4  c=1 m=43.19: true error 7.9e-05, certified bound 0.03017, ratio 382: True
+4  c=1 m=97.7: true error 1.577e-06, certified bound 0.0004692, ratio 298: True
+5  planted mistakes caught: 15 of 15
+6  refused: c=1 beta=1 delta=0 loop=(-0.672, 0.670, -0.011), every real m from 20 to 21 NOT PROVED: H5 not proved: J1 <= [4.84859 +/- 4.00e-6], J2 <= [0.00288450 +/- 1.35e-9]
+6  refused: c=0.5 beta=1 delta=0 loop=(-0.85, 0.30, 0.45), every real m from 80 to 90 NOT PROVED: H4 not proved: signs of h do not change exactly once
+6  refused: c=0.5 beta=1 delta=0 loop=(-4, 0, 0), every real m from 20 to 21 NOT PROVED: Q(x+) not negative
+6  refused: c=0.5 beta=1 delta=0 loop=(0.3, 0.3, 0), every real m from 40 to 50 NOT PROVED: H1/H2: windings ['[-2.0000 +/- 3e-9]', '[6.0000 +/- 3e-9]', '[2.0000 +/- 3e-9]']
+6  settings outside the theorem refused: 5 of 5
+ALL TESTS PASSED

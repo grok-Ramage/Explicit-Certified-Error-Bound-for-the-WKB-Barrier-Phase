@@ -1,0 +1,20 @@
+=== D3-A7: Scan real axis x > x0 for E/y0 < 0 on B5 surface ===
+x0 = [0.12452857255820881500 +/- 4.48e-21]
+Sign-change brackets of Q(x) on [0.13, 3.0]: [(1.2850000000000001, 1.29)]
+Sign-change brackets of R(x)=E/y0 on [0.13, 3.0]: [(0.325, 0.33), (0.9400000000000001, 0.9450000000000001)]
+  Root of E/y0 = 0 in [0.325, 0.330]: [0.32696615760327648598 +/- 2.10e-21]
+    sign left: -, sign right: +
+  Root of E/y0 = 0 in [0.940, 0.945]: [0.94359986283836632576 +/- 3.86e-21]
+    sign left: +, sign right: -
+  Root of Q = 0 in [1.285, 1.290]: [1.2888973818336397149 +/- 3.13e-20]
+
+=== D3-B5: Exact analytical limit of c_right as eps -> 0+ ===
+ystar = [0.1467562475444543664862567 +/- 1.40e-26]
+r(i*ystar)    = [0.93107525485867188636 +/- 1.23e-22]
+r_zz(i*ystar) = [8.5216543868085778530 +/- 3.78e-20]
+alpha=(g^2)'  = [17.043308773617155706 +/- 7.55e-20]j
+A = lim w^2 Q = [-0.015754379831309323476 +/- 4.25e-22]
+Exact lim_{eps->0+} eps^(5/2) d(Re xi)/d(eps) = [4.628997322186923832549247 +/- 2.29e-25]
+Exact lim_{eps->0+} eps^(3/2) Re xi(1-eps)    = [-3.085998214791282555032831 +/- 1.82e-25]
+Previous SQ2_REPORT.md value                  = -3.08468245311
+Difference (exact - previous)                 = [-0.001315761681 +/- 2.83e-13]

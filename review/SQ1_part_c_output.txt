@@ -1,0 +1,1412 @@
+SQ1 Part C starting | Python 3.13.5 | mpmath 1.3.0 | numpy 2.5.5
+Workers: 8 | Seed: 20261222
+[Random] tries=64, valid=2, fails={'H1': 36, 'H4': 21, 'H5': 4, 'H2': 1}, elapsed=16.8s
+[Random] tries=128, valid=6, fails={'H1': 86, 'H4': 29, 'H5': 5, 'H2': 2}, elapsed=40.2s
+[Random] tries=192, valid=12, fails={'H1': 131, 'H4': 40, 'H5': 6, 'H2': 3}, elapsed=65.3s
+[Random] tries=256, valid=13, fails={'H1': 178, 'H4': 53, 'H5': 9, 'H2': 3}, elapsed=77.4s
+[Random] tries=320, valid=15, fails={'H1': 221, 'H4': 68, 'H5': 11, 'H2': 5}, elapsed=97.7s
+[Random] tries=384, valid=18, fails={'H1': 265, 'H4': 81, 'H5': 12, 'H2': 8}, elapsed=125.0s
+[Random] tries=448, valid=20, fails={'H1': 313, 'H4': 92, 'H5': 14, 'H2': 9}, elapsed=140.3s
+[Random] tries=512, valid=24, fails={'H1': 359, 'H4': 103, 'H5': 17, 'H2': 9}, elapsed=154.5s
+[Random] tries=576, valid=28, fails={'H1': 407, 'H4': 111, 'H5': 20, 'H2': 10}, elapsed=174.9s
+[Random] tries=640, valid=30, fails={'H1': 454, 'H4': 125, 'H5': 20, 'H2': 11}, elapsed=192.3s
+[Random] tries=704, valid=32, fails={'H1': 500, 'H4': 140, 'H5': 21, 'H2': 11}, elapsed=211.7s
+[Random] tries=768, valid=36, fails={'H1': 543, 'H4': 155, 'H5': 22, 'H2': 12}, elapsed=261.7s
+[Random] tries=832, valid=39, fails={'H1': 588, 'H4': 169, 'H5': 24, 'H2': 12}, elapsed=277.2s
+[Random] tries=896, valid=42, fails={'H1': 631, 'H4': 184, 'H5': 26, 'H2': 13}, elapsed=293.8s
+[Random] tries=960, valid=44, fails={'H1': 669, 'H4': 207, 'H5': 26, 'H2': 14}, elapsed=319.7s
+[Random] tries=1024, valid=49, fails={'H1': 714, 'H4': 218, 'H5': 28, 'H2': 15}, elapsed=334.4s
+[Random] tries=1088, valid=52, fails={'H1': 758, 'H4': 233, 'H5': 29, 'H2': 16}, elapsed=351.7s
+[Random] tries=1152, valid=52, fails={'H1': 800, 'H4': 252, 'H5': 32, 'H2': 16}, elapsed=351.8s
+[Random] tries=1216, valid=59, fails={'H1': 836, 'H4': 272, 'H5': 33, 'H2': 16}, elapsed=367.6s
+[Random] tries=1280, valid=64, fails={'H1': 875, 'H4': 289, 'H5': 36, 'H2': 16}, elapsed=387.0s
+[Random] tries=1344, valid=64, fails={'H1': 931, 'H4': 296, 'H5': 37, 'H2': 16}, elapsed=387.0s
+[Random] tries=1408, valid=66, fails={'H1': 973, 'H4': 312, 'H5': 41, 'H2': 16}, elapsed=402.9s
+[Random] tries=1472, valid=67, fails={'H1': 1020, 'H4': 324, 'H5': 44, 'H2': 17}, elapsed=416.6s
+[Random] tries=1536, valid=69, fails={'H1': 1066, 'H4': 338, 'H5': 46, 'H2': 17}, elapsed=432.1s
+[Random] tries=1600, valid=73, fails={'H1': 1117, 'H4': 347, 'H5': 46, 'H2': 17}, elapsed=446.1s
+[Random] tries=1664, valid=78, fails={'H1': 1152, 'H4': 367, 'H5': 49, 'H2': 18}, elapsed=467.5s
+[Random] tries=1728, valid=78, fails={'H1': 1193, 'H4': 386, 'H5': 53, 'H2': 18}, elapsed=467.6s
+[Random] tries=1792, valid=82, fails={'H1': 1237, 'H4': 400, 'H5': 55, 'H2': 18}, elapsed=488.0s
+[Random] tries=1856, valid=82, fails={'H1': 1280, 'H4': 417, 'H5': 58, 'H2': 19}, elapsed=488.1s
+[Random] tries=1920, valid=85, fails={'H1': 1322, 'H4': 429, 'H5': 64, 'H2': 20}, elapsed=506.0s
+[Random] tries=1984, valid=87, fails={'H1': 1367, 'H4': 445, 'H5': 64, 'H2': 21}, elapsed=523.1s
+[Random] tries=2048, valid=90, fails={'H1': 1411, 'H4': 461, 'H5': 64, 'H2': 22}, elapsed=536.7s
+[Random] tries=2112, valid=95, fails={'H1': 1454, 'H4': 473, 'H5': 68, 'H2': 22}, elapsed=558.7s
+[Random] tries=2176, valid=98, fails={'H1': 1502, 'H4': 485, 'H5': 68, 'H2': 23}, elapsed=572.2s
+[Random] tries=2240, valid=100, fails={'H1': 1548, 'H4': 497, 'H5': 71, 'H2': 24}, elapsed=588.2s
+[Random] tries=2304, valid=104, fails={'H1': 1588, 'H4': 514, 'H5': 74, 'H2': 24}, elapsed=607.4s
+[Random] tries=2368, valid=107, fails={'H1': 1630, 'H4': 531, 'H5': 76, 'H2': 24}, elapsed=622.2s
+[Random] tries=2432, valid=108, fails={'H1': 1676, 'H4': 543, 'H5': 79, 'H2': 26}, elapsed=640.5s
+[Random] tries=2496, valid=111, fails={'H1': 1718, 'H4': 559, 'H5': 81, 'H2': 27}, elapsed=662.3s
+[Random] tries=2560, valid=114, fails={'H1': 1757, 'H4': 574, 'H5': 87, 'H2': 28}, elapsed=676.3s
+[Random] tries=2624, valid=118, fails={'H1': 1801, 'H4': 586, 'H5': 90, 'H2': 29}, elapsed=692.7s
+[Random] tries=2688, valid=125, fails={'H1': 1840, 'H4': 598, 'H5': 94, 'H2': 31}, elapsed=718.2s
+[Random] tries=2752, valid=129, fails={'H1': 1884, 'H4': 614, 'H5': 94, 'H2': 31}, elapsed=741.1s
+[Random] tries=2816, valid=133, fails={'H1': 1922, 'H4': 633, 'H5': 97, 'H2': 31}, elapsed=761.2s
+[Random] tries=2880, valid=137, fails={'H1': 1963, 'H4': 647, 'H5': 102, 'H2': 31}, elapsed=776.1s
+[Random] tries=2944, valid=140, fails={'H1': 2004, 'H4': 664, 'H5': 104, 'H2': 32}, elapsed=791.0s
+[Random] tries=3008, valid=143, fails={'H1': 2045, 'H4': 680, 'H5': 106, 'H2': 34}, elapsed=810.1s
+[Random] tries=3072, valid=148, fails={'H1': 2076, 'H4': 705, 'H5': 108, 'H2': 35}, elapsed=831.5s
+[Random] tries=3136, valid=150, fails={'H1': 2119, 'H4': 718, 'H5': 111, 'H2': 38}, elapsed=842.9s
+[Random] tries=3200, valid=152, fails={'H1': 2163, 'H4': 732, 'H5': 114, 'H2': 39}, elapsed=863.8s
+[Random] tries=3264, valid=154, fails={'H1': 2204, 'H4': 746, 'H5': 119, 'H2': 41}, elapsed=874.8s
+[Random] tries=3328, valid=159, fails={'H1': 2246, 'H4': 758, 'H5': 123, 'H2': 42}, elapsed=893.9s
+[Random] tries=3392, valid=162, fails={'H1': 2290, 'H4': 770, 'H5': 126, 'H2': 44}, elapsed=914.5s
+[Random] tries=3456, valid=165, fails={'H1': 2330, 'H4': 787, 'H5': 130, 'H2': 44}, elapsed=934.2s
+[Random] tries=3520, valid=168, fails={'H1': 2370, 'H4': 805, 'H5': 132, 'H2': 45}, elapsed=950.9s
+[Random] tries=3584, valid=170, fails={'H1': 2418, 'H4': 815, 'H5': 135, 'H2': 46}, elapsed=981.6s
+[Random] tries=3648, valid=172, fails={'H1': 2461, 'H4': 830, 'H5': 136, 'H2': 49}, elapsed=995.9s
+[Random] tries=3712, valid=175, fails={'H1': 2508, 'H4': 842, 'H5': 138, 'H2': 49}, elapsed=1014.3s
+[Random] tries=3776, valid=177, fails={'H1': 2552, 'H4': 857, 'H5': 140, 'H2': 50}, elapsed=1033.5s
+[Random] tries=3840, valid=180, fails={'H1': 2601, 'H4': 869, 'H5': 140, 'H2': 50}, elapsed=1052.7s
+[Random] tries=3904, valid=186, fails={'H1': 2645, 'H4': 882, 'H5': 141, 'H2': 50}, elapsed=1077.5s
+[Random] tries=3968, valid=189, fails={'H1': 2685, 'H4': 897, 'H5': 145, 'H2': 52}, elapsed=1092.8s
+[Random] tries=4032, valid=191, fails={'H1': 2732, 'H4': 910, 'H5': 147, 'H2': 52}, elapsed=1106.6s
+[Random] tries=4096, valid=192, fails={'H1': 2779, 'H4': 923, 'H5': 149, 'H2': 53}, elapsed=1125.5s
+[Random] tries=4160, valid=196, fails={'H1': 2821, 'H4': 937, 'H5': 153, 'H2': 53}, elapsed=1145.2s
+[Random] tries=4224, valid=199, fails={'H1': 2865, 'H4': 952, 'H5': 155, 'H2': 53}, elapsed=1156.9s
+[Random] tries=4288, valid=201, fails={'H1': 2905, 'H4': 968, 'H5': 161, 'H2': 53}, elapsed=1173.6s
+[Random] tries=4352, valid=209, fails={'H1': 2944, 'H4': 979, 'H5': 164, 'H2': 56}, elapsed=1191.0s
+[Random] tries=4416, valid=213, fails={'H1': 2993, 'H4': 987, 'H5': 167, 'H2': 56}, elapsed=1206.3s
+[Random] tries=4480, valid=214, fails={'H1': 3028, 'H4': 1006, 'H5': 174, 'H2': 58}, elapsed=1223.1s
+[Random] tries=4544, valid=216, fails={'H1': 3069, 'H4': 1025, 'H5': 175, 'H2': 59}, elapsed=1249.2s
+[Random] tries=4608, valid=218, fails={'H1': 3118, 'H4': 1035, 'H5': 177, 'H2': 60}, elapsed=1266.6s
+[Random] tries=4672, valid=220, fails={'H1': 3155, 'H4': 1055, 'H5': 181, 'H2': 61}, elapsed=1286.0s
+[Random] tries=4736, valid=225, fails={'H1': 3201, 'H4': 1066, 'H5': 183, 'H2': 61}, elapsed=1305.2s
+[Random] tries=4800, valid=231, fails={'H1': 3245, 'H4': 1077, 'H5': 184, 'H2': 63}, elapsed=1332.0s
+[Random] tries=4864, valid=233, fails={'H1': 3291, 'H4': 1092, 'H5': 185, 'H2': 63}, elapsed=1343.6s
+[Random] tries=4928, valid=238, fails={'H1': 3330, 'H4': 1109, 'H5': 188, 'H2': 63}, elapsed=1362.6s
+[Random] tries=4992, valid=241, fails={'H1': 3379, 'H4': 1120, 'H5': 189, 'H2': 63}, elapsed=1382.9s
+[Random] tries=5056, valid=244, fails={'H1': 3422, 'H4': 1132, 'H5': 191, 'H2': 67}, elapsed=1398.6s
+[Random] tries=5120, valid=246, fails={'H1': 3463, 'H4': 1149, 'H5': 195, 'H2': 67}, elapsed=1420.7s
+[Random] tries=5184, valid=248, fails={'H1': 3504, 'H4': 1168, 'H5': 196, 'H2': 68}, elapsed=1436.4s
+[Random] tries=5248, valid=250, fails={'H1': 3549, 'H4': 1181, 'H5': 199, 'H2': 69}, elapsed=1453.1s
+[Random] tries=5312, valid=256, fails={'H1': 3585, 'H4': 1201, 'H5': 201, 'H2': 69}, elapsed=1470.3s
+[Random] tries=5376, valid=260, fails={'H1': 3635, 'H4': 1210, 'H5': 201, 'H2': 70}, elapsed=1484.9s
+[Random] tries=5440, valid=263, fails={'H1': 3683, 'H4': 1220, 'H5': 203, 'H2': 71}, elapsed=1518.2s
+[Random] tries=5504, valid=265, fails={'H1': 3730, 'H4': 1235, 'H5': 203, 'H2': 71}, elapsed=1539.9s
+[Random] tries=5568, valid=267, fails={'H1': 3779, 'H4': 1247, 'H5': 204, 'H2': 71}, elapsed=1565.7s
+[Random] tries=5632, valid=273, fails={'H1': 3826, 'H4': 1257, 'H5': 204, 'H2': 72}, elapsed=1595.0s
+[Random] tries=5696, valid=273, fails={'H1': 3867, 'H4': 1277, 'H5': 206, 'H2': 73}, elapsed=1595.1s
+[Random] tries=5760, valid=275, fails={'H1': 3914, 'H4': 1290, 'H5': 208, 'H2': 73}, elapsed=1610.9s
+[Random] tries=5824, valid=277, fails={'H1': 3962, 'H4': 1304, 'H5': 208, 'H2': 73}, elapsed=1629.1s
+[Random] tries=5888, valid=283, fails={'H1': 4000, 'H4': 1321, 'H5': 211, 'H2': 73}, elapsed=1651.5s
+[Random] tries=5952, valid=286, fails={'H1': 4049, 'H4': 1329, 'H5': 213, 'H2': 75}, elapsed=1666.4s
+[Random] tries=6016, valid=289, fails={'H1': 4090, 'H4': 1347, 'H5': 215, 'H2': 75}, elapsed=1685.0s
+[Random] tries=6080, valid=293, fails={'H1': 4133, 'H4': 1362, 'H5': 216, 'H2': 76}, elapsed=1700.6s
+[Random] tries=6144, valid=293, fails={'H1': 4172, 'H4': 1382, 'H5': 220, 'H2': 77}, elapsed=1700.6s
+[Random] tries=6208, valid=295, fails={'H1': 4217, 'H4': 1395, 'H5': 223, 'H2': 78}, elapsed=1714.5s
+[Random] tries=6272, valid=299, fails={'H1': 4264, 'H4': 1406, 'H5': 224, 'H2': 79}, elapsed=1743.1s
+[Random] tries=6336, valid=299, fails={'H1': 4307, 'H4': 1424, 'H5': 226, 'H2': 80}, elapsed=1743.1s
+[Random] tries=6400, valid=303, fails={'H1': 4352, 'H4': 1436, 'H5': 228, 'H2': 81}, elapsed=1759.2s
+[Random] tries=6464, valid=305, fails={'H1': 4393, 'H4': 1453, 'H5': 231, 'H2': 82}, elapsed=1777.0s
+[Random] tries=6528, valid=308, fails={'H1': 4435, 'H4': 1467, 'H5': 234, 'H2': 84}, elapsed=1796.7s
+[Random] tries=6592, valid=310, fails={'H1': 4481, 'H4': 1479, 'H5': 238, 'H2': 84}, elapsed=1819.6s
+
+=== PHASE 1 COMPLETE (RANDOM SEARCH) ===
+Seed: 20261222
+Total tries: 6592
+Total meeting H1-H6: 310
+Rejection breakdown: {'H1': 4481, 'H4': 1479, 'H5': 238, 'H2': 84}
+Phase 1 runtime: 1819.57s
+Phase 1 cached to /workspace/SQ1_part_c_phase1.json
+Screening-flagged valid settings (wErr > 1e-6, dTheta > 1e-3, or needed dps_ode > 60): 0
+Screening B/error range: min=147.398083, median=16786.089142, max=11899070608.105097
+Max J_j distribution: max=1.056803 (ln 3 = 1.098612), count(max_J > 0.5)=34, count(max_J > 0.8*ln3)=13
+Apparent violations or B/error < 1.5 in screening: 0
+
+=== PHASE 2: 50-DIGIT VERIFICATION OF 310 RANDOM CANDIDATES ===
+[Phase2] 1/310 done (80s): Rand#4 (try 4171): ok=True B/err=190.439892059 violated=False dTheta=0.0
+[Phase2] 2/310 done (81s): Rand#7 (try 1171): ok=True B/err=248.949190069 violated=False dTheta=8.55285e-50
+[Phase2] 3/310 done (83s): Rand#6 (try 3131): ok=True B/err=198.36864447 violated=False dTheta=3.84878e-49
+[Phase2] 4/310 done (94s): Rand#2 (try 6176): ok=True B/err=153.450854706 violated=False dTheta=7.48374e-50
+[Phase2] 5/310 done (96s): Rand#8 (try 971): ok=True B/err=273.17490111 violated=False dTheta=2.56585e-49
+[Phase2] 6/310 done (99s): Rand#1 (try 4312): ok=True B/err=146.451867926 violated=False dTheta=8.55285e-50
+[Phase2] 7/310 done (108s): Rand#5 (try 140): ok=True B/err=196.472873853 violated=False dTheta=4.27642e-49
+[Phase2] 8/310 done (127s): Rand#3 (try 5879): ok=True B/err=171.59035928 violated=False dTheta=4.27642e-50
+[Phase2] 9/310 done (163s): Rand#11 (try 96): ok=True B/err=391.830546246 violated=False dTheta=0.0
+[Phase2] 10/310 done (171s): Rand#12 (try 3239): ok=True B/err=402.888231942 violated=False dTheta=1.49675e-49
+[Phase2] 11/310 done (174s): Rand#13 (try 4675): ok=True B/err=408.630393746 violated=False dTheta=2.13821e-50
+[Phase2] 12/310 done (187s): Rand#14 (try 5580): ok=True B/err=415.358759985 violated=False dTheta=8.55285e-50
+[Phase2] 13/310 done (188s): Rand#10 (try 3871): ok=True B/err=352.998869196 violated=False dTheta=2.13821e-49
+[Phase2] 14/310 done (191s): Rand#9 (try 5994): ok=True B/err=275.816559868 violated=False dTheta=8.55285e-50
+[Phase2] 15/310 done (192s): Rand#15 (try 1069): ok=True B/err=426.704120374 violated=False dTheta=1.06911e-49
+[Phase2] 16/310 done (223s): Rand#16 (try 2752): ok=True B/err=435.58583724 violated=False dTheta=6.41464e-50
+[Phase2] 17/310 done (275s): Other (try 756): ok=True B/err=506.393665835 violated=False dTheta=7.48374e-50
+[Phase2] 18/310 done (278s): Other (try 4631): ok=True B/err=507.437601968 violated=False dTheta=6.41464e-50
+[Phase2] 19/310 done (282s): Rand#17 (try 799): ok=True B/err=436.987655205 violated=False dTheta=2.56585e-49
+[Phase2] 20/310 done (285s): Rand#19 (try 3867): ok=True B/err=465.583038303 violated=False dTheta=4.27642e-50
+[Phase2] 21/310 done (291s): Other (try 6340): ok=True B/err=511.101576431 violated=False dTheta=2.40549e-50
+[Phase2] 22/310 done (298s): Rand#18 (try 3): ok=True B/err=452.766030793 violated=False dTheta=6.84228e-49
+[Phase2] 23/310 done (304s): Rand#20 (try 2623): ok=True B/err=475.493858759 violated=False dTheta=1.71057e-49
+[Phase2] 24/310 done (342s): Other (try 6516): ok=True B/err=499.452894036 violated=False dTheta=4.27642e-50
+[Phase2] 25/310 done (364s): Other (try 163): ok=True B/err=667.788605433 violated=False dTheta=0.0
+[Phase2] 26/310 done (373s): Other (try 3814): ok=True B/err=605.466063318 violated=False dTheta=2.13821e-50
+[Phase2] 27/310 done (380s): Other (try 3315): ok=True B/err=525.462795568 violated=False dTheta=4.27642e-50
+[Phase2] 28/310 done (382s): Other (try 4355): ok=True B/err=654.305784154 violated=False dTheta=1.28293e-49
+[Phase2] 29/310 done (385s): Other (try 5839): ok=True B/err=715.8443032 violated=False dTheta=1.06911e-49
+[Phase2] 30/310 done (399s): Other (try 1451): ok=True B/err=670.81782113 violated=False dTheta=1.71057e-49
+[Phase2] 31/310 done (401s): Other (try 4400): ok=True B/err=693.843611183 violated=False dTheta=4.27642e-50
+[Phase2] 32/310 done (425s): Other (try 979): ok=True B/err=719.551469525 violated=False dTheta=2.13821e-50
+[Phase2] 33/310 done (445s): Other (try 4168): ok=True B/err=747.637906965 violated=False dTheta=4.27642e-50
+[Phase2] 34/310 done (471s): Other (try 5933): ok=True B/err=776.946418979 violated=False dTheta=3.20732e-50
+[Phase2] 35/310 done (476s): Other (try 4704): ok=True B/err=796.397573951 violated=False dTheta=3.20732e-50
+[Phase2] 36/310 done (479s): Other (try 5704): ok=True B/err=745.934713624 violated=False dTheta=1.71057e-49
+[Phase2] 37/310 done (494s): Other (try 6215): ok=True B/err=763.293777375 violated=False dTheta=1.71057e-49
+[Phase2] 38/310 done (495s): Other (try 6051): ok=True B/err=789.524531609 violated=False dTheta=2.13821e-50
+[Phase2] 39/310 done (503s): Other (try 5908): ok=True B/err=914.592115052 violated=False dTheta=2.13821e-50
+[Phase2] 40/310 done (515s): Other (try 2091): ok=True B/err=823.198227344 violated=False dTheta=3.42114e-49
+[Phase2] 41/310 done (534s): Other (try 3534): ok=True B/err=968.773734282 violated=False dTheta=4.27642e-50
+[Phase2] 42/310 done (576s): Other (try 5579): ok=True B/err=1007.56751082 violated=False dTheta=1.71057e-49
+[Phase2] 43/310 done (585s): Other (try 2173): ok=True B/err=1103.45198277 violated=False dTheta=4.81098e-50
+[Phase2] 44/310 done (607s): Other (try 1768): ok=True B/err=1133.08595807 violated=False dTheta=1.06911e-50
+[Phase2] 45/310 done (608s): Other (try 1604): ok=True B/err=1086.77976122 violated=False dTheta=8.55285e-50
+[Phase2] 46/310 done (616s): Other (try 3338): ok=True B/err=1051.99404953 violated=False dTheta=8.55285e-50
+[Phase2] 47/310 done (616s): Other (try 663): ok=True B/err=1101.80767344 violated=False dTheta=8.55285e-50
+[Phase2] 48/310 done (636s): Other (try 3687): ok=True B/err=1130.93832347 violated=False dTheta=6.84228e-49
+[Phase2] 49/310 done (643s): Other (try 4971): ok=True B/err=1022.43174026 violated=False dTheta=5.98699e-49
+[Phase2] 50/310 done (682s): Other (try 6214): ok=True B/err=1138.50293773 violated=False dTheta=2.56585e-49
+[Phase2] 51/310 done (691s): Other (try 4227): ok=True B/err=1219.22417707 violated=False dTheta=3.20732e-50
+[Phase2] 52/310 done (694s): Other (try 1164): ok=True B/err=1161.49230624 violated=False dTheta=4.27642e-50
+[Phase2] 53/310 done (707s): Other (try 1857): ok=True B/err=1290.4865015 violated=False dTheta=2.13821e-50
+[Phase2] 54/310 done (716s): Other (try 1052): ok=True B/err=1361.36588024 violated=False dTheta=8.55285e-50
+[Phase2] 55/310 done (726s): Other (try 4840): ok=True B/err=1387.00640585 violated=False dTheta=1.71057e-49
+[Phase2] 56/310 done (732s): Other (try 182): ok=True B/err=1402.14455 violated=False dTheta=2.13821e-50
+[Phase2] 57/310 done (754s): Other (try 2711): ok=True B/err=1330.63691196 violated=False dTheta=5.13171e-49
+[Phase2] 58/310 done (770s): Other (try 4125): ok=True B/err=1577.01190974 violated=False dTheta=5.34553e-50
+[Phase2] 59/310 done (797s): Other (try 2364): ok=True B/err=1680.02691518 violated=False dTheta=1.49675e-49
+[Phase2] 60/310 done (803s): Other (try 2159): ok=True B/err=1660.84206361 violated=False dTheta=8.55285e-50
+[Phase2] 61/310 done (806s): Other (try 5332): ok=True B/err=1822.48024859 violated=False dTheta=2.13821e-50
+[Phase2] 62/310 done (809s): Other (try 1580): ok=True B/err=1732.37462393 violated=False dTheta=1.71057e-49
+[Phase2] 63/310 done (827s): Other (try 3056): ok=True B/err=1859.09080904 violated=False dTheta=1.28293e-49
+[Phase2] 64/310 done (850s): Other (try 4122): ok=True B/err=1628.04517294 violated=False dTheta=5.98699e-49
+[Phase2] 65/310 done (857s): Other (try 1014): ok=True B/err=2042.18057057 violated=False dTheta=8.55285e-50
+[Phase2] 66/310 done (875s): Other (try 6246): ok=True B/err=2226.85721683 violated=False dTheta=0.0
+[Phase2] 67/310 done (880s): Other (try 4948): ok=True B/err=2322.11254843 violated=False dTheta=5.34553e-50
+[Phase2] 68/310 done (886s): Other (try 587): ok=True B/err=2251.44329094 violated=False dTheta=0.0
+[Phase2] 69/310 done (898s): Other (try 2368): ok=True B/err=1995.24923731 violated=False dTheta=3.42114e-49
+[Phase2] 70/310 done (899s): Other (try 6347): ok=True B/err=2359.0968083 violated=False dTheta=1.06911e-49
+[Phase2] 71/310 done (923s): Other (try 3292): ok=True B/err=2450.33492961 violated=False dTheta=1.71057e-49
+[Phase2] 72/310 done (951s): Other (try 3321): ok=True B/err=2533.34198061 violated=False dTheta=2.56585e-49
+[Phase2] 73/310 done (957s): Other (try 4015): ok=True B/err=2476.74843234 violated=False dTheta=1.28293e-49
+[Phase2] 74/310 done (982s): Other (try 2019): ok=True B/err=2799.57280615 violated=False dTheta=2.13821e-50
+[Phase2] 75/310 done (983s): Other (try 4571): ok=True B/err=2807.94418531 violated=False dTheta=6.41464e-50
+[Phase2] 76/310 done (992s): Other (try 2331): ok=True B/err=2714.50029266 violated=False dTheta=5.13171e-49
+[Phase2] 77/310 done (993s): Other (try 2263): ok=True B/err=2829.50349728 violated=False dTheta=1.28293e-49
+[Phase2] 78/310 done (1011s): Other (try 4728): ok=True B/err=2902.8380288 violated=False dTheta=4.27642e-50
+[Phase2] 79/310 done (1031s): Other (try 1234): ok=True B/err=2585.57298131 violated=False dTheta=1.28293e-49
+[Phase2] 80/310 done (1048s): Other (try 4220): ok=True B/err=3172.62303086 violated=False dTheta=5.34553e-50
+[Phase2] 81/310 done (1076s): Other (try 100): ok=True B/err=3273.01310802 violated=False dTheta=0.0
+[Phase2] 82/310 done (1083s): Other (try 6408): ok=True B/err=2914.23632357 violated=False dTheta=1.02634e-48
+[Phase2] 83/310 done (1108s): Other (try 2166): ok=True B/err=3770.65409455 violated=False dTheta=0.0
+[Phase2] 84/310 done (1111s): Other (try 2828): ok=True B/err=4087.45808191 violated=False dTheta=5.34553e-51
+[Phase2] 85/310 done (1116s): Other (try 6007): ok=True B/err=3579.99067046 violated=False dTheta=4.27642e-50
+[Phase2] 86/310 done (1130s): Other (try 2691): ok=True B/err=4292.6860155 violated=False dTheta=1.06911e-50
+[Phase2] 87/310 done (1148s): Other (try 288): ok=True B/err=3494.80990947 violated=False dTheta=7.69756e-49
+[Phase2] 88/310 done (1154s): Other (try 2637): ok=True B/err=4333.06917359 violated=False dTheta=3.20732e-50
+[Phase2] 89/310 done (1158s): Other (try 3375): ok=True B/err=3725.97384564 violated=False dTheta=1.71057e-49
+[Phase2] 90/310 done (1184s): Other (try 2654): ok=True B/err=4477.04887374 violated=False dTheta=8.55285e-50
+[Phase2] 91/310 done (1189s): Other (try 3015): ok=True B/err=4520.18576934 violated=False dTheta=8.55285e-50
+[Phase2] 92/310 done (1199s): Other (try 4317): ok=True B/err=4670.97586259 violated=False dTheta=1.60366e-50
+[Phase2] 93/310 done (1241s): Other (try 4283): ok=True B/err=4696.93505815 violated=False dTheta=8.55285e-50
+[Phase2] 94/310 done (1241s): Other (try 5867): ok=True B/err=4903.25620355 violated=False dTheta=1.06911e-49
+[Phase2] 95/310 done (1253s): Other (try 4904): ok=True B/err=4772.26437021 violated=False dTheta=1.71057e-49
+[Phase2] 96/310 done (1258s): Other (try 1528): ok=True B/err=4857.00098564 violated=False dTheta=2.13821e-49
+[Phase2] 97/310 done (1269s): Other (try 4132): ok=True B/err=5148.40239492 violated=False dTheta=7.48374e-50
+[Phase2] 98/310 done (1275s): Other (try 1012): ok=True B/err=5368.51824353 violated=False dTheta=2.13821e-50
+[Phase2] 99/310 done (1279s): Other (try 1572): ok=True B/err=5322.04771417 violated=False dTheta=6.41464e-50
+[Phase2] 100/310 done (1303s): Other (try 3704): ok=True B/err=4902.82104771 violated=False dTheta=0.0
+[Phase2] 101/310 done (1343s): Other (try 3618): ok=True B/err=5912.05858606 violated=False dTheta=2.13821e-50
+[Phase2] 102/310 done (1351s): Other (try 3084): ok=True B/err=6411.11979818 violated=False dTheta=1.06911e-50
+[Phase2] 103/310 done (1354s): Other (try 553): ok=True B/err=5452.7191764 violated=False dTheta=1.28293e-49
+[Phase2] 104/310 done (1359s): Other (try 1615): ok=True B/err=5403.86642536 violated=False dTheta=4.27642e-49
+[Phase2] 105/310 done (1366s): Other (try 4157): ok=True B/err=6140.63603406 violated=False dTheta=4.27642e-50
+[Phase2] 106/310 done (1373s): Other (try 331): ok=True B/err=5975.18611896 violated=False dTheta=4.27642e-50
+[Phase2] 107/310 done (1377s): Other (try 2287): ok=True B/err=6262.58186242 violated=False dTheta=8.55285e-50
+[Phase2] 108/310 done (1408s): Other (try 2788): ok=True B/err=6471.83515091 violated=False dTheta=2.13821e-49
+[Phase2] 109/310 done (1429s): Other (try 4797): ok=True B/err=6477.56246723 violated=False dTheta=2.13821e-50
+[Phase2] 110/310 done (1441s): Other (try 3856): ok=True B/err=6510.02414506 violated=False dTheta=1.06911e-50
+[Phase2] 111/310 done (1449s): Other (try 1399): ok=True B/err=6505.48535575 violated=False dTheta=4.27642e-50
+[Phase2] 112/310 done (1453s): Other (try 2727): ok=True B/err=6711.44608374 violated=False dTheta=0.0
+[Phase2] 113/310 done (1459s): Other (try 2771): ok=True B/err=6588.67967359 violated=False dTheta=4.27642e-50
+[Phase2] 114/310 done (1466s): Other (try 4782): ok=True B/err=7371.07318904 violated=False dTheta=1.28293e-49
+[Phase2] 115/310 done (1482s): Other (try 3294): ok=True B/err=7510.89143578 violated=False dTheta=0.0
+[Phase2] 116/310 done (1517s): Other (try 2903): ok=True B/err=7574.29338511 violated=False dTheta=2.13821e-50
+[Phase2] 117/310 done (1527s): Other (try 1191): ok=True B/err=8170.42340515 violated=False dTheta=4.27642e-50
+[Phase2] 118/310 done (1532s): Other (try 5313): ok=True B/err=8360.18134888 violated=False dTheta=1.06911e-50
+[Phase2] 119/310 done (1538s): Other (try 5590): ok=True B/err=8373.80141201 violated=False dTheta=1.28293e-49
+[Phase2] 120/310 done (1548s): Other (try 1176): ok=True B/err=8805.71828247 violated=False dTheta=2.13821e-50
+[Phase2] 121/310 done (1586s): Other (try 5287): ok=True B/err=8567.74193919 violated=False dTheta=3.42114e-49
+[Phase2] 122/310 done (1593s): Other (try 5339): ok=True B/err=8860.60160031 violated=False dTheta=8.55285e-50
+[Phase2] 123/310 done (1598s): Other (try 1756): ok=True B/err=7688.13263836 violated=False dTheta=7.69756e-49
+[Phase2] 124/310 done (1615s): Other (try 6495): ok=True B/err=9132.15846108 violated=False dTheta=0.0
+[Phase2] 125/310 done (1622s): Other (try 6263): ok=True B/err=9071.84435432 violated=False dTheta=0.0
+[Phase2] 126/310 done (1629s): Other (try 6479): ok=True B/err=8941.8967612 violated=False dTheta=1.28293e-49
+[Phase2] 127/310 done (1637s): Other (try 2816): ok=True B/err=9606.97343253 violated=False dTheta=1.71057e-49
+[Phase2] 128/310 done (1674s): Other (try 4550): ok=True B/err=9382.35513078 violated=False dTheta=1.71057e-49
+[Phase2] 129/310 done (1694s): Other (try 5188): ok=True B/err=9752.81509724 violated=False dTheta=8.55285e-50
+[Phase2] 130/310 done (1695s): Other (try 2555): ok=True B/err=9945.40010771 violated=False dTheta=2.13821e-50
+[Phase2] 131/310 done (1712s): Other (try 4293): ok=True B/err=9681.79891483 violated=False dTheta=2.77968e-49
+[Phase2] 132/310 done (1759s): Other (try 4908): ok=True B/err=10029.594468 violated=False dTheta=8.55285e-49
+[Phase2] 133/310 done (1766s): Other (try 5396): ok=True B/err=11241.8646082 violated=False dTheta=1.53951e-48
+[Phase2] 134/310 done (1773s): Other (try 1879): ok=True B/err=11301.9180302 violated=False dTheta=8.55285e-50
+[Phase2] 135/310 done (1774s): Other (try 3308): ok=True B/err=10526.2149712 violated=False dTheta=3.42114e-49
+[Phase2] 136/310 done (1789s): Other (try 271): ok=True B/err=11782.4373413 violated=False dTheta=4.27642e-50
+[Phase2] 137/310 done (1794s): Other (try 3887): ok=True B/err=10950.7000641 violated=False dTheta=1.71057e-49
+[Phase2] 138/310 done (1800s): Other (try 2635): ok=True B/err=12211.5336426 violated=False dTheta=2.13821e-50
+[Phase2] 139/310 done (1845s): Other (try 4040): ok=True B/err=12027.9401895 violated=False dTheta=2.56585e-49
+[Phase2] 140/310 done (1856s): Other (try 1252): ok=True B/err=12453.2768579 violated=False dTheta=0.0
+[Phase2] 141/310 done (1871s): Other (try 5360): ok=True B/err=12889.0430497 violated=False dTheta=0.0
+[Phase2] 142/310 done (1872s): Other (try 918): ok=True B/err=12523.9187824 violated=False dTheta=6.41464e-50
+[Phase2] 143/310 done (1874s): Other (try 864): ok=True B/err=14708.0255141 violated=False dTheta=2.13821e-50
+[Phase2] 144/310 done (1877s): Other (try 507): ok=True B/err=14365.1176329 violated=False dTheta=6.41464e-50
+[Phase2] 145/310 done (1891s): Other (try 5244): ok=True B/err=12220.6687028 violated=False dTheta=1.71057e-49
+[Phase2] 146/310 done (1896s): Other (try 2475): ok=True B/err=14171.7878615 violated=False dTheta=8.55285e-50
+[Phase2] 147/310 done (1951s): Other (try 3596): ok=True B/err=14845.1694977 violated=False dTheta=6.41464e-50
+[Phase2] 148/310 done (1953s): Other (try 2595): ok=True B/err=15176.6325176 violated=False dTheta=0.0
+[Phase2] 149/310 done (1973s): Other (try 4399): ok=True B/err=15063.3589969 violated=False dTheta=4.27642e-50
+[Phase2] 150/310 done (1981s): Other (try 511): ok=True B/err=16102.5981697 violated=False dTheta=7.48374e-50
+[Phase2] 151/310 done (1988s): Other (try 15): ok=True B/err=15416.2603036 violated=False dTheta=4.27642e-50
+[Phase2] 152/310 done (1995s): Other (try 5575): ok=True B/err=15192.1648958 violated=False dTheta=4.27642e-49
+[Phase2] 153/310 done (2002s): Other (try 3535): ok=True B/err=14874.5184917 violated=False dTheta=7.69756e-49
+[Phase2] 154/310 done (2048s): Other (try 2107): ok=True B/err=15076.6539573 violated=False dTheta=1.71057e-49
+[Phase2] 155/310 done (2057s): Other (try 3487): ok=True B/err=16831.9211316 violated=False dTheta=8.55285e-50
+[Phase2] 156/310 done (2057s): Other (try 64): ok=True B/err=18076.3726774 violated=False dTheta=2.67276e-50
+[Phase2] 157/310 done (2070s): Other (try 6440): ok=True B/err=16739.4248862 violated=False dTheta=2.13821e-49
+[Phase2] 158/310 done (2079s): Other (try 4304): ok=True B/err=18522.4735077 violated=False dTheta=4.27642e-50
+[Phase2] 159/310 done (2085s): Other (try 5721): ok=True B/err=17200.7240414 violated=False dTheta=1.49675e-49
+[Phase2] 160/310 done (2090s): Other (try 6532): ok=True B/err=19516.1492486 violated=False dTheta=2.13821e-49
+[Phase2] 161/310 done (2095s): Other (try 526): ok=True B/err=19722.5304348 violated=False dTheta=4.27642e-50
+[Phase2] 162/310 done (2171s): Other (try 5299): ok=True B/err=20856.954728 violated=False dTheta=2.56585e-49
+[Phase2] 163/310 done (2173s): Other (try 2659): ok=True B/err=20525.8820836 violated=False dTheta=1.71057e-49
+[Phase2] 164/310 done (2175s): Other (try 4807): ok=True B/err=21674.6565701 violated=False dTheta=6.41464e-50
+[Phase2] 165/310 done (2176s): Other (try 6031): ok=True B/err=20465.0855673 violated=False dTheta=1.71057e-49
+[Phase2] 166/310 done (2182s): Other (try 4748): ok=True B/err=20100.7581505 violated=False dTheta=1.92439e-49
+[Phase2] 167/310 done (2182s): Other (try 4999): ok=True B/err=20814.739036 violated=False dTheta=3.42114e-49
+[Phase2] 168/310 done (2191s): Other (try 3139): ok=True B/err=22220.0061529 violated=False dTheta=4.27642e-50
+[Phase2] 169/310 done (2252s): Other (try 3370): ok=True B/err=24776.199852 violated=False dTheta=4.27642e-50
+[Phase2] 170/310 done (2261s): Other (try 3055): ok=True B/err=21508.5971936 violated=False dTheta=1.71057e-49
+[Phase2] 171/310 done (2287s): Other (try 4783): ok=True B/err=23858.2469907 violated=False dTheta=8.55285e-50
+[Phase2] 172/310 done (2289s): Other (try 2879): ok=True B/err=23992.1418715 violated=False dTheta=1.28293e-49
+[Phase2] 173/310 done (2297s): Other (try 4475): ok=True B/err=23234.962412 violated=False dTheta=3.42114e-49
+[Phase2] 174/310 done (2298s): Other (try 993): ok=True B/err=28265.1051814 violated=False dTheta=1.81748e-49
+[Phase2] 175/310 done (2300s): Other (try 2968): ok=True B/err=23728.5595273 violated=False dTheta=1.71057e-49
+[Phase2] 176/310 done (2316s): Other (try 6547): ok=True B/err=25222.3363463 violated=False dTheta=6.84228e-49
+[Phase2] 177/310 done (2345s): Other (try 5812): ok=True B/err=29608.4869786 violated=False dTheta=1.06911e-49
+[Phase2] 178/310 done (2375s): Other (try 2024): ok=True B/err=31156.1004021 violated=False dTheta=4.27642e-50
+[Phase2] 179/310 done (2381s): Other (try 1939): ok=True B/err=28988.6924409 violated=False dTheta=0.0
+[Phase2] 180/310 done (2388s): Other (try 5249): ok=True B/err=31747.0441317 violated=False dTheta=6.41464e-50
+[Phase2] 181/310 done (2407s): Other (try 6339): ok=True B/err=30062.3537295 violated=False dTheta=8.55285e-50
+[Phase2] 182/310 done (2407s): Other (try 5134): ok=True B/err=31781.0699173 violated=False dTheta=8.55285e-50
+[Phase2] 183/310 done (2410s): Other (try 3943): ok=True B/err=32439.9453344 violated=False dTheta=2.56585e-49
+[Phase2] 184/310 done (2416s): Other (try 1992): ok=True B/err=32527.3429638 violated=False dTheta=8.55285e-50
+[Phase2] 185/310 done (2438s): Other (try 4492): ok=True B/err=32878.2672117 violated=False dTheta=2.13821e-50
+[Phase2] 186/310 done (2476s): Other (try 5578): ok=True B/err=33671.9913908 violated=False dTheta=8.55285e-50
+[Phase2] 187/310 done (2488s): Other (try 5852): ok=True B/err=34045.7238637 violated=False dTheta=2.13821e-50
+[Phase2] 188/310 done (2499s): Other (try 1216): ok=True B/err=36734.3447092 violated=False dTheta=8.55285e-50
+[Phase2] 189/310 done (2510s): Other (try 604): ok=True B/err=33040.1975789 violated=False dTheta=6.84228e-49
+[Phase2] 190/310 done (2514s): Other (try 5547): ok=True B/err=36398.4777336 violated=False dTheta=2.13821e-49
+[Phase2] 191/310 done (2519s): Other (try 2460): ok=True B/err=36682.3719201 violated=False dTheta=0.0
+[Phase2] 192/310 done (2541s): Other (try 3174): ok=True B/err=32913.8685129 violated=False dTheta=2.56585e-49
+[Phase2] 193/310 done (2574s): Other (try 4336): ok=True B/err=41182.7730382 violated=False dTheta=1.06911e-50
+[Phase2] 194/310 done (2576s): Other (try 811): ok=True B/err=40436.5066416 violated=False dTheta=0.0
+[Phase2] 195/310 done (2588s): Other (try 4688): ok=True B/err=38688.6122348 violated=False dTheta=6.84228e-49
+[Phase2] 196/310 done (2598s): Other (try 6359): ok=True B/err=41501.5116219 violated=False dTheta=8.55285e-50
+[Phase2] 197/310 done (2610s): Other (try 547): ok=True B/err=41805.7657992 violated=False dTheta=6.41464e-50
+[Phase2] 198/310 done (2615s): Other (try 5100): ok=True B/err=41648.4285928 violated=False dTheta=8.55285e-50
+[Phase2] 199/310 done (2635s): Other (try 419): ok=True B/err=42668.0437819 violated=False dTheta=2.13821e-49
+[Phase2] 200/310 done (2672s): Other (try 2323): ok=True B/err=49352.3434013 violated=False dTheta=6.41464e-50
+[Phase2] 201/310 done (2677s): Other (try 2550): ok=True B/err=49784.8252397 violated=False dTheta=4.27642e-50
+[Phase2] 202/310 done (2684s): Other (try 4707): ok=True B/err=48044.2646303 violated=False dTheta=8.55285e-50
+[Phase2] 203/310 done (2689s): Other (try 3751): ok=True B/err=46226.4024667 violated=False dTheta=1.06911e-49
+[Phase2] 204/310 done (2693s): Other (try 3844): ok=True B/err=50077.9818169 violated=False dTheta=2.13821e-50
+[Phase2] 205/310 done (2695s): Other (try 4319): ok=True B/err=50863.0358735 violated=False dTheta=1.28293e-49
+[Phase2] 206/310 done (2717s): Other (try 1595): ok=True B/err=51029.2810957 violated=False dTheta=3.42114e-49
+[Phase2] 207/310 done (2739s): Other (try 3224): ok=True B/err=54747.7022846 violated=False dTheta=1.60366e-50
+[Phase2] 208/310 done (2745s): Other (try 2059): ok=True B/err=51309.9065176 violated=False dTheta=2.13821e-50
+[Phase2] 209/310 done (2779s): Other (try 1180): ok=True B/err=58620.4752362 violated=False dTheta=6.94919e-50
+[Phase2] 210/310 done (2800s): Other (try 3866): ok=True B/err=61276.3241778 violated=False dTheta=6.41464e-50
+[Phase2] 211/310 done (2805s): Other (try 1583): ok=True B/err=60028.5551986 violated=False dTheta=1.06911e-49
+[Phase2] 212/310 done (2807s): Other (try 5936): ok=True B/err=55116.6528522 violated=False dTheta=4.91789e-49
+[Phase2] 213/310 done (2810s): Other (try 708): ok=True B/err=59492.5800537 violated=False dTheta=5.13171e-49
+[Phase2] 214/310 done (2825s): Other (try 851): ok=True B/err=62966.0099718 violated=False dTheta=8.55285e-50
+[Phase2] 215/310 done (2866s): Other (try 1619): ok=True B/err=65080.2939709 violated=False dTheta=2.13821e-50
+[Phase2] 216/310 done (2875s): Other (try 2675): ok=True B/err=67001.9354772 violated=False dTheta=2.56585e-49
+[Phase2] 217/310 done (2921s): Other (try 4919): ok=True B/err=88250.1549405 violated=False dTheta=4.27642e-50
+[Phase2] 218/310 done (2921s): Other (try 2543): ok=True B/err=81654.0482448 violated=False dTheta=4.27642e-50
+[Phase2] 219/310 done (2934s): Other (try 4883): ok=True B/err=76410.9051399 violated=False dTheta=8.55285e-50
+[Phase2] 220/310 done (2941s): Other (try 2204): ok=True B/err=68712.9848989 violated=False dTheta=6.84228e-49
+[Phase2] 221/310 done (2941s): Other (try 4407): ok=True B/err=68405.5625962 violated=False dTheta=1.28293e-49
+[Phase2] 222/310 done (2959s): Other (try 2955): ok=True B/err=80904.6594295 violated=False dTheta=8.55285e-50
+[Phase2] 223/310 done (2968s): Other (try 1156): ok=True B/err=92221.4501028 violated=False dTheta=8.55285e-50
+[Phase2] 224/310 done (2990s): Other (try 5252): ok=True B/err=89449.2402396 violated=False dTheta=1.71057e-49
+[Phase2] 225/310 done (3027s): Other (try 137): ok=True B/err=98050.3423183 violated=False dTheta=4.27642e-50
+[Phase2] 226/310 done (3053s): Other (try 3507): ok=True B/err=100485.59962 violated=False dTheta=2.56585e-49
+[Phase2] 227/310 done (3053s): Other (try 1980): ok=True B/err=118259.45008 violated=False dTheta=1.60366e-49
+[Phase2] 228/310 done (3066s): Other (try 5819): ok=True B/err=97505.7705454 violated=False dTheta=5.13171e-49
+[Phase2] 229/310 done (3075s): Other (try 2923): ok=True B/err=118286.622837 violated=False dTheta=0.0
+[Phase2] 230/310 done (3078s): Other (try 2972): ok=True B/err=121593.190577 violated=False dTheta=0.0
+[Phase2] 231/310 done (3082s): Other (try 1908): ok=True B/err=101262.615697 violated=False dTheta=6.41464e-50
+[Phase2] 232/310 done (3089s): Other (try 3831): ok=True B/err=121642.034299 violated=False dTheta=2.56585e-49
+[Phase2] 233/310 done (3122s): Other (try 6016): ok=True B/err=136246.110768 violated=False dTheta=8.55285e-50
+[Phase2] 234/310 done (3167s): Other (try 2679): ok=True B/err=161116.714752 violated=False dTheta=2.13821e-50
+[Phase2] 235/310 done (3182s): Other (try 3983): ok=True B/err=167351.55028 violated=False dTheta=1.28293e-49
+[Phase2] 236/310 done (3190s): Other (try 3963): ok=True B/err=166528.130984 violated=False dTheta=5.13171e-49
+[Phase2] 237/310 done (3199s): Other (try 324): ok=True B/err=174490.725729 violated=False dTheta=4.27642e-50
+[Phase2] 238/310 done (3210s): Other (try 3416): ok=True B/err=143965.612179 violated=False dTheta=3.42114e-49
+[Phase2] 239/310 done (3212s): Other (try 5407): ok=True B/err=191121.047175 violated=False dTheta=1.06911e-50
+[Phase2] 240/310 done (3219s): Other (try 5271): ok=True B/err=186004.291585 violated=False dTheta=1.71057e-49
+[Phase2] 241/310 done (3265s): Other (try 539): ok=True B/err=189131.989639 violated=False dTheta=1.71057e-49
+[Phase2] 242/310 done (3274s): Other (try 5832): ok=True B/err=218056.392857 violated=False dTheta=2.13821e-50
+[Phase2] 243/310 done (3303s): Other (try 4343): ok=True B/err=211847.60174 violated=False dTheta=5.13171e-49
+[Phase2] 244/310 done (3312s): Other (try 4956): ok=True B/err=224619.895233 violated=False dTheta=1.28293e-49
+[Phase2] 245/310 done (3345s): Other (try 2604): ok=True B/err=231282.452324 violated=False dTheta=3.84878e-49
+[Phase2] 246/310 done (3345s): Other (try 1735): ok=True B/err=233196.84728 violated=False dTheta=6.84228e-49
+[Phase2] 247/310 done (3347s): Other (try 3663): ok=True B/err=224705.599008 violated=False dTheta=8.55285e-50
+[Phase2] 248/310 done (3379s): Other (try 5844): ok=True B/err=223345.058873 violated=False dTheta=5.98699e-49
+[Phase2] 249/310 done (3389s): Other (try 5492): ok=True B/err=243568.459887 violated=False dTheta=1.71057e-49
+[Phase2] 250/310 done (3414s): Other (try 1251): ok=True B/err=243420.122125 violated=False dTheta=3.84878e-49
+[Phase2] 251/310 done (3438s): Other (try 431): ok=True B/err=323858.899722 violated=False dTheta=4.27642e-50
+[Phase2] 252/310 done (3442s): Other (try 3451): ok=True B/err=275917.544722 violated=False dTheta=8.55285e-49
+[Phase2] 253/310 done (3471s): Other (try 3715): ok=True B/err=284923.346281 violated=False dTheta=8.55285e-49
+[Phase2] 254/310 done (3475s): Other (try 3930): ok=True B/err=308975.711916 violated=False dTheta=4.27642e-50
+[Phase2] 255/310 done (3530s): Other (try 4756): ok=True B/err=398631.754457 violated=False dTheta=2.56585e-49
+[Phase2] 256/310 done (3534s): Other (try 92): ok=True B/err=393554.138479 violated=False dTheta=6.84228e-49
+[Phase2] 257/310 done (3534s): Other (try 1739): ok=True B/err=416142.970429 violated=False dTheta=0.0
+[Phase2] 258/310 done (3538s): Other (try 6172): ok=True B/err=431684.139255 violated=False dTheta=1.28293e-49
+[Phase2] 259/310 done (3542s): Other (try 136): ok=True B/err=462757.500223 violated=False dTheta=4.27642e-50
+[Phase2] 260/310 done (3567s): Other (try 2255): ok=True B/err=443021.450572 violated=False dTheta=8.55285e-50
+[Phase2] 261/310 done (3604s): Other (try 1403): ok=True B/err=475159.924784 violated=False dTheta=1.92439e-49
+[Phase2] 262/310 done (3616s): Other (try 5131): ok=True B/err=481968.791459 violated=False dTheta=3.42114e-49
+[Phase2] 263/310 done (3643s): Other (try 492): ok=True B/err=752945.932086 violated=False dTheta=8.55285e-50
+[Phase2] 264/310 done (3647s): Other (try 2636): ok=True B/err=534539.060354 violated=False dTheta=1.28293e-49
+[Phase2] 265/310 done (3675s): Other (try 1067): ok=True B/err=554042.666523 violated=False dTheta=8.55285e-50
+[Phase2] 266/310 done (3693s): Other (try 1603): ok=True B/err=552146.159846 violated=False dTheta=1.71057e-49
+[Phase2] 267/310 done (3701s): Other (try 2295): ok=True B/err=735054.187614 violated=False dTheta=5.13171e-49
+[Phase2] 268/310 done (3707s): Other (try 2690): ok=True B/err=814956.570706 violated=False dTheta=2.13821e-50
+[Phase2] 269/310 done (3736s): Other (try 4764): ok=True B/err=874615.929997 violated=False dTheta=2.13821e-49
+[Phase2] 270/310 done (3740s): Other (try 2443): ok=True B/err=780106.823424 violated=False dTheta=8.55285e-49
+[Phase2] 271/310 done (3760s): Other (try 3060): ok=True B/err=794309.70531 violated=False dTheta=4.27642e-49
+[Phase2] 272/310 done (3769s): Other (try 2824): ok=True B/err=1115034.48695 violated=False dTheta=0.0
+[Phase2] 273/310 done (3819s): Other (try 4864): ok=True B/err=1508036.80311 violated=False dTheta=6.41464e-50
+[Phase2] 274/310 done (3833s): Other (try 751): ok=True B/err=1274860.04005 violated=False dTheta=2.13821e-49
+[Phase2] 275/310 done (3842s): Other (try 3047): ok=True B/err=1295876.64427 violated=False dTheta=8.55285e-50
+[Phase2] 276/310 done (3844s): Other (try 1203): ok=True B/err=1346182.50848 violated=False dTheta=1.71057e-49
+[Phase2] 277/310 done (3849s): Other (try 2616): ok=True B/err=1483385.67133 violated=False dTheta=8.55285e-50
+[Phase2] 278/310 done (3871s): Other (try 5045): ok=True B/err=1551548.29863 violated=False dTheta=6.41464e-50
+[Phase2] 279/310 done (3887s): Other (try 1239): ok=True B/err=1524936.82877 violated=False dTheta=3.84878e-49
+[Phase2] 280/310 done (3906s): Other (try 936): ok=True B/err=1157368.63999 violated=False dTheta=5.98699e-49
+[Phase2] 281/310 done (3938s): Other (try 4347): ok=True B/err=1691134.33788 violated=False dTheta=6.41464e-50
+[Phase2] 282/310 done (3941s): Other (try 2208): ok=True B/err=1604375.28017 violated=False dTheta=2.13821e-50
+[Phase2] 283/310 done (3945s): Other (try 2883): ok=True B/err=1944021.78748 violated=False dTheta=6.41464e-50
+[Phase2] 284/310 done (3963s): Other (try 2095): ok=True B/err=1808132.56182 violated=False dTheta=4.27642e-50
+[Phase2] 285/310 done (4006s): Other (try 4655): ok=True B/err=1740014.2522 violated=False dTheta=5.13171e-49
+[Phase2] 286/310 done (4038s): Other (try 224): ok=True B/err=2636911.96391 violated=False dTheta=6.41464e-50
+[Phase2] 287/310 done (4044s): Other (try 171): ok=True B/err=2422627.23787 violated=False dTheta=8.55285e-50
+[Phase2] 288/310 done (4050s): Other (try 812): ok=True B/err=2578483.44083 violated=False dTheta=5.34553e-51
+[Phase2] 289/310 done (4056s): Other (try 348): ok=True B/err=1872310.49743 violated=False dTheta=2.05268e-48
+[Phase2] 290/310 done (4079s): Other (try 863): ok=True B/err=2569525.20364 violated=False dTheta=4.27642e-50
+[Phase2] 291/310 done (4139s): Other (try 6068): ok=True B/err=4582972.45089 violated=False dTheta=8.55285e-50
+[Phase2] 292/310 done (4139s): Other (try 5295): ok=True B/err=4519926.55116 violated=False dTheta=1.28293e-49
+[Phase2] 293/310 done (4145s): Other (try 5596): ok=True B/err=1998590.32872 violated=False dTheta=1.88163e-48
+[Phase2] 294/310 done (4167s): Other (try 487): ok=True B/err=10376967.3195 violated=False dTheta=3.42114e-49
+[Phase2] 295/310 done (4212s): Other (try 3407): ok=True B/err=12949851.0546 violated=False dTheta=8.55285e-50
+[Phase2] 296/310 done (4212s): Other (try 5411): ok=True B/err=3003757.64869 violated=False dTheta=1.36846e-48
+[Phase2] 297/310 done (4227s): Other (try 5063): ok=True B/err=7207900.58 violated=False dTheta=1.02634e-48
+[Phase2] 298/310 done (4266s): Other (try 5007): ok=True B/err=16652891.6198 violated=False dTheta=4.27642e-50
+[Phase2] 299/310 done (4287s): Other (try 5560): ok=True B/err=7769699.98716 violated=False dTheta=5.13171e-49
+[Phase2] 300/310 done (4290s): Other (try 5999): ok=True B/err=14542929.7038 violated=False dTheta=0.0
+[Phase2] 301/310 done (4321s): Other (try 5475): ok=True B/err=20432218.115 violated=False dTheta=1.71057e-49
+[Phase2] 302/310 done (4335s): Other (try 1623): ok=True B/err=91768175.6353 violated=False dTheta=0.0
+[Phase2] 303/310 done (4373s): Other (try 673): ok=True B/err=127773983.31 violated=False dTheta=3.84878e-49
+[Phase2] 304/310 done (4380s): Other (try 2759): ok=True B/err=670416618.351 violated=False dTheta=1.88163e-48
+[Phase2] 305/310 done (4390s): Other (try 3787): ok=True B/err=728484692.471 violated=False dTheta=5.13171e-49
+[Phase2] 306/310 done (4420s): Other (try 2099): ok=True B/err=896876206.505 violated=False dTheta=2.56585e-49
+[Phase2] 307/310 done (4425s): Other (try 3491): ok=True B/err=953852164.133 violated=False dTheta=4.27642e-49
+[Phase2] 308/310 done (4447s): Other (try 1516): ok=True B/err=1900613434.5 violated=False dTheta=1.71057e-49
+[Phase2] 309/310 done (4523s): Other (try 4516): ok=True B/err=11898142568.8 violated=False dTheta=3.07902e-48
+[Phase2] 310/310 done (4602s): Other (try 707): ok=True B/err=1603566824.16 violated=False dTheta=4.78959e-48
+Phase 2 runtime: 4602.44s
+
+Top 20 Random Search Candidates (50-digit verified, N=512, 4x64=256 GL pts/arc, full 4-Wronskian):
+  Rand#4 (try 4171): HOLDS | B/err=190.439892059 | err=8.3320758504821e-5 | B=0.015867596255926 | maxJ=0.029671 | dTheta=0.0 | wErr=0.0
+    params=(c=0.242264, beta=1.022763, m=34.274936, delta=128.533052, p0=-0.394516, p1=0.492865, p2=-0.099679)
+    I=9.90616856184377539 | Theta=9.90608524108527057 | H6=1.02226708766 | minE=7.39846 | Js=['0.0013895739942362', '0.029670579103523', '0.0013895739942362', '0.029670579103523']
+  Rand#7 (try 1171): HOLDS | B/err=248.949190069 | err=2.1970093767749e-6 | B=0.0005469437049222 | maxJ=0.000842 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.290837, beta=1.614813, m=78.562359, delta=456.652866, p0=-0.670554, p1=0.516282, p2=-0.064768)
+    I=13.5884612324931104 | Theta=13.5884590354837336 | H6=1.00620601594 | minE=17.0223 | Js=['0.00025171856395608', '0.00084158981296529', '0.00025171856395608', '0.00084158981296529']
+  Rand#6 (try 3131): HOLDS | B/err=198.36864447 | err=3.6199935558523e-5 | B=0.007180932146653 | maxJ=0.014062 | dTheta=3.84878e-49 | wErr=3.84878e-49
+    params=(c=0.114105, beta=0.572301, m=44.872941, delta=208.148586, p0=-0.114837, p1=0.489269, p2=-0.101793)
+    I=18.2325328067257832 | Theta=18.2324966067902247 | H6=1.01692733231 | minE=7.72492 | Js=['0.00014973021463293', '0.014062399934752', '0.00014973021463293', '0.014062399934752']
+  Rand#2 (try 6176): HOLDS | B/err=153.450854706 | err=0.00074322055390282 | B=0.11404782923119 | maxJ=0.185849 | dTheta=7.48374e-50 | wErr=7.48374e-50
+    params=(c=0.114543, beta=2.418005, m=36.604862, delta=19.823514, p0=-0.415349, p1=0.114787, p2=-0.098215)
+    I=1.80833255566257508 | Theta=1.80758933510867226 | H6=1.03649093806 | minE=5.24396 | Js=['0.01253807217352', '0.18584940068629', '0.01253807217352', '0.18584940068629']
+  Rand#8 (try 971): HOLDS | B/err=273.17490111 | err=3.3722409281445e-6 | B=0.00092121158206403 | maxJ=0.001815 | dTheta=2.56585e-49 | wErr=2.56585e-49
+    params=(c=0.221900, beta=0.631849, m=55.269282, delta=508.299568, p0=-0.175790, p1=0.453123, p2=-0.071417)
+    I=26.3610188203617529 | Theta=26.3610154481208247 | H6=1.00734074436 | minE=12.348 | Js=['2.5303265088528e-5', '0.0018146467203042', '2.5303265088528e-5', '0.0018146467203042']
+  Rand#1 (try 4312): HOLDS | B/err=146.451867926 | err=1.5514700126727e-5 | B=0.0022721568138634 | maxJ=0.004518 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.223580, beta=1.117487, m=114.882968, delta=1499.218486, p0=-0.403141, p1=0.395893, p2=-0.032491)
+    I=37.8818659309576144 | Theta=37.8818504162574877 | H6=1.01237687886 | minE=15.9349 | Js=['1.0547287476595e-5', '0.0045184079811179', '1.0547287476595e-5', '0.0045184079811179']
+  Rand#5 (try 140): HOLDS | B/err=196.472873853 | err=1.8619115861361e-8 | B=3.6581512018804e-6 | maxJ=0.000006 | dTheta=4.27642e-49 | wErr=4.27642e-49
+    params=(c=0.503788, beta=1.568896, m=166.375999, delta=3629.383477, p0=-0.682350, p1=0.608598, p2=-0.120440)
+    I=40.0529784385039327 | Theta=40.0529784198848168 | H6=1.00098383698 | minE=43.652 | Js=['1.1910602569789e-6', '6.1252129440225e-6', '1.1910602569789e-6', '6.1252129440225e-6']
+  Rand#3 (try 5879): HOLDS | B/err=171.59035928 | err=2.2367333969258e-5 | B=0.0038380188719158 | maxJ=0.007484 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=1.035450, beta=2.381343, m=94.197016, delta=1922.522920, p0=-0.922652, p1=0.611529, p2=-0.109125)
+    I=29.0800834829625625 | Theta=29.0800611156285933 | H6=1.01445877327 | minE=19.139 | Js=['0.00015002135086766', '0.0074837835924579', '0.00015002135086766', '0.0074837835924579']
+  Rand#11 (try 96): HOLDS | B/err=391.830546246 | err=0.00019344214510293 | B=0.075796541382744 | maxJ=0.100855 | dTheta=0.0 | wErr=0.0
+    params=(c=0.141262, beta=1.189294, m=37.201081, delta=73.875394, p0=-0.447686, p1=0.321888, p2=0.090026)
+    I=6.62516916402242224 | Theta=6.62497572187731931 | H6=1.02709808726 | minE=6.42271 | Js=['0.041245538235528', '0.10085535561996', '0.041245538235528', '0.10085535561996']
+  Rand#12 (try 3239): HOLDS | B/err=402.888231942 | err=5.4747258257698e-6 | B=0.0022057026083092 | maxJ=0.002923 | dTheta=1.49675e-49 | wErr=1.49675e-49
+    params=(c=0.187973, beta=2.121957, m=95.609300, delta=324.115966, p0=-0.776411, p1=0.409280, p2=0.013339)
+    I=9.63640341508407528 | Theta=9.63639794035824951 | H6=1.00883439042 | minE=15.7374 | Js=['0.0014807969527406', '0.0029225436168664', '0.0014807969527406', '0.0029225436168664']
+  Rand#13 (try 4675): HOLDS | B/err=408.630393746 | err=3.5243525828491e-5 | B=0.014401575836301 | maxJ=0.018720 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=0.344393, beta=1.308372, m=29.433609, delta=85.226804, p0=-0.593568, p1=0.554709, p2=-0.077332)
+    I=6.18700818569159663 | Theta=6.18697294216576814 | H6=1.01824228961 | minE=7.96129 | Js=['0.0097454334602496', '0.018719874106802', '0.0097454334602496', '0.018719874106802']
+  Rand#14 (try 5580): HOLDS | B/err=415.358759985 | err=9.677922553392e-5 | B=0.040198099110121 | maxJ=0.058835 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.115668, beta=2.430021, m=78.276457, delta=118.254624, p0=-0.677227, p1=0.139709, p2=0.130091)
+    I=5.40492005573073226 | Theta=5.40482327650519834 | H6=1.02302097594 | minE=9.72397 | Js=['0.018596532348423', '0.058834756428746', '0.018596532348423', '0.058834756428746']
+  Rand#10 (try 3871): HOLDS | B/err=352.998869196 | err=5.8085214385553e-7 | B=0.00020504014995095 | maxJ=0.000356 | dTheta=2.13821e-49 | wErr=2.13821e-49
+    params=(c=0.210847, beta=1.006592, m=109.954107, delta=1220.537996, p0=-0.362957, p1=0.268876, p2=0.099171)
+    I=31.6736603303233209 | Theta=31.673659749471177 | H6=1.00360514547 | minE=21.2294 | Js=['5.376696957419e-5', '0.00035621597211502', '5.376696957419e-5', '0.00035621597211502']
+  Rand#9 (try 5994): HOLDS | B/err=275.816559868 | err=1.1701023798483e-5 | B=0.0032273361310253 | maxJ=0.005948 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.436466, beta=0.495530, m=38.072095, delta=534.284314, p0=-0.192743, p1=0.521023, p2=0.061887)
+    I=32.1095030754119528 | Theta=32.1094913743881544 | H6=1.01145815255 | minE=9.45204 | Js=['0.00048001254145603', '0.0059478485392523', '0.00048001254145603', '0.0059478485392523']
+  Rand#15 (try 1069): HOLDS | B/err=426.704120374 | err=0.00059796728652706 | B=0.2551551050097 | maxJ=0.316852 | dTheta=1.06911e-49 | wErr=1.06911e-49
+    params=(c=0.312522, beta=0.767331, m=19.135854, delta=67.157919, p0=-0.408721, p1=0.503259, p2=0.050667)
+    I=8.43806607838035454 | Theta=8.43746811109382748 | H6=1.02916963989 | minE=4.85238 | Js=['0.091109102029412', '0.31685190077748', '0.091109102029412', '0.31685190077748']
+  Rand#16 (try 2752): HOLDS | B/err=435.58583724 | err=1.2625593004546e-5 | B=0.005499529499538 | maxJ=0.008771 | dTheta=6.41464e-50 | wErr=6.41464e-50
+    params=(c=0.343553, beta=2.859518, m=97.607522, delta=509.933605, p0=-0.843471, p1=0.237909, p2=0.092381)
+    I=11.254007354275004 | Theta=11.2539947286819994 | H6=1.01197768232 | minE=16.9199 | Js=['0.0021660088684219', '0.008771482682823', '0.0021660088684219', '0.008771482682823']
+  Other (try 756): HOLDS | B/err=506.393665835 | err=0.00046053745900398 | B=0.23321325211948 | maxJ=0.222362 | dTheta=7.48374e-50 | wErr=7.48374e-50
+    params=(c=0.277983, beta=1.664530, m=22.661184, delta=31.211769, p0=-0.509939, p1=0.273425, p2=0.029560)
+    I=3.1503537154004105 | Theta=3.14989317794140652 | H6=1.03312469251 | minE=5.31309 | Js=['0.1745910247018', '0.2223618694', '0.1745910247018', '0.2223618694']
+  Other (try 4631): HOLDS | B/err=507.437601968 | err=1.3279703183443e-5 | B=0.0067386207382509 | maxJ=0.013150 | dTheta=6.41464e-50 | wErr=6.41464e-50
+    params=(c=0.160053, beta=0.552699, m=30.326901, delta=114.484755, p0=-0.059332, p1=0.415436, p2=-0.133488)
+    I=12.21403896727465 | Theta=12.2140256875714665 | H6=1.01349966463 | minE=7.35735 | Js=['0.00019629739578065', '0.013150074470345', '0.00019629739578065', '0.013150074470345']
+  Rand#17 (try 799): HOLDS | B/err=436.987655205 | err=4.5783409717726e-8 | B=2.0006784859855e-5 | maxJ=0.000031 | dTheta=2.56585e-49 | wErr=2.56585e-49
+    params=(c=0.881165, beta=1.567833, m=137.457492, delta=4435.937871, p0=-0.818033, p1=0.645700, p2=-0.005836)
+    I=48.4947538301246873 | Theta=48.4947537843412776 | H6=1.00156763876 | minE=38.3287 | Js=['9.0011990969376e-6', '3.1011588552338e-5', '9.0011990969376e-6', '3.1011588552338e-5']
+  Rand#19 (try 3867): HOLDS | B/err=465.583038303 | err=3.9152401615233e-5 | B=0.018228694100888 | maxJ=0.033725 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.251767, beta=0.593190, m=19.945978, delta=67.512622, p0=-0.010010, p1=0.353906, p2=-0.139124)
+    I=8.83269240602398485 | Theta=8.83265325362236962 | H6=1.01877962146 | minE=5.7959 | Js=['0.0018566608454257', '0.033725448680734', '0.0018566608454257', '0.033725448680734']
+  Other (try 6340): HOLDS | B/err=511.101576431 | err=0.0015909723585174 | B=0.81314848049582 | maxJ=0.665689 | dTheta=2.40549e-50 | wErr=2.40549e-50
+    params=(c=0.712115, beta=2.572823, m=56.901572, delta=74.882223, p0=-1.430125, p1=0.161742, p2=0.116810)
+    I=1.75881451654596509 | Theta=1.76040548890448245 | H6=1.01383259104 | minE=13.2851 | Js=['0.66568937273438', '0.27559198680665', '0.66568937273438', '0.27559198680665']
+  Rand#18 (try 3): HOLDS | B/err=452.766030793 | err=1.3293882631127e-6 | B=0.00060190184727184 | maxJ=0.001199 | dTheta=6.84228e-49 | wErr=6.84228e-49
+    params=(c=0.298160, beta=0.380142, m=79.311447, delta=2250.085824, p0=0.051192, p1=0.451739, p2=0.049915)
+    I=78.9329330447239596 | Theta=78.9329317153356965 | H6=1.005904103 | minE=15.4134 | Js=['3.8659399808571e-6', '0.0011988589340475', '3.8659399808571e-6', '0.0011988589340475']
+  Rand#20 (try 2623): HOLDS | B/err=475.493858759 | err=2.6794247943896e-6 | B=0.00127405003474 | maxJ=0.001602 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.593967, beta=2.324939, m=115.155587, delta=1621.395297, p0=-0.733875, p1=0.312154, p2=-0.027921)
+    I=24.3545613480307573 | Theta=24.3545586686059629 | H6=1.00691741262 | minE=23.7584 | Js=['0.00094366840944473', '0.0016018368886482', '0.00094366840944473', '0.0016018368886482']
+  Other (try 6516): HOLDS | B/err=499.452894036 | err=0.00056813518254793 | B=0.28375676112727 | maxJ=0.387422 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.700218, beta=1.747152, m=65.785124, delta=937.089041, p0=-0.554408, p1=0.376468, p2=-0.125358)
+    I=24.9240071955397175 | Theta=24.9234390603571696 | H6=1.02030245226 | minE=10.3594 | Js=['0.027038316841509', '0.38742164682654', '0.027038316841509', '0.38742164682654']
+  Other (try 163): HOLDS | B/err=667.788605433 | err=0.00068069236340008 | B=0.45455860408372 | maxJ=0.478385 | dTheta=0.0 | wErr=0.0
+    params=(c=0.103996, beta=2.037244, m=72.618096, delta=111.591937, p0=-0.792615, p1=0.195535, p2=0.116074)
+    I=5.82469345151542294 | Theta=5.82401275915202286 | H6=1.02190210445 | minE=8.89502 | Js=['0.15604410543488', '0.4783849849168', '0.15604410543488', '0.4783849849168']
+  Other (try 3814): HOLDS | B/err=605.466063318 | err=0.00064690751592594 | B=0.39168054699867 | maxJ=0.402965 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=1.180143, beta=2.726419, m=52.930999, delta=554.778666, p0=-1.257794, p1=0.528240, p2=0.155655)
+    I=13.5919545334123493 | Theta=13.5913076258964233 | H6=1.02226666669 | minE=12.8143 | Js=['0.18401732421623', '0.40296471934783', '0.18401732421623', '0.40296471934783']
+  Other (try 3315): HOLDS | B/err=525.462795568 | err=9.083553742366e-8 | B=4.7730695431583e-5 | maxJ=0.000075 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.467520, beta=0.766326, m=65.680398, delta=993.788361, p0=-0.397947, p1=0.575766, p2=-0.038487)
+    I=30.0859893545603646 | Theta=30.0859892637248272 | H6=1.00201404404 | minE=21.0882 | Js=['2.0514054276921e-5', '7.4942808433244e-5', '2.0514054276921e-5', '7.4942808433244e-5']
+  Other (try 4355): HOLDS | B/err=654.305784154 | err=0.00106080652242 | B=0.69409184348804 | maxJ=0.690851 | dTheta=1.28293e-49 | wErr=1.28293e-49
+    params=(c=0.315429, beta=0.314978, m=24.009659, delta=251.863351, p0=-0.050926, p1=0.550792, p2=0.101582)
+    I=29.9140801511281424 | Theta=29.9130193446057225 | H6=1.00769824915 | minE=4.12076 | Js=['0.010951384497488', '0.69085113546888', '0.010951384497488', '0.69085113546888']
+  Other (try 5839): HOLDS | B/err=715.8443032 | err=0.00014523592654397 | B=0.1039663106365 | maxJ=0.168092 | dTheta=1.06911e-49 | wErr=1.06911e-49
+    params=(c=0.407306, beta=1.330370, m=31.582936, delta=138.917844, p0=-0.615173, p1=0.435319, p2=0.006398)
+    I=9.10071327638432851 | Theta=9.10056804045778454 | H6=1.02564337582 | minE=7.45148 | Js=['0.015772762795133', '0.16809237175464', '0.015772762795133', '0.16809237175464']
+  Other (try 1451): HOLDS | B/err=670.81782113 | err=9.8278580883299e-7 | B=0.00065927023491886 | maxJ=0.001205 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.913269, beta=2.104613, m=115.040347, delta=2631.855617, p0=-0.916013, p1=0.504226, p2=-0.002751)
+    I=33.5265710566508031 | Theta=33.5265700738649942 | H6=1.00510528559 | minE=27.5651 | Js=['0.00011194119758306', '0.0012054990757541', '0.00011194119758306', '0.0012054990757541']
+  Other (try 4400): HOLDS | B/err=693.843611183 | err=4.9353803324389e-8 | B=3.4243821124188e-5 | maxJ=0.000064 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.789022, beta=0.379991, m=63.241758, delta=662.049740, p0=-0.550776, p1=0.464147, p2=-0.119393)
+    I=14.4760214552010225 | Theta=14.4760215045548258 | H6=1.0003734085 | minE=36.2792 | Js=['6.421946242503e-5', '4.265072943224e-6', '6.421946242503e-5', '4.265072943224e-6']
+  Other (try 979): HOLDS | B/err=719.551469525 | err=0.00057464005666902 | B=0.41348309722403 | maxJ=0.440803 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=0.385333, beta=2.596064, m=58.742700, delta=191.984427, p0=-1.010648, p1=0.209997, p2=0.119421)
+    I=6.4851621627979782 | Theta=6.48458752274130918 | H6=1.01784167763 | minE=11.7642 | Js=['0.15753123940469', '0.44080287764894', '0.15753123940469', '0.44080287764894']
+  Other (try 4168): HOLDS | B/err=747.637906965 | err=0.0011411811572543 | B=0.853190291877 | maxJ=0.700535 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.775860, beta=2.536602, m=153.879772, delta=360.799907, p0=-1.837087, p1=0.044177, p2=0.097341)
+    I=2.99953140112094156 | Theta=2.9983902199636873 | H6=1.01092468203 | minE=24.6889 | Js=['0.2391214739709', '0.70053458041067', '0.2391214739709', '0.70053458041067']
+  Other (try 5933): HOLDS | B/err=776.946418979 | err=0.00060918927773189 | B=0.47330742781432 | maxJ=0.496379 | dTheta=3.20732e-50 | wErr=3.20732e-50
+    params=(c=0.946165, beta=1.295331, m=21.911178, delta=112.750672, p0=-0.995022, p1=0.618858, p2=0.159642)
+    I=7.21597167198924128 | Theta=7.21658086126697318 | H6=1.01651129948 | minE=8.1143 | Js=['0.49637890599158', '0.15194781931804', '0.49637890599158', '0.15194781931804']
+  Other (try 4704): HOLDS | B/err=796.397573951 | err=0.00068878946284208 | B=0.54855025717018 | maxJ=0.557578 | dTheta=3.20732e-50 | wErr=3.20732e-50
+    params=(c=1.336323, beta=2.704621, m=170.364915, delta=783.705054, p0=-1.923613, p1=0.028439, p2=0.110864)
+    I=4.53534900739155055 | Theta=4.53466021792870847 | H6=1.01097575174 | minE=31.8172 | Js=['0.14525783685462', '0.55757755335031', '0.14525783685462', '0.55757755335031']
+  Other (try 5704): HOLDS | B/err=745.934713624 | err=2.7934678454356e-9 | B=2.0837446373022e-6 | maxJ=0.000004 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=1.214229, beta=0.332700, m=157.166941, delta=5015.625799, p0=-0.906610, p1=0.550710, p2=0.002477)
+    I=36.9101093206659267 | Theta=36.9101093234593946 | H6=1.00005339484 | minE=92.4148 | Js=['4.0818103882547e-6', '8.5666384929632e-8', '4.0818103882547e-6', '8.5666384929632e-8']
+  Other (try 6215): HOLDS | B/err=763.293777375 | err=6.6789590285476e-7 | B=0.0005098007865836 | maxJ=0.000683 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.755302, beta=1.264797, m=62.439163, delta=930.928063, p0=-0.627258, p1=0.548056, p2=-0.050710)
+    I=23.9501353643879059 | Theta=23.950134696492003 | H6=1.00481449981 | minE=18.7228 | Js=['0.00033619953950903', '0.00068296724949984', '0.00033619953950903', '0.00068296724949984']
+  Other (try 6051): HOLDS | B/err=789.524531609 | err=0.00084669123664217 | B=0.66848350202705 | maxJ=0.633451 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=0.597743, beta=1.510726, m=32.047859, delta=202.495365, p0=-0.586494, p1=0.424982, p2=0.014605)
+    I=11.4478635960763765 | Theta=11.4470169048397343 | H6=1.00766162653 | minE=6.43821 | Js=['0.1509751323504', '0.63345129796529', '0.1509751323504', '0.63345129796529']
+  Other (try 5908): HOLDS | B/err=914.592115052 | err=0.00045437715211792 | B=0.415569760587 | maxJ=0.458518 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=0.832935, beta=0.781771, m=27.954962, delta=81.071002, p0=-1.047789, p1=0.258246, p2=0.133479)
+    I=3.78601963255242366 | Theta=3.78647400970454158 | H6=1.01071646312 | minE=10.3554 | Js=['0.45851847318331', '0.12986957499202', '0.45851847318331', '0.12986957499202']
+  Other (try 2091): HOLDS | B/err=823.198227344 | err=2.8652575438697e-6 | B=0.0023586749309977 | maxJ=0.004692 | dTheta=3.42114e-49 | wErr=3.42114e-49
+    params=(c=0.298414, beta=0.427101, m=72.109265, delta=1706.259609, p0=-0.114623, p1=0.620821, p2=0.005795)
+    I=64.8958792129469452 | Theta=64.8958763476894013 | H6=1.00880438784 | minE=13.5947 | Js=['9.1953664114113e-6', '0.0046915943385009', '9.1953664114113e-6', '0.0046915943385009']
+  Other (try 3534): HOLDS | B/err=968.773734282 | err=0.00020572062294595 | B=0.19929673611014 | maxJ=0.254829 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.612594, beta=1.357127, m=36.714651, delta=237.885179, p0=-0.826129, p1=0.380361, p2=0.110167)
+    I=11.0018340552483255 | Theta=11.0016283346253796 | H6=1.01636531339 | minE=10.2944 | Js=['0.079940803697582', '0.25482896875931', '0.079940803697582', '0.25482896875931']
+  Other (try 5579): HOLDS | B/err=1007.56751082 | err=5.9918367085836e-7 | B=0.00060371799976963 | maxJ=0.000768 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.354370, beta=2.896839, m=156.334576, delta=1216.389517, p0=-0.875509, p1=0.198361, p2=0.126106)
+    I=16.300140670090181 | Theta=16.3001400709065101 | H6=1.00389276638 | minE=29.1331 | Js=['0.00043903392602206', '0.00076781508664735', '0.00043903392602206', '0.00076781508664735']
+  Other (try 2173): HOLDS | B/err=1103.45198277 | err=0.00061308034117829 | B=0.67650471807093 | maxJ=0.600507 | dTheta=4.81098e-50 | wErr=4.81098e-50
+    params=(c=0.555430, beta=2.390628, m=19.992167, delta=34.774628, p0=-0.832842, p1=0.542079, p2=-0.109347)
+    I=2.85256496484440362 | Theta=2.85195188450322533 | H6=1.02725095171 | minE=5.22917 | Js=['0.24073628287325', '0.60050706327127', '0.24073628287325', '0.60050706327127']
+  Other (try 1768): HOLDS | B/err=1133.08595807 | err=0.00016495763896669 | B=0.18691118438876 | maxJ=0.234472 | dTheta=1.06911e-50 | wErr=1.06911e-50
+    params=(c=0.420342, beta=0.919693, m=17.913429, delta=38.707815, p0=-0.663805, p1=0.529038, p2=0.043469)
+    I=4.09431344388445509 | Theta=4.09447840152342179 | H6=1.01498171201 | minE=6.81742 | Js=['0.23447198630749', '0.084712522511758', '0.23447198630749', '0.084712522511758']
+  Other (try 1604): HOLDS | B/err=1086.77976122 | err=9.1066704172693e-8 | B=9.8969451016143e-5 | maxJ=0.000127 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=1.413513, beta=2.298765, m=172.088502, delta=7972.787252, p0=-1.270613, p1=0.772571, p2=0.118775)
+    I=58.2484221802724447 | Theta=58.2484220892057406 | H6=1.00216908085 | minE=43.9854 | Js=['7.048913129513e-5', '0.00012743386344682', '7.048913129513e-5', '0.00012743386344682']
+  Other (try 3338): HOLDS | B/err=1051.99404953 | err=7.8660934739568e-5 | B=0.082750835276756 | maxJ=0.119419 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=1.104328, beta=1.803891, m=42.978408, delta=508.077781, p0=-0.791404, p1=0.604785, p2=-0.072878)
+    I=16.6936244289128701 | Theta=16.6935457679781305 | H6=1.02417449218 | minE=10.6458 | Js=['0.033592839388722', '0.11941924684485', '0.033592839388722', '0.11941924684485']
+  Other (try 663): HOLDS | B/err=1101.80767344 | err=2.8429090751908e-6 | B=0.0031323390339403 | maxJ=0.006176 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.438160, beta=2.089627, m=165.737003, delta=3086.423711, p0=-0.763870, p1=0.262644, p2=0.059204)
+    I=38.1274559174397887 | Theta=38.1274530745307135 | H6=1.00826362892 | minE=26.1473 | Js=['5.9637914541922e-5', '0.0061763090846207', '5.9637914541922e-5', '0.0061763090846207']
+  Other (try 3687): HOLDS | B/err=1130.93832347 | err=3.5995654908166e-10 | B=4.0708865613899e-7 | maxJ=0.000000 | dTheta=6.84228e-49 | wErr=6.84228e-49
+    params=(c=0.654258, beta=0.249652, m=96.402768, delta=3819.849025, p0=-0.359621, p1=0.694550, p2=-0.069714)
+    I=70.6055220810673736 | Theta=70.6055220814273302 | H6=1.00011241748 | minE=48.5809 | Js=['4.7904449421972e-7', '3.3513256171009e-7', '4.7904449421972e-7', '3.3513256171009e-7']
+  Other (try 4971): HOLDS | B/err=1022.43174026 | err=7.0891443896583e-5 | B=0.072481662353051 | maxJ=0.127517 | dTheta=5.98699e-49 | wErr=5.98699e-49
+    params=(c=0.242132, beta=1.255045, m=183.069837, delta=2722.387982, p0=-0.410149, p1=-0.020744, p2=-0.004817)
+    I=38.3930503557721487 | Theta=38.3929794643282521 | H6=1.00589702972 | minE=31.166 | Js=['0.12751664372076', '0.0041016927229327', '0.12751664372076', '0.0041016927229327']
+  Other (try 6214): HOLDS | B/err=1138.50293773 | err=0.00010548297099475 | B=0.12009267235849 | maxJ=0.196352 | dTheta=2.56585e-49 | wErr=2.56585e-49
+    params=(c=0.442229, beta=0.557631, m=42.594087, delta=663.709524, p0=-0.487856, p1=0.631241, p2=0.119060)
+    I=36.2825925151986913 | Theta=36.2824870322276966 | H6=1.02282651214 | minE=8.09749 | Js=['0.010453679923584', '0.1963517804727', '0.010453679923584', '0.1963517804727']
+  Other (try 4227): HOLDS | B/err=1219.22417707 | err=0.0014195377595129 | B=1.7307347566644 | maxJ=0.947080 | dTheta=3.20732e-50 | wErr=3.20732e-50
+    params=(c=0.279196, beta=0.711209, m=10.210605, delta=16.282722, p0=-0.357108, p1=0.615447, p2=-0.092121)
+    I=3.8574137267492187 | Theta=3.85599418898970577 | H6=1.0162902465 | minE=2.97155 | Js=['0.27773610100593', '0.94707972893031', '0.27773610100593', '0.94707972893031']
+  Other (try 1164): HOLDS | B/err=1161.49230624 | err=1.2642040911402e-8 | B=1.4683633253797e-5 | maxJ=0.000028 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=1.032947, beta=0.799597, m=127.372662, delta=2125.744880, p0=-0.830272, p1=0.443015, p2=-0.080676)
+    I=20.0339963779164196 | Theta=20.0339963905584605 | H6=1.00020770546 | minE=66.6497 | Js=['2.8300503500515e-5', '1.0661614543457e-6', '2.8300503500515e-5', '1.0661614543457e-6']
+  Other (try 1857): HOLDS | B/err=1290.4865015 | err=9.5880931469598e-5 | B=0.12373304781277 | maxJ=0.204600 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=0.263146, beta=0.775755, m=21.554579, delta=66.160366, p0=-0.305364, p1=0.677041, p2=-0.088838)
+    I=7.7741191433890592 | Theta=7.7740232624575896 | H6=1.01842270847 | minE=5.29285 | Js=['0.006447603098841', '0.20460025005069', '0.006447603098841', '0.20460025005069']
+  Other (try 1052): HOLDS | B/err=1361.36588024 | err=4.1601191940602e-7 | B=0.00056634443285432 | maxJ=0.001078 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.759868, beta=0.381619, m=38.403295, delta=317.190991, p0=-0.723412, p1=0.645309, p2=0.055439)
+    I=12.0240033360267468 | Theta=12.0240037520386663 | H6=1.00063909723 | minE=21.028 | Js=['0.0010782520669668', '5.3562049087487e-5', '0.0010782520669668', '5.3562049087487e-5']
+  Other (try 4840): HOLDS | B/err=1387.00640585 | err=4.4729976151917e-6 | B=0.0062040763456018 | maxJ=0.012138 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.254247, beta=1.559168, m=81.745135, delta=490.117653, p0=-0.611474, p1=0.312948, p2=-0.041459)
+    I=15.1803286992589389 | Theta=15.1803242262613237 | H6=1.01075522113 | minE=15.2576 | Js=['0.00015822759738553', '0.012138497188078', '0.00015822759738553', '0.012138497188078']
+  Other (try 182): HOLDS | B/err=1402.14455 | err=0.00041799859627629 | B=0.58609445367708 | maxJ=0.493695 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=0.382122, beta=0.266919, m=15.984680, delta=51.504772, p0=-0.409147, p1=0.178850, p2=0.146274)
+    I=6.48965222520953592 | Theta=6.48923422661325963 | H6=1.01193408549 | minE=6.13143 | Js=['0.31131427126274', '0.49369514838581', '0.31131427126274', '0.49369514838581']
+  Other (try 2711): HOLDS | B/err=1330.63691196 | err=3.0072898052772e-9 | B=4.0016108198704e-6 | maxJ=0.000005 | dTheta=5.13171e-49 | wErr=5.13171e-49
+    params=(c=0.524558, beta=0.815772, m=149.157979, delta=5581.630357, p0=-0.446654, p1=0.472619, p2=0.129219)
+    I=71.6640212911386682 | Theta=71.6640212881313784 | H6=1.00050820351 | minE=45.6718 | Js=['5.0280812356687e-6', '2.9751148043137e-6', '5.0280812356687e-6', '2.9751148043137e-6']
+  Other (try 4125): HOLDS | B/err=1577.01190974 | err=0.00099274031858466 | B=1.5655633056917 | maxJ=0.927419 | dTheta=5.34553e-50 | wErr=5.34553e-50
+    params=(c=0.532364, beta=1.404182, m=18.770981, delta=58.827562, p0=-0.755298, p1=0.693460, p2=-0.022969)
+    I=5.70260367803663381 | Theta=5.70161093771804916 | H6=0.999556850299 | minE=4.62844 | Js=['0.20632796957498', '0.92741891114663', '0.20632796957498', '0.92741891114663']
+  Other (try 2364): HOLDS | B/err=1680.02691518 | err=0.00028584438260777 | B=0.480226256333 | maxJ=0.533143 | dTheta=1.49675e-49 | wErr=1.49675e-49
+    params=(c=1.014260, beta=2.201529, m=56.103420, delta=603.895852, p0=-1.287374, p1=0.607847, p2=0.065963)
+    I=14.6906365771795959 | Theta=14.6903507327969881 | H6=1.01405613472 | minE=13.9279 | Js=['0.086356249749891', '0.53314254496886', '0.086356249749891', '0.53314254496886']
+  Other (try 2159): HOLDS | B/err=1660.84206361 | err=1.009366000753e-6 | B=0.0016763975116293 | maxJ=0.002867 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.575440, beta=0.203358, m=16.370120, delta=123.538905, p0=-0.114702, p1=0.673450, p2=-0.063102)
+    I=14.7603235345242585 | Theta=14.7603245438902593 | H6=1.00206266031 | minE=8.38824 | Js=['0.0028669041443955', '0.00047954219362792', '0.0028669041443955', '0.00047954219362792']
+  Other (try 5332): HOLDS | B/err=1822.48024859 | err=0.00032311240605251 | B=0.5888659781047 | maxJ=0.608291 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=1.036190, beta=1.534157, m=21.882094, delta=74.487890, p0=-1.150982, p1=0.659259, p2=0.074148)
+    I=4.2400365241335841 | Theta=4.24035963653963661 | H6=1.01273294586 | minE=8.84101 | Js=['0.60829095047355', '0.086929804597572', '0.60829095047355', '0.086929804597572']
+  Other (try 1580): HOLDS | B/err=1732.37462393 | err=2.0268713846545e-8 | B=3.5113005527482e-5 | maxJ=0.000047 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=1.327372, beta=0.228348, m=121.273872, delta=1434.768656, p0=-1.127353, p1=0.321759, p2=-0.087444)
+    I=12.1657010986025502 | Theta=12.1657011188712641 | H6=1.00072095207 | minE=57.4473 | Js=['4.6869995069083e-5', '2.3353959275139e-5', '4.6869995069083e-5', '2.3353959275139e-5']
+  Other (try 3056): HOLDS | B/err=1859.09080904 | err=1.1097794564766e-7 | B=0.00020631807875977 | maxJ=0.000370 | dTheta=1.28293e-49 | wErr=1.28293e-49
+    params=(c=1.503150, beta=0.232597, m=105.448086, delta=1432.629300, p0=-1.196255, p1=0.341106, p2=0.004138)
+    I=13.4803374972187016 | Theta=13.4803376081966472 | H6=1.0007285317 | minE=52.1009 | Js=['0.00037021416495731', '4.2317830152363e-5', '0.00037021416495731', '4.2317830152363e-5']
+  Other (try 4122): HOLDS | B/err=1628.04517294 | err=5.4006060495962e-5 | B=0.087924306099904 | maxJ=0.096864 | dTheta=5.98699e-49 | wErr=5.98699e-49
+    params=(c=1.625747, beta=0.882051, m=43.607958, delta=1130.665373, p0=-0.753709, p1=0.801672, p2=-0.037755)
+    I=40.9214231102441885 | Theta=40.9213691041836925 | H6=1.02172297098 | minE=9.87743 | Js=['0.067844714564178', '0.096863962911409', '0.067844714564178', '0.096863962911409']
+  Other (try 1014): HOLDS | B/err=2042.18057057 | err=2.1848815463667e-5 | B=0.044619226429973 | maxJ=0.082318 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.239051, beta=0.792802, m=47.539816, delta=335.356088, p0=-0.358462, p1=0.336085, p2=0.039922)
+    I=19.441894200802622 | Theta=19.4418723519871583 | H6=1.01667613547 | minE=9.48233 | Js=['0.0015405023329182', '0.082318249463664', '0.0015405023329182', '0.082318249463664']
+  Other (try 6246): HOLDS | B/err=2226.85721683 | err=0.00016800140165487 | B=0.37411513371354 | maxJ=0.480319 | dTheta=0.0 | wErr=0.0
+    params=(c=0.444647, beta=2.796605, m=47.399753, delta=156.019559, p0=-0.918438, p1=0.349140, p2=-0.057044)
+    I=6.2261940160208998 | Theta=6.22602601461924493 | H6=1.01890421205 | minE=9.14857 | Js=['0.010947320925249', '0.48031940880044', '0.010947320925249', '0.48031940880044']
+  Other (try 4948): HOLDS | B/err=2322.11254843 | err=8.1024944362076e-5 | B=0.18814904003881 | maxJ=0.197704 | dTheta=5.34553e-50 | wErr=5.34553e-50
+    params=(c=1.223184, beta=1.667681, m=47.518467, delta=170.574347, p0=-1.380190, p1=0.256446, p2=0.033372)
+    I=3.83702279823607559 | Theta=3.83694177329171351 | H6=1.0125767065 | minE=16.1912 | Js=['0.13075001501279', '0.19770447023375', '0.13075001501279', '0.19770447023375']
+  Other (try 587): HOLDS | B/err=2251.44329094 | err=3.3743825555264e-6 | B=0.0075972309657143 | maxJ=0.011565 | dTheta=0.0 | wErr=0.0
+    params=(c=0.126269, beta=0.682221, m=39.360346, delta=102.718765, p0=-0.215231, p1=0.202713, p2=0.094223)
+    I=9.04522313273763828 | Theta=9.04521975835508276 | H6=1.00872729954 | minE=9.28744 | Js=['0.0035190382117333', '0.011565022239729', '0.0035190382117333', '0.011565022239729']
+  Other (try 2368): HOLDS | B/err=1995.24923731 | err=1.6019640364359e-8 | B=3.1963175219047e-5 | maxJ=0.000055 | dTheta=3.42114e-49 | wErr=3.42114e-49
+    params=(c=1.249260, beta=0.905965, m=150.512960, delta=11114.360951, p0=-0.754942, p1=0.723535, p2=0.033143)
+    I=115.434979713917963 | Theta=115.434979697898323 | H6=1.00137039966 | minE=39.2888 | Js=['9.2413090963665e-6', '5.4682734557135e-5', '9.2413090963665e-6', '5.4682734557135e-5']
+  Other (try 6347): HOLDS | B/err=2359.0968083 | err=6.7254818966844e-8 | B=0.00015866062876773 | maxJ=0.000211 | dTheta=1.06911e-49 | wErr=1.06911e-49
+    params=(c=0.701654, beta=2.027835, m=95.089212, delta=799.826635, p0=-0.955767, p1=0.501030, p2=-0.133077)
+    I=12.2865690446173461 | Theta=12.286569111872165 | H6=1.00233384672 | minE=31.3807 | Js=['0.00010588947023506', '0.0002113898582939', '0.00010588947023506', '0.0002113898582939']
+  Other (try 3292): HOLDS | B/err=2450.33492961 | err=2.8624523394203e-7 | B=0.00070139669516139 | maxJ=0.001396 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.265229, beta=1.689647, m=134.911182, delta=1210.943644, p0=-0.590134, p1=0.223399, p2=-0.062158)
+    I=22.0113747147361068 | Theta=22.0113744284908728 | H6=1.00486940642 | minE=25.3345 | Js=['5.7834341217674e-6', '0.0013955479053901', '5.7834341217674e-6', '0.0013955479053901']
+  Other (try 3321): HOLDS | B/err=2533.34198061 | err=8.447039697118e-8 | B=0.00021399240276563 | maxJ=0.000318 | dTheta=2.56585e-49 | wErr=2.56585e-49
+    params=(c=0.307816, beta=0.259866, m=23.658398, delta=134.953846, p0=0.050750, p1=0.404598, p2=-0.099825)
+    I=13.2020692027571567 | Theta=13.2020692872275537 | H6=1.00234702024 | minE=11.2671 | Js=['0.00010961320832586', '0.00031828658936477', '0.00010961320832586', '0.00031828658936477']
+  Other (try 4015): HOLDS | B/err=2476.74843234 | err=3.1840284786418e-7 | B=0.00078860375430134 | maxJ=0.001218 | dTheta=1.28293e-49 | wErr=1.28293e-49
+    params=(c=1.479312, beta=0.984605, m=62.723208, delta=980.678354, p0=-1.071398, p1=0.610656, p2=-0.101837)
+    I=17.5474994132740156 | Theta=17.5474997316768635 | H6=1.00200952906 | minE=28.1856 | Js=['0.0012177700669388', '0.00035822804650985', '0.0012177700669388', '0.00035822804650985']
+  Other (try 2019): HOLDS | B/err=2799.57280615 | err=5.0421662512829e-5 | B=0.14115911521167 | maxJ=0.211715 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=0.868609, beta=1.381655, m=21.750335, delta=74.320193, p0=-0.774770, p1=0.524582, p2=-0.117188)
+    I=4.64999668032563325 | Theta=4.65004710198814608 | H6=1.01386532117 | minE=8.99159 | Js=['0.21171471551217', '0.030702129847391', '0.21171471551217', '0.030702129847391']
+  Other (try 4571): HOLDS | B/err=2807.94418531 | err=5.7854905152434e-6 | B=0.016245334451447 | maxJ=0.025138 | dTheta=6.41464e-50 | wErr=6.41464e-50
+    params=(c=0.154946, beta=1.198815, m=48.954484, delta=92.061527, p0=-0.472035, p1=0.109769, p2=0.109086)
+    I=5.70884855906809112 | Theta=5.70884277357757587 | H6=1.01052948361 | minE=10.6676 | Js=['0.006835410459572', '0.025138032905832', '0.006835410459572', '0.025138032905832']
+  Other (try 2331): HOLDS | B/err=2714.50029266 | err=3.4763369893302e-10 | B=9.4365177749044e-7 | maxJ=0.000002 | dTheta=5.13171e-49 | wErr=5.13171e-49
+    params=(c=0.304028, beta=0.524247, m=106.547010, delta=2030.472719, p0=-0.118961, p1=0.410736, p2=-0.094798)
+    I=44.3919320008193106 | Theta=44.3919320004716769 | H6=1.00036811124 | minE=39.1587 | Js=['2.8122821995479e-7', '1.6060733411033e-6', '2.8122821995479e-7', '1.6060733411033e-6']
+  Other (try 2263): HOLDS | B/err=2829.50349728 | err=1.1421964525941e-5 | B=0.032318488571904 | maxJ=0.061191 | dTheta=1.28293e-49 | wErr=1.28293e-49
+    params=(c=0.559082, beta=2.752207, m=105.367004, delta=1111.600301, p0=-0.923849, p1=0.531614, p2=0.052505)
+    I=18.6548348795048761 | Theta=18.6548234575403502 | H6=1.01572126485 | minE=17.5321 | Js=['0.00051792262957284', '0.061190995596783', '0.00051792262957284', '0.061190995596783']
+  Other (try 4728): HOLDS | B/err=2902.8380288 | err=7.7911927039843e-5 | B=0.22616570470824 | maxJ=0.339851 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.178229, beta=1.698668, m=123.220104, delta=930.688980, p0=-0.643965, p1=0.314748, p2=-0.031727)
+    I=24.0120517999939197 | Theta=24.0119738880668799 | H6=1.015644538 | minE=12.8087 | Js=['0.00011328064348173', '0.33985065531374', '0.00011328064348173', '0.33985065531374']
+  Other (try 1234): HOLDS | B/err=2585.57298131 | err=9.4727290695593e-6 | B=0.024492432341525 | maxJ=0.046959 | dTheta=1.28293e-49 | wErr=1.28293e-49
+    params=(c=0.583452, beta=0.575268, m=36.083200, delta=519.062949, p0=-0.185483, p1=0.622233, p2=-0.155188)
+    I=29.0758740174976126 | Theta=29.0758645447685431 | H6=1.01114122611 | minE=9.7339 | Js=['0.00031795434318987', '0.0469594350843', '0.00031795434318987', '0.0469594350843']
+  Other (try 4220): HOLDS | B/err=3172.62303086 | err=1.5321396196976e-5 | B=0.048609014439451 | maxJ=0.058380 | dTheta=5.34553e-50 | wErr=5.34553e-50
+    params=(c=0.344660, beta=1.800391, m=37.958677, delta=87.462301, p0=-0.595698, p1=0.178767, p2=-0.042492)
+    I=4.75141543330748772 | Theta=4.75140011191129074 | H6=1.01767302035 | minE=9.55553 | Js=['0.035225169307553', '0.058380025892189', '0.035225169307553', '0.058380025892189']
+  Other (try 100): HOLDS | B/err=3273.01310802 | err=3.469769207e-7 | B=0.0011356600096328 | maxJ=0.001805 | dTheta=0.0 | wErr=0.0
+    params=(c=1.201237, beta=2.749181, m=93.193104, delta=1129.494062, p0=-1.212100, p1=0.528577, p2=0.075479)
+    I=14.1725398022974424 | Theta=14.1725401492743631 | H6=1.00236335907 | minE=32.8702 | Js=['0.001804633553329', '0.00046407941974149', '0.001804633553329', '0.00046407941974149']
+  Other (try 6408): HOLDS | B/err=2914.23632357 | err=1.804309854891e-10 | B=5.2581853180933e-7 | maxJ=0.000001 | dTheta=1.02634e-48 | wErr=1.02634e-48
+    params=(c=1.038869, beta=0.308611, m=141.740413, delta=8214.039728, p0=-0.751517, p1=0.738369, p2=0.124190)
+    I=84.2371651422395395 | Theta=84.2371651424199705 | H6=1.00003120943 | minE=74.6529 | Js=['1.008852455998e-6', '4.2783842909812e-8', '1.008852455998e-6', '4.2783842909812e-8']
+  Other (try 2166): HOLDS | B/err=3770.65409455 | err=0.00031955556120586 | B=1.204933485296 | maxJ=0.863825 | dTheta=0.0 | wErr=0.0
+    params=(c=0.418210, beta=1.448960, m=42.372059, delta=256.268713, p0=-0.693868, p1=0.290342, p2=0.124670)
+    I=12.6051218526950318 | Theta=12.604802297133826 | H6=1.01709052703 | minE=8.35966 | Js=['0.086496438350763', '0.86382488342183', '0.086496438350763', '0.86382488342183']
+  Other (try 2828): HOLDS | B/err=4087.45808191 | err=0.00037375842113628 | B=1.5277218791561 | maxJ=0.914875 | dTheta=5.34553e-51 | wErr=5.34553e-51
+    params=(c=0.610601, beta=0.359007, m=7.772921, delta=14.195130, p0=-0.460332, p1=0.525905, p2=-0.048386)
+    I=2.99270088446623535 | Theta=2.99307464288737162 | H6=1.01250065315 | minE=4.18037 | Js=['0.91487504258508', '0.24369782343496', '0.91487504258508', '0.24369782343496']
+  Other (try 6007): HOLDS | B/err=3579.99067046 | err=2.7414401943009e-6 | B=0.0098143303192305 | maxJ=0.014289 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=1.528340, beta=2.596812, m=64.525979, delta=1014.866658, p0=-1.162046, p1=0.744518, p2=0.053190)
+    I=18.5341576966831581 | Theta=18.5341549552429638 | H6=1.0118324727 | minE=17.7779 | Js=['0.0051650611848533', '0.014288918830367', '0.0051650611848533', '0.014288918830367']
+  Other (try 2691): HOLDS | B/err=4292.6860155 | err=7.4571105160596e-6 | B=0.032011034028337 | maxJ=0.045020 | dTheta=1.06911e-50 | wErr=1.06911e-50
+    params=(c=0.717538, beta=0.892764, m=24.930330, delta=104.390529, p0=-0.764338, p1=0.452379, p2=-0.061113)
+    I=6.23023789802851879 | Theta=6.23024535513903485 | H6=1.01113873712 | minE=10.1979 | Js=['0.017210478743257', '0.04501969731621', '0.017210478743257', '0.04501969731621']
+  Other (try 288): HOLDS | B/err=3494.80990947 | err=1.5514397359622e-5 | B=0.054219869631887 | maxJ=0.099037 | dTheta=7.69756e-49 | wErr=7.69756e-49
+    params=(c=1.190979, beta=1.637839, m=120.178193, delta=4988.545143, p0=-0.740121, p1=0.608409, p2=-0.010044)
+    I=61.1731883986598965 | Theta=61.1731728842625369 | H6=1.0155118333 | minE=19.6836 | Js=['0.0015238198164645', '0.099036649080821', '0.0015238198164645', '0.099036649080821']
+  Other (try 2637): HOLDS | B/err=4333.06917359 | err=5.3759973576151e-6 | B=0.023294568427588 | maxJ=0.032488 | dTheta=3.20732e-50 | wErr=3.20732e-50
+    params=(c=0.399685, beta=0.831068, m=24.354652, delta=75.793049, p0=-0.560613, p1=0.453350, p2=0.075527)
+    I=6.09405602814320409 | Theta=6.09406140414056171 | H6=1.00790532222 | minE=9.33386 | Js=['0.032487770309704', '0.013161175541829', '0.032487770309704', '0.013161175541829']
+  Other (try 3375): HOLDS | B/err=3725.97384564 | err=2.2417020765001e-6 | B=0.0083525233067593 | maxJ=0.016274 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.477087, beta=2.258489, m=152.368397, delta=2518.289600, p0=-0.528722, p1=0.353136, p2=-0.073861)
+    I=32.0481416503842054 | Theta=32.0481394086821289 | H6=1.01105495298 | minE=23.7687 | Js=['0.00023002848024589', '0.016274162670477', '0.00023002848024589', '0.016274162670477']
+  Other (try 2654): HOLDS | B/err=4477.04887374 | err=2.3264625810531e-7 | B=0.0010415686678305 | maxJ=0.001374 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.362094, beta=0.230067, m=33.251901, delta=549.060948, p0=-0.187380, p1=0.748292, p2=0.109360)
+    I=43.1553058992579563 | Theta=43.1553056666116982 | H6=1.00329342068 | minE=10.5578 | Js=['0.00070778146740253', '0.0013735636701074', '0.00070778146740253', '0.0013735636701074']
+  Other (try 3015): HOLDS | B/err=4520.18576934 | err=6.6009161520038e-7 | B=0.00298373672549 | maxJ=0.004437 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.395588, beta=1.597886, m=74.782084, delta=511.443990, p0=-0.870791, p1=0.487606, p2=-0.001847)
+    I=13.6677575762501376 | Theta=13.6677569161585224 | H6=1.0060670257 | minE=18.8673 | Js=['0.0015136054108887', '0.0044373367660746', '0.0015136054108887', '0.0044373367660746']
+  Other (try 4317): HOLDS | B/err=4670.97586259 | err=0.00010768249070863 | B=0.50298231492338 | maxJ=0.429725 | dTheta=1.60366e-50 | wErr=1.60366e-50
+    params=(c=0.551197, beta=1.459565, m=17.457348, delta=40.029753, p0=-0.651863, p1=0.426682, p2=-0.054279)
+    I=3.89175700533268973 | Theta=3.8916493228419811 | H6=1.02507203329 | minE=5.54673 | Js=['0.29773530673566', '0.42972461095133', '0.29773530673566', '0.42972461095133']
+  Other (try 4283): HOLDS | B/err=4696.93505815 | err=1.479410624418e-5 | B=0.069486956272236 | maxJ=0.077544 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=1.156538, beta=1.209516, m=61.114979, delta=1495.804014, p0=-0.855285, p1=0.559522, p2=0.134841)
+    I=37.2398891177432322 | Theta=37.239874323636988 | H6=1.01617650442 | minE=13.8965 | Js=['0.054372519934935', '0.077544441226906', '0.054372519934935', '0.077544441226906']
+  Other (try 5867): HOLDS | B/err=4903.25620355 | err=3.3424222472149e-6 | B=0.016388752618533 | maxJ=0.022681 | dTheta=1.06911e-49 | wErr=1.06911e-49
+    params=(c=0.881639, beta=0.637348, m=31.667179, delta=286.896627, p0=-0.923474, p1=0.606269, p2=0.118873)
+    I=13.1829907918534539 | Theta=13.1829941342757011 | H6=1.00473021023 | minE=13.3829 | Js=['0.022680761993968', '0.0096349302356356', '0.022680761993968', '0.0096349302356356']
+  Other (try 4904): HOLDS | B/err=4772.26437021 | err=2.0635903858596e-7 | B=0.00098479988731393 | maxJ=0.001877 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.249676, beta=0.613065, m=46.251925, delta=301.605417, p0=0.026178, p1=0.269095, p2=-0.042605)
+    I=16.6165013219144258 | Theta=16.6165011155553872 | H6=1.00260351557 | minE=14.8597 | Js=['0.0018773044848672', '8.9642746096003e-5', '0.0018773044848672', '8.9642746096003e-5']
+  Other (try 1528): HOLDS | B/err=4857.00098564 | err=1.9335826520028e-5 | B=0.093914128465987 | maxJ=0.164549 | dTheta=2.13821e-49 | wErr=2.13821e-49
+    params=(c=0.581977, beta=1.443631, m=55.429307, delta=578.387485, p0=-0.656725, p1=0.653157, p2=-0.009017)
+    I=18.8514485037157236 | Theta=18.8514291678892036 | H6=1.01440293513 | minE=11.3617 | Js=['0.00045764958134264', '0.16454898698842', '0.00045764958134264', '0.16454898698842']
+  Other (try 4132): HOLDS | B/err=5148.40239492 | err=1.3816653167097e-6 | B=0.0071133690255291 | maxJ=0.009485 | dTheta=7.48374e-50 | wErr=7.48374e-50
+    params=(c=0.505091, beta=2.002511, m=38.419211, delta=99.038136, p0=-0.794347, p1=0.502197, p2=-0.080643)
+    I=4.35877655374819206 | Theta=4.35877517208287535 | H6=1.01001326415 | minE=11.9958 | Js=['0.0094854188770429', '0.004657092727443', '0.0094854188770429', '0.004657092727443']
+  Other (try 1012): HOLDS | B/err=5368.51824353 | err=6.9434487654474e-6 | B=0.037276031370296 | maxJ=0.040360 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=0.522623, beta=1.056028, m=23.099315, delta=58.783493, p0=-0.733170, p1=0.495370, p2=-0.042000)
+    I=4.28041005148723639 | Theta=4.28041699493600184 | H6=1.0113705851 | minE=9.093 | Js=['0.040359570507848', '0.032145048842071', '0.040359570507848', '0.032145048842071']
+  Other (try 1572): HOLDS | B/err=5322.04771417 | err=4.5516651724713e-6 | B=0.024224179226838 | maxJ=0.034615 | dTheta=6.41464e-50 | wErr=6.41464e-50
+    params=(c=0.489113, beta=2.322243, m=56.666962, delta=220.798901, p0=-0.884885, p1=0.235128, p2=0.054794)
+    I=6.83063799908962197 | Theta=6.8306334474244495 | H6=1.01212324717 | minE=14.4479 | Js=['0.012789418830622', '0.034615298618675', '0.012789418830622', '0.034615298618675']
+  Other (try 3704): HOLDS | B/err=4902.82104771 | err=1.4144725447715e-8 | B=6.9349057639099e-5 | maxJ=0.000121 | dTheta=0.0 | wErr=0.0
+    params=(c=1.671623, beta=1.100352, m=128.896412, delta=7756.555261, p0=-0.989361, p1=0.793540, p2=0.128200)
+    I=80.7349124807131332 | Theta=80.7349124665684077 | H6=1.00067430516 | minE=44.9503 | Js=['0.00012123232692606', '1.745453600507e-5', '0.00012123232692606', '1.745453600507e-5']
+  Other (try 3618): HOLDS | B/err=5912.05858606 | err=9.4978212474179e-6 | B=0.056151675654637 | maxJ=0.061726 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=0.957273, beta=0.696128, m=37.575165, delta=392.916558, p0=-1.015231, p1=0.483096, p2=0.133414)
+    I=14.5804263206850231 | Theta=14.5804168228637757 | H6=1.00897527214 | minE=13.8849 | Js=['0.045962899850613', '0.061725528598386', '0.045962899850613', '0.061725528598386']
+  Other (try 3084): HOLDS | B/err=6411.11979818 | err=4.6538006743297e-6 | B=0.029836073639976 | maxJ=0.041246 | dTheta=1.06911e-50 | wErr=1.06911e-50
+    params=(c=0.338186, beta=0.985373, m=31.850859, delta=100.599875, p0=-0.702486, p1=0.496564, p2=-0.043208)
+    I=6.66901446006155699 | Theta=6.66900980626088266 | H6=1.01199055252 | minE=9.86486 | Js=['0.01689720188942', '0.041246313425497', '0.01689720188942', '0.041246313425497']
+  Other (try 553): HOLDS | B/err=5452.7191764 | err=6.1432197099226e-7 | B=0.003349725191716 | maxJ=0.004503 | dTheta=1.28293e-49 | wErr=1.28293e-49
+    params=(c=0.678278, beta=0.271768, m=17.965461, delta=174.100387, p0=-0.302232, p1=0.777724, p2=0.062460)
+    I=19.1557275480129488 | Theta=19.1557269336909778 | H6=1.00366477075 | minE=7.72063 | Js=['0.004502695230255', '0.0021779409255421', '0.004502695230255', '0.0021779409255421']
+  Other (try 1615): HOLDS | B/err=5403.86642536 | err=2.2591459544887e-8 | B=0.00012208122973448 | maxJ=0.000185 | dTheta=4.27642e-49 | wErr=4.27642e-49
+    params=(c=1.373268, beta=2.838430, m=143.365108, delta=3396.088006, p0=-1.128112, p1=0.554367, p2=-0.057044)
+    I=26.9989499601381628 | Theta=26.9989499827296224 | H6=1.00144115607 | minE=47.4797 | Js=['0.00018504349803229', '5.9090658563479e-5', '0.00018504349803229', '5.9090658563479e-5']
+  Other (try 4157): HOLDS | B/err=6140.63603406 | err=3.8271320033324e-5 | B=0.23501024686775 | maxJ=0.243900 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=1.171487, beta=0.774114, m=18.816725, delta=98.807875, p0=-0.898953, p1=0.597892, p2=-0.120491)
+    I=6.67667678155946716 | Theta=6.67671505287950049 | H6=1.01193371623 | minE=8.11855 | Js=['0.24389993112279', '0.15316492524248', '0.24389993112279', '0.15316492524248']
+  Other (try 331): HOLDS | B/err=5975.18611896 | err=1.4944695968715e-7 | B=0.00089297339904287 | maxJ=0.001605 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=1.573252, beta=2.003807, m=90.976588, delta=1642.964908, p0=-1.147956, p1=0.573257, p2=-0.062306)
+    I=19.3775983089032195 | Theta=19.3775984583501792 | H6=1.00172631626 | minE=36.7757 | Js=['0.0016051837474878', '0.00017880453803986', '0.0016051837474878', '0.00017880453803986']
+  Other (try 2287): HOLDS | B/err=6262.58186242 | err=5.8698073137627e-6 | B=0.036760148819077 | maxJ=0.069578 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.225376, beta=1.445243, m=98.225200, delta=753.953115, p0=-0.453369, p1=0.363852, p2=0.093652)
+    I=21.0989816172802668 | Theta=21.098975747472953 | H6=1.01468290669 | minE=14.0462 | Js=['0.00013454405722696', '0.069578011570004', '0.00013454405722696', '0.069578011570004']
+  Other (try 2788): HOLDS | B/err=6471.83515091 | err=1.0268542628042e-6 | B=0.006645631512882 | maxJ=0.013125 | dTheta=2.13821e-49 | wErr=2.13821e-49
+    params=(c=0.570225, beta=1.236607, m=79.322401, delta=1281.813465, p0=-0.641060, p1=0.448619, p2=-0.088494)
+    I=29.4814713811719379 | Theta=29.4814703543176751 | H6=1.0094680101 | minE=18.6048 | Js=['3.556063021452e-5', '0.013125354366537', '3.556063021452e-5', '0.013125354366537']
+  Other (try 4797): HOLDS | B/err=6477.56246723 | err=8.3379043993999e-6 | B=0.054009296592934 | maxJ=0.083899 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=0.301646, beta=0.430392, m=15.947854, delta=46.105645, p0=-0.259376, p1=0.380896, p2=0.172152)
+    I=6.65112372750419724 | Theta=6.65113206540859664 | H6=1.00749198554 | minE=6.72616 | Js=['0.083898957870678', '0.01827340521183', '0.083898957870678', '0.01827340521183']
+  Other (try 3856): HOLDS | B/err=6510.02414506 | err=1.6091536033334e-8 | B=0.0001047562881081 | maxJ=0.000106 | dTheta=1.06911e-50 | wErr=1.06911e-50
+    params=(c=0.783263, beta=0.386834, m=107.272833, delta=630.898764, p0=-0.972216, p1=0.118892, p2=0.064004)
+    I=7.61945454494311115 | Theta=7.61945452885157512 | H6=1.00102152939 | minE=45.1618 | Js=['0.00010573089036675', '0.00010376522501742', '0.00010573089036675', '0.00010376522501742']
+  Other (try 1399): HOLDS | B/err=6505.48535575 | err=3.0544115540658e-8 | B=0.00019870429635422 | maxJ=0.000334 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=1.278301, beta=2.619448, m=148.951231, delta=3125.905214, p0=-1.389705, p1=0.642467, p2=0.117543)
+    I=23.965045253374912 | Theta=23.9650452839190275 | H6=1.0008944286 | minE=53.4934 | Js=['0.00033394056397071', '6.3381359863455e-5', '0.00033394056397071', '6.3381359863455e-5']
+  Other (try 2727): HOLDS | B/err=6711.44608374 | err=1.0488537497365e-6 | B=0.0070393253910829 | maxJ=0.013856 | dTheta=0.0 | wErr=0.0
+    params=(c=0.210591, beta=2.413205, m=135.283611, delta=609.825222, p0=-0.783999, p1=0.099636, p2=0.017083)
+    I=12.0469676141507504 | Theta=12.0469665652970007 | H6=1.00955386081 | minE=20.6858 | Js=['7.6809810966967e-5', '0.013856491732853', '7.6809810966967e-5', '0.013856491732853']
+  Other (try 2771): HOLDS | B/err=6588.67967359 | err=7.9950021241414e-7 | B=0.0052676507985653 | maxJ=0.009854 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.993663, beta=2.101232, m=99.624135, delta=2049.407974, p0=-1.076601, p1=0.533573, p2=0.028159)
+    I=28.882873998052428 | Theta=28.8828731985522156 | H6=1.00777449514 | minE=24.5919 | Js=['0.00060761983498873', '0.0098540956509572', '0.00060761983498873', '0.0098540956509572']
+  Other (try 4782): HOLDS | B/err=7371.07318904 | err=2.635112971489e-6 | B=0.019423610574247 | maxJ=0.027250 | dTheta=1.28293e-49 | wErr=1.28293e-49
+    params=(c=1.362129, beta=0.909026, m=52.827708, delta=563.984795, p0=-1.227129, p1=0.403136, p2=0.113382)
+    I=11.9144345102816796 | Theta=11.9144371453946511 | H6=1.00518567769 | minE=21.0936 | Js=['0.027249848057447', '0.010939728970998', '0.027249848057447', '0.010939728970998']
+  Other (try 3294): HOLDS | B/err=7510.89143578 | err=3.4008029096402e-5 | B=0.25543061448784 | maxJ=0.319733 | dTheta=0.0 | wErr=0.0
+    params=(c=1.043120, beta=0.773985, m=23.710552, delta=226.387963, p0=-0.749948, p1=0.594416, p2=0.088827)
+    I=14.4559873641530684 | Theta=14.455953356123972 | H6=1.01272378374 | minE=8.70249 | Js=['0.31973266760071', '0.087339903688352', '0.31973266760071', '0.087339903688352']
+  Other (try 2903): HOLDS | B/err=7574.29338511 | err=4.3744301091324e-7 | B=0.0033133217039212 | maxJ=0.005952 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=0.725055, beta=1.318694, m=51.992054, delta=423.006467, p0=-0.621486, p1=0.396251, p2=-0.093800)
+    I=12.2204319009108425 | Theta=12.2204323383538535 | H6=1.00372171362 | minE=19.4228 | Js=['0.0059520889782984', '0.00064756340081163', '0.0059520889782984', '0.00064756340081163']
+  Other (try 1191): HOLDS | B/err=8170.42340515 | err=4.1808415101005e-6 | B=0.034159245327362 | maxJ=0.047669 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=1.143647, beta=2.021390, m=49.856081, delta=407.162287, p0=-1.242109, p1=0.560785, p2=0.001258)
+    I=9.95631092515142504 | Theta=9.95630674430991494 | H6=1.01062762255 | minE=16.8418 | Js=['0.018625691353882', '0.047669084084049', '0.018625691353882', '0.047669084084049']
+  Other (try 5313): HOLDS | B/err=8360.18134888 | err=4.3661228394986e-5 | B=0.36501578729692 | maxJ=0.457109 | dTheta=1.06911e-50 | wErr=1.06911e-50
+    params=(c=0.249436, beta=0.695380, m=14.527397, delta=24.264053, p0=-0.174377, p1=0.223585, p2=-0.083691)
+    I=4.12903859590683496 | Theta=4.12899493467843998 | H6=1.0126949739 | minE=4.43691 | Js=['0.044240362842193', '0.45710930063001', '0.044240362842193', '0.45710930063001']
+  Other (try 5590): HOLDS | B/err=8373.80141201 | err=1.3628850084568e-6 | B=0.011412528408229 | maxJ=0.014235 | dTheta=1.28293e-49 | wErr=1.28293e-49
+    params=(c=0.443619, beta=0.589266, m=42.946816, delta=369.884946, p0=-0.732416, p1=0.477373, p2=0.156151)
+    I=16.6718188118852176 | Theta=16.6718201747702261 | H6=1.00472602525 | minE=15.1291 | Js=['0.014234912844457', '0.0083837017422845', '0.014234912844457', '0.0083837017422845']
+  Other (try 1176): HOLDS | B/err=8805.71828247 | err=1.608848618482e-6 | B=0.014167067693496 | maxJ=0.020886 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=0.406254, beta=1.915020, m=96.483299, delta=659.038687, p0=-1.047930, p1=0.334196, p2=0.078159)
+    I=13.2069341758575409 | Theta=13.2069325670089224 | H6=1.00809751969 | minE=21.7942 | Js=['0.0070783365258048', '0.020886245028221', '0.0070783365258048', '0.020886245028221']
+  Other (try 5287): HOLDS | B/err=8567.74193919 | err=3.2359404183323e-7 | B=0.0027724702434872 | maxJ=0.003215 | dTheta=3.42114e-49 | wErr=3.42114e-49
+    params=(c=1.931157, beta=1.275357, m=65.237695, delta=1859.202827, p0=-1.102474, p1=0.763249, p2=-0.043846)
+    I=35.0086857095119038 | Theta=35.008685385917862 | H6=1.00433876842 | minE=22.3693 | Js=['0.0032145222632362', '0.0023186134950843', '0.0032145222632362', '0.0023186134950843']
+  Other (try 5339): HOLDS | B/err=8860.60160031 | err=1.9497218886689e-8 | B=0.00017275708886905 | maxJ=0.000329 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=1.835884, beta=1.928866, m=153.812471, delta=4640.834065, p0=-1.393018, p1=0.570816, p2=0.130813)
+    I=29.9080377221428343 | Theta=29.9080377416400532 | H6=1.00042296524 | minE=64.1563 | Js=['0.0003289070675779', '1.6525752643651e-5', '0.0003289070675779', '1.6525752643651e-5']
+  Other (try 1756): HOLDS | B/err=7688.13263836 | err=2.7661436496679e-7 | B=0.002126647927541 | maxJ=0.004196 | dTheta=7.69756e-49 | wErr=7.69756e-49
+    params=(c=0.462913, beta=2.587713, m=150.458421, delta=1662.505593, p0=-0.569303, p1=0.421468, p2=-0.092283)
+    I=20.540065030994519 | Theta=20.540064754380154 | H6=1.00659483678 | minE=27.4341 | Js=['4.3722103967992e-5', '0.0041963283845708', '4.3722103967992e-5', '0.0041963283845708']
+  Other (try 6495): HOLDS | B/err=9132.15846108 | err=4.0379139772458e-5 | B=0.36874870292433 | maxJ=0.472434 | dTheta=0.0 | wErr=0.0
+    params=(c=0.804631, beta=2.605395, m=133.174704, delta=1882.095908, p0=-1.428850, p1=0.387493, p2=0.075368)
+    I=19.9782762910708253 | Theta=19.9783166702105977 | H6=1.00913468333 | minE=25.6489 | Js=['0.018322222564699', '0.47243433324308', '0.018322222564699', '0.47243433324308']
+  Other (try 6263): HOLDS | B/err=9071.84435432 | err=2.3142574681924e-6 | B=0.020994583547268 | maxJ=0.039822 | dTheta=0.0 | wErr=0.0
+    params=(c=0.483411, beta=0.919037, m=36.442637, delta=264.252920, p0=-0.473302, p1=0.387036, p2=-0.073673)
+    I=13.9240260728955645 | Theta=13.9240237586380963 | H6=1.01303794167 | minE=10.6482 | Js=['0.00094517458105192', '0.03982154185485', '0.00094517458105192', '0.03982154185485']
+  Other (try 6479): HOLDS | B/err=8941.8967612 | err=3.0933017209501e-5 | B=0.27659984639987 | maxJ=0.305560 | dTheta=1.28293e-49 | wErr=1.28293e-49
+    params=(c=1.480000, beta=0.346402, m=21.549946, delta=296.918289, p0=-0.913169, p1=0.763205, p2=0.079026)
+    I=22.384725150393804 | Theta=22.3846942173765945 | H6=1.01074448549 | minE=6.81931 | Js=['0.14261942632526', '0.30556030940374', '0.14261942632526', '0.30556030940374']
+  Other (try 2816): HOLDS | B/err=9606.97343253 | err=4.4379531642535e-8 | B=0.00042635298143812 | maxJ=0.000522 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.544470, beta=0.814774, m=57.076788, delta=615.170552, p0=-0.701761, p1=0.574764, p2=0.048562)
+    I=18.8868508646699305 | Theta=18.8868509090494622 | H6=1.0017943497 | minE=22.3189 | Js=['0.00052163627723419', '0.00033078345497107', '0.00052163627723419', '0.00033078345497107']
+  Other (try 4550): HOLDS | B/err=9382.35513078 | err=3.0242650587226e-7 | B=0.0028374728790544 | maxJ=0.004754 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=1.168078, beta=0.436356, m=44.322214, delta=1227.526695, p0=-0.562641, p1=0.761277, p2=-0.060916)
+    I=48.9614147570383535 | Theta=48.9614144546118477 | H6=1.00563102803 | minE=13.2253 | Js=['0.00090366465980949', '0.0047536663774562', '0.00090366465980949', '0.0047536663774562']
+  Other (try 5188): HOLDS | B/err=9752.81509724 | err=7.6794680863324e-7 | B=0.0074896432291152 | maxJ=0.014108 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.713013, beta=0.407671, m=30.537618, delta=241.274082, p0=-0.507393, p1=0.408080, p2=0.048531)
+    I=12.2580163038046561 | Theta=12.2580170717514648 | H6=1.00204615155 | minE=15.6916 | Js=['0.014108455576462', '0.00071973789488119', '0.014108455576462', '0.00071973789488119']
+  Other (try 2555): HOLDS | B/err=9945.40010771 | err=2.0335194748576e-6 | B=0.020224164804281 | maxJ=0.027573 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=1.002675, beta=1.797354, m=51.153351, delta=575.737017, p0=-0.966861, p1=0.505990, p2=0.054604)
+    I=15.6223207959527634 | Theta=15.6223187624332885 | H6=1.01125672372 | minE=15.1911 | Js=['0.012181849740633', '0.027573367644836', '0.012181849740633', '0.027573367644836']
+  Other (try 4293): HOLDS | B/err=9681.79891483 | err=2.0808221420914e-6 | B=0.020146101557261 | maxJ=0.030450 | dTheta=2.77968e-49 | wErr=2.77968e-49
+    params=(c=0.916018, beta=0.521799, m=18.932767, delta=155.980323, p0=-0.583832, p1=0.946574, p2=-0.019231)
+    I=13.3032643978308341 | Theta=13.303262317008692 | H6=1.00527165948 | minE=8.43871 | Js=['0.0090703955903716', '0.030449911421468', '0.0090703955903716', '0.030449911421468']
+  Other (try 4908): HOLDS | B/err=10029.594468 | err=9.8177285616611e-9 | B=9.8467836070845e-5 | maxJ=0.000129 | dTheta=8.55285e-49 | wErr=8.55285e-49
+    params=(c=1.930121, beta=1.252189, m=160.139051, delta=12252.066255, p0=-1.063307, p1=0.726840, p2=-0.013127)
+    I=98.7671636027018269 | Theta=98.7671635928840983 | H6=1.00147193172 | minE=47.159 | Js=['6.7635232844204e-5', '0.00012928447131279', '6.7635232844204e-5', '0.00012928447131279']
+  Other (try 5396): HOLDS | B/err=11241.8646082 | err=1.4128146232067e-11 | B=1.5882670710542e-7 | maxJ=0.000000 | dTheta=1.53951e-48 | wErr=1.53951e-48
+    params=(c=0.425388, beta=0.356904, m=184.501190, delta=8748.264747, p0=-0.158550, p1=0.301363, p2=-0.066605)
+    I=95.1173694396424513 | Theta=95.1173694396565794 | H6=1.00012864917 | minE=77.2076 | Js=['8.1291431293269e-8', '2.3636193606112e-7', '8.1291431293269e-8', '2.3636193606112e-7']
+  Other (try 1879): HOLDS | B/err=11301.9180302 | err=5.2923999014759e-8 | B=0.00059814269869423 | maxJ=0.000711 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.786854, beta=2.946113, m=146.301648, delta=2118.466937, p0=-1.125409, p1=0.353100, p2=0.098383)
+    I=20.7758011711062695 | Theta=20.7758011181822705 | H6=1.00272851259 | minE=38.0217 | Js=['0.00048506555666797', '0.00071066435477564', '0.00048506555666797', '0.00071066435477564']
+  Other (try 3308): HOLDS | B/err=10526.2149712 | err=0.00018517005339563 | B=1.9491397882637 | maxJ=0.998743 | dTheta=3.42114e-49 | wErr=3.42114e-49
+    params=(c=0.281667, beta=1.934471, m=163.432676, delta=1968.902680, p0=-0.630511, p1=0.099903, p2=0.139309)
+    I=29.6607156931632674 | Theta=29.6605305231098718 | H6=1.00566486414 | minE=25.8474 | Js=['0.99874288216582', '0.0023834450826916', '0.99874288216582', '0.0023834450826916']
+  Other (try 271): HOLDS | B/err=11782.4373413 | err=6.5603986309774e-6 | B=0.077297485803648 | maxJ=0.131206 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.391555, beta=0.769017, m=50.774811, delta=441.099849, p0=-0.596225, p1=0.218773, p2=0.113720)
+    I=17.9639250969974467 | Theta=17.9639316573960776 | H6=1.01224622785 | minE=13.4581 | Js=['0.0091718732371737', '0.13120626823737', '0.0091718732371737', '0.13120626823737']
+  Other (try 3887): HOLDS | B/err=10950.7000641 | err=1.1565509256517e-6 | B=0.012665042295652 | maxJ=0.017369 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.173010, beta=0.704888, m=100.486001, delta=1277.389994, p0=0.053922, p1=0.217020, p2=0.059529)
+    I=41.1281920594737604 | Theta=41.1281909029228348 | H6=1.00893796617 | minE=16.0044 | Js=['0.017369085200493', '0.0076875318897943', '0.017369085200493', '0.0076875318897943']
+  Other (try 2635): HOLDS | B/err=12211.5336426 | err=4.0491100622441e-5 | B=0.49445843747669 | maxJ=0.499422 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=0.845246, beta=0.999583, m=16.925718, delta=62.317846, p0=-0.774693, p1=0.516074, p2=0.003431)
+    I=5.27782777243219145 | Theta=5.27778728133156901 | H6=1.01575308263 | minE=7.13141 | Js=['0.499422283236', '0.17887144984798', '0.499422283236', '0.17887144984798']
+  Other (try 4040): HOLDS | B/err=12027.9401895 | err=1.0555689068148e-9 | B=1.2696319677052e-5 | maxJ=0.000019 | dTheta=2.56585e-49 | wErr=2.56585e-49
+    params=(c=0.885673, beta=0.507454, m=78.434641, delta=2673.890152, p0=-0.593675, p1=0.981287, p2=0.069253)
+    I=55.8412616153088136 | Theta=55.8412616142532447 | H6=1.00032497171 | minE=33.8217 | Js=['6.1519330167645e-6', '1.9240400304198e-5', '6.1519330167645e-6', '1.9240400304198e-5']
+  Other (try 1252): HOLDS | B/err=12453.2768579 | err=1.6140410058821e-7 | B=0.0020100099506249 | maxJ=0.002493 | dTheta=0.0 | wErr=0.0
+    params=(c=0.545707, beta=0.766526, m=43.907253, delta=350.837019, p0=-0.631130, p1=0.404647, p2=0.049980)
+    I=13.8289520526387035 | Theta=13.8289522140428041 | H6=1.00377416586 | minE=17.0924 | Js=['0.0015204407411618', '0.0024931738967363', '0.0015204407411618', '0.0024931738967363']
+  Other (try 5360): HOLDS | B/err=12889.0430497 | err=8.5882015589654e-7 | B=0.011069369961342 | maxJ=0.021610 | dTheta=0.0 | wErr=0.0
+    params=(c=0.469238, beta=2.466854, m=142.309761, delta=1763.794731, p0=-0.992220, p1=0.719123, p2=0.052835)
+    I=23.4217872902274288 | Theta=23.4217864314072729 | H6=1.01147551467 | minE=23.1242 | Js=['0.00017325999545472', '0.021610088393874', '0.00017325999545472', '0.021610088393874']
+  Other (try 918): HOLDS | B/err=12523.9187824 | err=0.00020958312073582 | B=2.6248019822578 | maxJ=1.020221 | dTheta=6.41464e-50 | wErr=6.41464e-50
+    params=(c=1.095384, beta=2.632481, m=48.226609, delta=356.092091, p0=-1.184896, p1=0.332756, p2=0.073241)
+    I=9.31471868679290721 | Theta=9.31450910367217139 | H6=1.00613030177 | minE=12.6032 | Js=['0.54157536068099', '1.0202212773177', '0.54157536068099', '1.0202212773177']
+  Other (try 864): HOLDS | B/err=14708.0255141 | err=1.4140758219057e-6 | B=0.020798263267435 | maxJ=0.024010 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=0.265483, beta=1.672391, m=97.522331, delta=431.747006, p0=-1.099573, p1=0.409769, p2=0.061785)
+    I=10.3176319667012767 | Theta=10.3176305526254548 | H6=1.00812239795 | minE=20.2228 | Js=['0.016929829274539', '0.024009885364371', '0.016929829274539', '0.024009885364371']
+  Other (try 507): HOLDS | B/err=14365.1176329 | err=4.6210692536058e-7 | B=0.0066382203417598 | maxJ=0.010032 | dTheta=6.41464e-50 | wErr=6.41464e-50
+    params=(c=0.857417, beta=1.588614, m=58.405737, delta=502.516045, p0=-1.069978, p1=0.505940, p2=-0.014368)
+    I=11.8359075319202149 | Theta=11.8359079940271402 | H6=1.00674038807 | minE=19.8748 | Js=['0.0031609885475426', '0.010031954031128', '0.0031609885475426', '0.010031954031128']
+  Other (try 5244): HOLDS | B/err=12220.6687028 | err=4.0351886678746e-7 | B=0.0049312703863201 | maxJ=0.009747 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.333563, beta=0.506145, m=91.312093, delta=2525.513450, p0=-0.166384, p1=0.278366, p2=0.078052)
+    I=70.1823302163860922 | Theta=70.1823298128672254 | H6=1.00763243339 | minE=18.1777 | Js=['4.4238829357617e-5', '0.0097465874330117', '4.4238829357617e-5', '0.0097465874330117']
+  Other (try 2475): HOLDS | B/err=14171.7878615 | err=1.001557932813e-8 | B=0.00014193866554877 | maxJ=0.000220 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=1.057105, beta=0.309718, m=67.773569, delta=1786.630342, p0=-0.812999, p1=0.574959, p2=-0.022210)
+    I=37.3996487254550097 | Theta=37.399648735470589 | H6=1.00147745783 | minE=28.7701 | Js=['6.3410212688015e-5', '0.00022042765602116', '6.3410212688015e-5', '0.00022042765602116']
+  Other (try 3596): HOLDS | B/err=14845.1694977 | err=6.5686160248229e-6 | B=0.097512218253557 | maxJ=0.150969 | dTheta=6.41464e-50 | wErr=6.41464e-50
+    params=(c=1.508138, beta=2.503699, m=38.448265, delta=315.196394, p0=-1.191217, p1=0.677234, p2=0.055422)
+    I=9.28919932756510404 | Theta=9.28919275894907921 | H6=1.01353189221 | minE=13.3457 | Js=['0.15096854942976', '0.024580445415441', '0.15096854942976', '0.024580445415441']
+  Other (try 2595): HOLDS | B/err=15176.6325176 | err=3.0630646472953e-7 | B=0.004648700652962 | maxJ=0.007187 | dTheta=0.0 | wErr=0.0
+    params=(c=0.203703, beta=1.080150, m=63.283775, delta=201.380288, p0=-0.601397, p1=0.212046, p2=0.058559)
+    I=8.43032122395387482 | Theta=8.43032091764741009 | H6=1.00621267448 | minE=15.6091 | Js=['0.0020679457112243', '0.0071873141917511', '0.0020679457112243', '0.0071873141917511']
+  Other (try 4399): HOLDS | B/err=15063.3589969 | err=7.1245668768401e-9 | B=0.00010731990856322 | maxJ=0.000204 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.855944, beta=1.970728, m=166.301509, delta=2865.141157, p0=-1.027318, p1=0.326704, p2=-0.109710)
+    I=22.9595298940766918 | Theta=22.9595299012012586 | H6=1.00197745019 | minE=50.4134 | Js=['1.0529063369978e-5', '0.00020407943004928', '1.0529063369978e-5', '0.00020407943004928']
+  Other (try 511): HOLDS | B/err=16102.5981697 | err=6.2879557350106e-6 | B=0.10125242451005 | maxJ=0.120027 | dTheta=7.48374e-50 | wErr=7.48374e-50
+    params=(c=0.603629, beta=0.693965, m=15.797364, delta=59.449393, p0=-0.516857, p1=0.493003, p2=-0.043142)
+    I=6.41983968652148751 | Theta=6.41984597447722252 | H6=1.01523583848 | minE=6.41431 | Js=['0.067185412328772', '0.12002732179747', '0.067185412328772', '0.12002732179747']
+  Other (try 15): HOLDS | B/err=15416.2603036 | err=5.8442677227914e-6 | B=0.090096752498213 | maxJ=0.127485 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.935334, beta=2.894774, m=52.400795, delta=239.028890, p0=-1.008632, p1=0.291064, p2=-0.129735)
+    I=5.79183666441871313 | Theta=5.79184250868643593 | H6=1.013617515 | minE=15.7661 | Js=['0.12748487919468', '0.038256801440498', '0.12748487919468', '0.038256801440498']
+  Other (try 5575): HOLDS | B/err=15192.1648958 | err=1.1411994311262e-6 | B=0.017337289936665 | maxJ=0.033706 | dTheta=4.27642e-49 | wErr=4.27642e-49
+    params=(c=1.263194, beta=1.692017, m=102.820356, delta=3424.118795, p0=-1.029171, p1=0.648018, p2=-0.044321)
+    I=45.9224028877707223 | Theta=45.9224017465712912 | H6=1.01150620433 | minE=22.8311 | Js=['9.7392594815944e-5', '0.033705532359671', '9.7392594815944e-5', '0.033705532359671']
+  Other (try 3535): HOLDS | B/err=14874.5184917 | err=1.435731639608e-6 | B=0.021355816822422 | maxJ=0.040410 | dTheta=7.69756e-49 | wErr=7.69756e-49
+    params=(c=1.595344, beta=2.526438, m=154.752881, delta=7055.553321, p0=-1.078754, p1=0.577502, p2=0.094383)
+    I=56.3261564497493137 | Theta=56.3261550140176741 | H6=1.00606329136 | minE=33.1223 | Js=['0.040409614434539', '0.0010425631659149', '0.040409614434539', '0.0010425631659149']
+  Other (try 2107): HOLDS | B/err=15076.6539573 | err=5.9402571623782e-6 | B=0.089559201654565 | maxJ=0.154646 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=2.487166, beta=1.965271, m=159.745510, delta=12848.012492, p0=-1.153983, p1=0.760132, p2=0.065892)
+    I=101.852966761035068 | Theta=101.852960820777905 | H6=1.01068352843 | minE=28.4012 | Js=['0.15464629753411', '0.0044497131268177', '0.15464629753411', '0.0044497131268177']
+  Other (try 3487): HOLDS | B/err=16831.9211316 | err=3.324031520605e-9 | B=5.5949836393909e-5 | maxJ=0.000063 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=1.324196, beta=1.348941, m=173.026706, delta=6161.981590, p0=-1.282295, p1=0.515524, p2=0.101996)
+    I=41.0279997035654239 | Theta=41.0279997068894554 | H6=1.00067937078 | minE=65.487 | Js=['6.3465562357651e-5', '4.8429330287322e-5', '6.3465562357651e-5', '4.8429330287322e-5']
+  Other (try 64): HOLDS | B/err=18076.3726774 | err=3.4390449242694e-7 | B=0.0062165457705325 | maxJ=0.011696 | dTheta=2.67276e-50 | wErr=2.67276e-50
+    params=(c=0.652223, beta=2.410204, m=113.516898, delta=232.117032, p0=-1.248306, p1=-0.031429, p2=-0.000671)
+    I=2.86169348920461495 | Theta=2.86169314530012252 | H6=1.00809727546 | minE=28.184 | Js=['0.00063333247678675', '0.011696053371925', '0.00063333247678675', '0.011696053371925']
+  Other (try 6440): HOLDS | B/err=16739.4248862 | err=2.4320738993305e-7 | B=0.0040711518355421 | maxJ=0.008091 | dTheta=2.13821e-49 | wErr=2.13821e-49
+    params=(c=1.518620, beta=0.316755, m=63.464005, delta=1059.380764, p0=-0.874302, p1=0.599494, p2=-0.011450)
+    I=18.3220928967759449 | Theta=18.3220931399833348 | H6=1.00016156958 | minE=39.9278 | Js=['0.008091354014007', '1.5807952075595e-6', '0.008091354014007', '1.5807952075595e-6']
+  Other (try 4304): HOLDS | B/err=18522.4735077 | err=9.6117463065024e-7 | B=0.017803331632492 | maxJ=0.032804 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.565419, beta=1.108047, m=51.146745, delta=527.669880, p0=-0.687191, p1=0.405714, p2=0.032732)
+    I=18.5303132889436817 | Theta=18.5303123277690511 | H6=1.01080246464 | minE=14.106 | Js=['0.0019744539190458', '0.032804139690455', '0.0019744539190458', '0.032804139690455']
+  Other (try 5721): HOLDS | B/err=17200.7240414 | err=2.264089571145e-5 | B=0.38943979918231 | maxJ=0.497702 | dTheta=1.49675e-49 | wErr=1.49675e-49
+    params=(c=1.320467, beta=0.508836, m=22.621304, delta=142.126313, p0=-0.736720, p1=0.671927, p2=-0.120096)
+    I=7.46489984748385435 | Theta=7.4649224883795658 | H6=1.00167684091 | minE=13.4349 | Js=['0.49770197056522', '0.00028135260968055', '0.49770197056522', '0.00028135260968055']
+  Other (try 6532): HOLDS | B/err=19516.1492486 | err=7.6821153071556e-9 | B=0.00014992530887931 | maxJ=0.000154 | dTheta=2.13821e-49 | wErr=2.13821e-49
+    params=(c=0.357388, beta=0.685940, m=56.489044, delta=283.478600, p0=-0.335847, p1=0.185592, p2=-0.055677)
+    I=9.99676194474617273 | Theta=9.99676193706405742 | H6=1.00180900467 | minE=22.3127 | Js=['0.00015431911190142', '0.00014549776448845', '0.00015431911190142', '0.00014549776448845']
+  Other (try 526): HOLDS | B/err=19722.5304348 | err=2.6003199938137e-5 | B=0.51284890218307 | maxJ=0.579534 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=1.015258, beta=1.754381, m=42.789617, delta=433.093559, p0=-0.982632, p1=0.475966, p2=0.018784)
+    I=14.1949346397356921 | Theta=14.1949606429356302 | H6=1.01147087337 | minE=11.1581 | Js=['0.027954264334061', '0.57953415220239', '0.027954264334061', '0.57953415220239']
+  Other (try 5299): HOLDS | B/err=20856.954728 | err=1.1611054661647e-9 | B=2.4217124142179e-5 | maxJ=0.000036 | dTheta=2.56585e-49 | wErr=2.56585e-49
+    params=(c=0.625679, beta=1.758341, m=167.834626, delta=3008.649001, p0=-1.002899, p1=0.548671, p2=-0.068073)
+    I=28.2959471260723966 | Theta=28.295947127233502 | H6=1.00095437941 | minE=51.5026 | Js=['1.2655404930593e-5', '3.5777763174145e-5', '1.2655404930593e-5', '3.5777763174145e-5']
+  Other (try 2659): HOLDS | B/err=20525.8820836 | err=8.0180551344043e-9 | B=0.00016457765422827 | maxJ=0.000329 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.248289, beta=0.938884, m=190.522326, delta=4220.889950, p0=-0.326510, p1=0.215488, p2=-0.105046)
+    I=57.8122162714271073 | Theta=57.8122162634090521 | H6=1.00252950611 | minE=37.4071 | Js=['8.5440508715659e-8', '0.00032898867497332', '8.5440508715659e-8', '0.00032898867497332']
+  Other (try 4807): HOLDS | B/err=21674.6565701 | err=4.5852360603371e-8 | B=0.00099383416900742 | maxJ=0.001772 | dTheta=6.41464e-50 | wErr=6.41464e-50
+    params=(c=0.498806, beta=1.366177, m=62.452546, delta=386.518598, p0=-0.710336, p1=0.353893, p2=-0.079703)
+    I=10.7738287506991402 | Theta=10.7738287965515008 | H6=1.0047566196 | minE=19.9048 | Js=['0.00021340785009084', '0.0017718689015267', '0.00021340785009084', '0.0017718689015267']
+  Other (try 6031): HOLDS | B/err=20465.0855673 | err=4.7062009481719e-9 | B=9.6312805101167e-5 | maxJ=0.000188 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.832808, beta=0.909268, m=120.240490, delta=2799.782517, p0=-0.685915, p1=0.395099, p2=0.035327)
+    I=32.8687267548239208 | Theta=32.8687267595301218 | H6=1.00032602748 | minE=54.4633 | Js=['0.00018830233665648', '4.2966630335163e-6', '0.00018830233665648', '4.2966630335163e-6']
+  Other (try 4748): HOLDS | B/err=20100.7581505 | err=1.4443228113743e-6 | B=0.029031983522616 | maxJ=0.040354 | dTheta=1.92439e-49 | wErr=1.92439e-49
+    params=(c=1.573941, beta=2.877222, m=57.793853, delta=601.224112, p0=-1.099945, p1=0.665933, p2=-0.076383)
+    I=11.2143779005099819 | Theta=11.2143793448327933 | H6=1.00586561262 | minE=20.7268 | Js=['0.040354086036388', '0.016254419140745', '0.040354086036388', '0.016254419140745']
+  Other (try 4999): HOLDS | B/err=20814.739036 | err=8.1188940560218e-11 | B=1.6899266103704e-6 | maxJ=0.000002 | dTheta=3.42114e-49 | wErr=3.42114e-49
+    params=(c=0.717089, beta=0.295303, m=173.276745, delta=8952.414207, p0=-0.731583, p1=0.453324, p2=0.137653)
+    I=81.408942446885768 | Theta=81.4089424469669569 | H6=1.00013881416 | minE=77.4916 | Js=['2.2833384137219e-6', '1.0965099950359e-6', '2.2833384137219e-6', '1.0965099950359e-6']
+  Other (try 3139): HOLDS | B/err=22220.0061529 | err=1.8502448738076e-8 | B=0.00041112452480463 | maxJ=0.000516 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.837140, beta=2.437784, m=118.208645, delta=1729.338284, p0=-1.036842, p1=0.416760, p2=0.051832)
+    I=20.5958632884589987 | Theta=20.59586326995655 | H6=1.00262754786 | minE=34.1765 | Js=['0.0003061490678687', '0.00051583004282613', '0.0003061490678687', '0.00051583004282613']
+  Other (try 3370): HOLDS | B/err=24776.199852 | err=3.12833107989e-5 | B=0.77508156038558 | maxJ=0.727157 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.250348, beta=0.988781, m=33.216678, delta=99.125497, p0=-0.612985, p1=0.318465, p2=-0.016238)
+    I=7.41414625505221334 | Theta=7.41417753836301224 | H6=1.00591145823 | minE=7.57994 | Js=['0.020160374394726', '0.72715704456283', '0.020160374394726', '0.72715704456283']
+  Other (try 3055): HOLDS | B/err=21508.5971936 | err=2.3105781314656e-8 | B=0.00049697294314071 | maxJ=0.000990 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.939003, beta=1.233170, m=136.743243, delta=5731.501593, p0=-0.621010, p1=0.739244, p2=-0.137790)
+    I=64.0407773227980904 | Theta=64.0407772996923091 | H6=1.00139544414 | minE=38.53 | Js=['3.5524646365981e-6', '0.00098965835945107', '3.5524646365981e-6', '0.00098965835945107']
+  Other (try 4783): HOLDS | B/err=23858.2469907 | err=5.2330538071082e-8 | B=0.001248514902455 | maxJ=0.002259 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=2.103362, beta=2.073530, m=136.840916, delta=3645.643411, p0=-1.371420, p1=0.480001, p2=-0.062425)
+    I=24.8233866456305131 | Theta=24.8233866979610511 | H6=1.0017257378 | minE=51.9788 | Js=['0.0022591583935631', '0.00023399671749483', '0.0022591583935631', '0.00023399671749483']
+  Other (try 2879): HOLDS | B/err=23992.1418715 | err=1.0626071855616e-6 | B=0.025494222349681 | maxJ=0.039266 | dTheta=1.28293e-49 | wErr=1.28293e-49
+    params=(c=1.150371, beta=2.213721, m=55.089566, delta=616.202921, p0=-0.929854, p1=0.498884, p2=-0.063348)
+    I=14.3903784852472428 | Theta=14.3903774226400572 | H6=1.01076676922 | minE=16.5601 | Js=['0.039266458605013', '0.010451974305529', '0.039266458605013', '0.010451974305529']
+  Other (try 4475): HOLDS | B/err=23234.962412 | err=1.0200682243187e-7 | B=0.0023701246849697 | maxJ=0.003783 | dTheta=3.42114e-49 | wErr=3.42114e-49
+    params=(c=2.585729, beta=2.749281, m=162.161345, delta=9411.926956, p0=-1.495866, p1=0.684236, p2=0.091232)
+    I=60.9012392109289481 | Theta=60.9012391089221256 | H6=1.00477500248 | minE=42.3577 | Js=['0.00094582445654377', '0.0037829931344685', '0.00094582445654377', '0.0037829931344685']
+  Other (try 993): HOLDS | B/err=28265.1051814 | err=1.3657070866078e-5 | B=0.38601854450004 | maxJ=0.343604 | dTheta=1.81748e-49 | wErr=1.81748e-49
+    params=(c=0.962363, beta=0.692108, m=12.184752, delta=58.478658, p0=-0.817063, p1=0.981934, p2=0.015485)
+    I=7.41172822130059421 | Theta=7.41171456422972814 | H6=1.02092971572 | minE=5.15295 | Js=['0.2545614597645', '0.34360378751242', '0.2545614597645', '0.34360378751242']
+  Other (try 2968): HOLDS | B/err=23728.5595273 | err=5.0231641586466e-11 | B=1.1919244975366e-6 | maxJ=0.000002 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.992686, beta=1.117205, m=181.526579, delta=9535.425163, p0=-0.820667, p1=0.710585, p2=0.071001)
+    I=75.2113433120648869 | Theta=75.2113433121151185 | H6=1.00022978766 | minE=68.5415 | Js=['1.6355111753954e-6', '7.4833539349841e-7', '1.6355111753954e-6', '7.4833539349841e-7']
+  Other (try 6547): HOLDS | B/err=25222.3363463 | err=3.9796837714663e-13 | B=1.00376922636e-8 | maxJ=0.000000 | dTheta=6.84228e-49 | wErr=6.84228e-49
+    params=(c=0.257974, beta=0.216278, m=175.619932, delta=10242.668455, p0=0.150980, p1=0.493717, p2=0.079952)
+    I=157.671330805845753 | Theta=157.671330805845355 | H6=1.0000321575 | minE=75.3123 | Js=['1.0852770184171e-8', '9.2226141908985e-9', '1.0852770184171e-8', '9.2226141908985e-9']
+  Other (try 5812): HOLDS | B/err=29608.4869786 | err=1.0924692374258e-7 | B=0.0032346361190878 | maxJ=0.004931 | dTheta=1.06911e-49 | wErr=1.06911e-49
+    params=(c=0.643903, beta=1.637918, m=72.636269, delta=293.014495, p0=-0.910091, p1=0.129344, p2=-0.069357)
+    I=5.88196894265429458 | Theta=5.88196883340737084 | H6=1.00647436493 | minE=22.9402 | Js=['0.001518112518873', '0.0049311322629942', '0.001518112518873', '0.0049311322629942']
+  Other (try 2024): HOLDS | B/err=31156.1004021 | err=1.269561561639e-7 | B=0.0039554587481123 | maxJ=0.005762 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.499136, beta=2.625281, m=174.717742, delta=2147.334921, p0=-1.228913, p1=0.346864, p2=0.109244)
+    I=21.7075273607825283 | Theta=21.7075272338263721 | H6=1.00504736614 | minE=35.5621 | Js=['0.0021207897772233', '0.0057617552437636', '0.0021207897772233', '0.0057617552437636']
+  Other (try 1939): HOLDS | B/err=28988.6924409 | err=4.3054384206409e-8 | B=0.0012480903019914 | maxJ=0.002487 | dTheta=0.0 | wErr=0.0
+    params=(c=0.596716, beta=0.682760, m=132.898908, delta=6424.383872, p0=-0.527790, p1=0.772634, p2=0.139199)
+    I=95.2939328043853421 | Theta=95.2939327613309579 | H6=1.0056258904 | minE=26.7923 | Js=['4.3744870413424e-6', '0.002487158927033', '4.3744870413424e-6', '0.002487158927033']
+  Other (try 5249): HOLDS | B/err=31747.0441317 | err=1.2684139139685e-6 | B=0.040268392504036 | maxJ=0.072116 | dTheta=6.41464e-50 | wErr=6.41464e-50
+    params=(c=0.444538, beta=0.551951, m=21.869107, delta=66.966035, p0=-0.329974, p1=0.278135, p2=0.008017)
+    I=5.6055494764383274 | Theta=5.60555074485224137 | H6=1.00525251395 | minE=10.2146 | Js=['0.072115866941332', '0.0043090882397548', '0.072115866941332', '0.0043090882397548']
+  Other (try 6339): HOLDS | B/err=30062.3537295 | err=7.1993455280405e-8 | B=0.0021642927188495 | maxJ=0.002992 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=1.814331, beta=2.111943, m=97.935309, delta=2712.439832, p0=-1.190580, p1=0.602519, p2=-0.090085)
+    I=30.5375803412212215 | Theta=30.5375802692277662 | H6=1.0051280065 | minE=30.8946 | Js=['0.0013287396485088', '0.0029917939131151', '0.0013287396485088', '0.0029917939131151']
+  Other (try 5134): HOLDS | B/err=31781.0699173 | err=5.5719907778017e-5 | B=1.7708382848807 | maxJ=0.958857 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=1.276219, beta=1.411642, m=56.813302, delta=773.160415, p0=-1.161257, p1=0.328804, p2=0.138660)
+    I=16.5387277079370276 | Theta=16.5386719880292496 | H6=1.01195142197 | minE=17.4976 | Js=['0.95885730614896', '0.23126774499266', '0.95885730614896', '0.23126774499266']
+  Other (try 3943): HOLDS | B/err=32439.9453344 | err=2.0627376934688e-9 | B=6.6915098015289e-5 | maxJ=0.000071 | dTheta=2.56585e-49 | wErr=2.56585e-49
+    params=(c=1.685092, beta=2.027672, m=158.447997, delta=5947.311993, p0=-1.299669, p1=0.613038, p2=0.022131)
+    I=40.6096446907023443 | Theta=40.609644692765082 | H6=1.00097231798 | minE=58.0697 | Js=['6.2802122716736e-5', '7.1021331908708e-5', '6.2802122716736e-5', '7.1021331908708e-5']
+  Other (try 1992): HOLDS | B/err=32527.3429638 | err=1.9531103240563e-6 | B=0.063529489356709 | maxJ=0.103189 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=2.461041, beta=1.230706, m=187.163936, delta=4075.354501, p0=-1.798933, p1=0.167983, p2=0.072782)
+    I=17.2805545116079676 | Theta=17.2805564647182917 | H6=1.01129846469 | minE=47.1736 | Js=['0.015119347405161', '0.10318894637729', '0.015119347405161', '0.10318894637729']
+  Other (try 4492): HOLDS | B/err=32878.2672117 | err=8.6563557650563e-6 | B=0.28460597792287 | maxJ=0.380771 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=2.250943, beta=1.739177, m=105.185592, delta=1010.455308, p0=-1.751318, p1=0.211838, p2=0.114533)
+    I=7.77576766164291767 | Theta=7.77577631799868273 | H6=1.00831482382 | minE=32.9261 | Js=['0.38077068347141', '0.040765166429268', '0.38077068347141', '0.040765166429268']
+  Other (try 5578): HOLDS | B/err=33671.9913908 | err=1.7734123781173e-6 | B=0.059714326328351 | maxJ=0.107007 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.634261, beta=1.319624, m=43.403898, delta=350.265992, p0=-0.816993, p1=0.497699, p2=-0.043480)
+    I=13.5448288122338251 | Theta=13.544827038821447 | H6=1.0145929438 | minE=11.9617 | Js=['0.0031642237901559', '0.10700742385632', '0.0031642237901559', '0.10700742385632']
+  Other (try 5852): HOLDS | B/err=34045.7238637 | err=4.0720649166399e-6 | B=0.1386363977068 | maxJ=0.175450 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=0.688965, beta=1.965339, m=69.063611, delta=79.049734, p0=-1.252930, p1=-0.119458, p2=0.049330)
+    I=1.54456628694833306 | Theta=1.54456221488341642 | H6=1.01403386789 | minE=17.6172 | Js=['0.071621735565593', '0.17544956149979', '0.071621735565593', '0.17544956149979']
+  Other (try 1216): HOLDS | B/err=36734.3447092 | err=2.0150734631059e-8 | B=0.00074022403208184 | maxJ=0.001209 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.668552, beta=1.180075, m=91.291667, delta=829.044819, p0=-1.071138, p1=0.464293, p2=0.087083)
+    I=13.4012105148991536 | Theta=13.4012105350498882 | H6=1.00137673343 | minE=33.3479 | Js=['0.0012087107392543', '0.00027058578257771', '0.0012087107392543', '0.00027058578257771']
+  Other (try 604): HOLDS | B/err=33040.1975789 | err=4.2699745318971e-10 | B=1.410808021909e-5 | maxJ=0.000028 | dTheta=6.84228e-49 | wErr=6.84228e-49
+    params=(c=1.736663, beta=0.369909, m=181.594937, delta=11065.234289, p0=-1.094595, p1=0.605827, p2=0.082014)
+    I=67.5261573156511447 | Theta=67.5261573160781422 | H6=1.00004925714 | minE=95.3642 | Js=['2.81194951894e-5', '9.6072201233164e-8', '2.81194951894e-5', '9.6072201233164e-8']
+  Other (try 5547): HOLDS | B/err=36398.4777336 | err=3.3267910172115e-7 | B=0.012109012876433 | maxJ=0.021369 | dTheta=2.13821e-49 | wErr=2.13821e-49
+    params=(c=1.238410, beta=2.163601, m=87.455685, delta=1777.560453, p0=-1.067283, p1=0.471761, p2=0.003070)
+    I=25.9944267545842649 | Theta=25.9944264219051631 | H6=1.00977883548 | minE=23.0113 | Js=['0.0024965817405616', '0.021369323592039', '0.0024965817405616', '0.021369323592039']
+  Other (try 2460): HOLDS | B/err=36682.3719201 | err=5.701781836615e-7 | B=0.020915488193774 | maxJ=0.036477 | dTheta=0.0 | wErr=0.0
+    params=(c=2.654463, beta=1.992235, m=162.815495, delta=6659.581770, p0=-1.759903, p1=0.468370, p2=0.135931)
+    I=36.5134615750355169 | Theta=36.5134621452137006 | H6=1.00873129493 | minE=44.2197 | Js=['0.0043170199188031', '0.036477110868406', '0.0043170199188031', '0.036477110868406']
+  Other (try 3174): HOLDS | B/err=32913.8685129 | err=5.8654831091958e-7 | B=0.0193055739821 | maxJ=0.033975 | dTheta=2.56585e-49 | wErr=2.56585e-49
+    params=(c=0.673384, beta=0.344443, m=35.888006, delta=741.689250, p0=0.004704, p1=0.560193, p2=-0.141908)
+    I=43.8340354879423801 | Theta=43.8340349013940691 | H6=1.00689770974 | minE=10.1975 | Js=['0.033975315794044', '0.0037394976332685', '0.033975315794044', '0.0037394976332685']
+  Other (try 4336): HOLDS | B/err=41182.7730382 | err=2.829734201972e-5 | B=1.1653630139826 | maxJ=0.835275 | dTheta=1.06911e-50 | wErr=1.06911e-50
+    params=(c=0.539911, beta=2.239938, m=34.864582, delta=36.834785, p0=-0.876151, p1=0.067121, p2=-0.104138)
+    I=1.62443503336102446 | Theta=1.62440673601900474 | H6=1.01541530937 | minE=10.0678 | Js=['0.83527453867296', '0.18586406320105', '0.83527453867296', '0.18586406320105']
+  Other (try 811): HOLDS | B/err=40436.5066416 | err=2.0393970391443e-6 | B=0.082466091918177 | maxJ=0.134379 | dTheta=0.0 | wErr=0.0
+    params=(c=0.820882, beta=0.399598, m=18.295051, delta=153.873423, p0=-0.538323, p1=0.634240, p2=-0.056349)
+    I=14.3947133902639327 | Theta=14.3947154296609718 | H6=1.01194164926 | minE=6.88802 | Js=['0.015490395801033', '0.13437906267561', '0.015490395801033', '0.13437906267561']
+  Other (try 4688): HOLDS | B/err=38688.6122348 | err=2.7612581409626e-10 | B=1.0682924549602e-5 | maxJ=0.000021 | dTheta=6.84228e-49 | wErr=6.84228e-49
+    params=(c=0.994404, beta=0.493152, m=130.444341, delta=6585.630105, p0=-0.535370, p1=0.709411, p2=0.126152)
+    I=74.7014860724770925 | Theta=74.7014860727532183 | H6=1.00005377818 | minE=69.255 | Js=['2.1295830391693e-5', '6.9678564746116e-8', '2.1295830391693e-5', '6.9678564746116e-8']
+  Other (try 6359): HOLDS | B/err=41501.5116219 | err=4.1386498914974e-7 | B=0.017176022657094 | maxJ=0.031288 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=1.766191, beta=2.785307, m=182.437800, delta=6820.566802, p0=-1.626017, p1=0.515412, p2=0.113924)
+    I=39.0424005465686995 | Theta=39.0424009604336887 | H6=1.00855739116 | minE=44.25 | Js=['0.0023101451609144', '0.031288033927401', '0.0023101451609144', '0.031288033927401']
+  Other (try 547): HOLDS | B/err=41805.7657992 | err=5.6433800479431e-6 | B=0.23592582459995 | maxJ=0.249071 | dTheta=6.41464e-50 | wErr=6.41464e-50
+    params=(c=1.451860, beta=0.739513, m=23.176483, delta=211.602927, p0=-1.031541, p1=0.661776, p2=-0.025779)
+    I=11.7017347963911216 | Theta=11.7017291530110736 | H6=1.01128176506 | minE=8.89451 | Js=['0.14853571489241', '0.24907080720796', '0.14853571489241', '0.24907080720796']
+  Other (try 5100): HOLDS | B/err=41648.4285928 | err=9.0707158149308e-8 | B=0.0037778105990339 | maxJ=0.005893 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.725191, beta=1.781580, m=49.342636, delta=347.629733, p0=-0.729699, p1=0.524287, p2=0.021447)
+    I=10.6920043797004603 | Theta=10.6920042889933022 | H6=1.00700875258 | minE=15.4183 | Js=['0.0058932932164092', '0.0016341719737984', '0.0058932932164092', '0.0016341719737984']
+  Other (try 419): HOLDS | B/err=42668.0437819 | err=9.9445365633512e-9 | B=0.0004243139214754 | maxJ=0.000715 | dTheta=2.13821e-49 | wErr=2.13821e-49
+    params=(c=0.858527, beta=1.255973, m=103.632042, delta=2237.726717, p0=-0.727978, p1=0.366034, p2=-0.122176)
+    I=31.0875889668257795 | Theta=31.0875889767703161 | H6=1.00322882703 | minE=32.8678 | Js=['0.00013338413498731', '0.00071484692595019', '0.00013338413498731', '0.00071484692595019']
+  Other (try 2323): HOLDS | B/err=49352.3434013 | err=1.4373947556777e-6 | B=0.070938799585361 | maxJ=0.122033 | dTheta=6.41464e-50 | wErr=6.41464e-50
+    params=(c=0.774922, beta=1.068213, m=36.459138, delta=263.954218, p0=-0.717451, p1=0.359821, p2=-0.122327)
+    I=10.7609134838827231 | Theta=10.7609149212774787 | H6=1.0126769271 | minE=11.897 | Js=['0.0076390901194593', '0.12203310328875', '0.0076390901194593', '0.12203310328875']
+  Other (try 2550): HOLDS | B/err=49784.8252397 | err=2.6414092795389e-7 | B=0.013150209936833 | maxJ=0.022997 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.644343, beta=0.315029, m=53.972497, delta=372.738097, p0=-0.765483, p1=0.031205, p2=0.087565)
+    I=10.2712308330495894 | Theta=10.2712310971905174 | H6=1.00795381049 | minE=19.732 | Js=['0.0028943436207728', '0.02299695728641', '0.0028943436207728', '0.02299695728641']
+  Other (try 4707): HOLDS | B/err=48044.2646303 | err=2.654496245398e-9 | B=0.00012753332007414 | maxJ=0.000164 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.879848, beta=0.401536, m=101.432499, delta=3063.910086, p0=-0.784761, p1=0.334327, p2=0.103010)
+    I=43.5921839659238477 | Theta=43.5921839685783439 | H6=1.0011970888 | minE=40.757 | Js=['9.1170000910562e-5', '0.00016387026258429', '9.1170000910562e-5', '0.00016387026258429']
+  Other (try 3751): HOLDS | B/err=46226.4024667 | err=4.8343706485347e-5 | B=2.2347556327226 | maxJ=0.982746 | dTheta=1.06911e-49 | wErr=1.06911e-49
+    params=(c=2.428239, beta=2.925626, m=47.331306, delta=707.833380, p0=-1.324109, p1=0.823518, p2=0.027906)
+    I=15.3741612308235005 | Theta=15.3741128871170151 | H6=1.01628386454 | minE=14.8527 | Js=['0.52813289461598', '0.9827459198065', '0.52813289461598', '0.9827459198065']
+  Other (try 3844): HOLDS | B/err=50077.9818169 | err=2.1801724604814e-6 | B=0.10917863683377 | maxJ=0.167602 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=1.268682, beta=2.961597, m=59.130207, delta=441.769169, p0=-1.230818, p1=0.393190, p2=0.037106)
+    I=8.47724369763077857 | Theta=8.47724587780323905 | H6=1.00971115663 | minE=19.3895 | Js=['0.16760230555753', '0.02648822011435', '0.16760230555753', '0.02648822011435']
+  Other (try 4319): HOLDS | B/err=50863.0358735 | err=9.9401757715086e-6 | B=0.50558751685519 | maxJ=0.581559 | dTheta=1.28293e-49 | wErr=1.28293e-49
+    params=(c=0.419556, beta=1.100705, m=86.803527, delta=1116.220315, p0=-0.953380, p1=0.435940, p2=0.056095)
+    I=25.860759675441021 | Theta=25.8607696156167925 | H6=1.00590742066 | minE=16.7588 | Js=['0.0080128630768519', '0.5815594272701', '0.0080128630768519', '0.5815594272701']
+  Other (try 1595): HOLDS | B/err=51029.2810957 | err=1.0088442566967e-8 | B=0.00051480597156718 | maxJ=0.000569 | dTheta=3.42114e-49 | wErr=3.42114e-49
+    params=(c=0.817147, beta=0.794867, m=52.038670, delta=865.157623, p0=-0.767983, p1=0.711221, p2=0.076128)
+    I=26.372872075735432 | Theta=26.3728720858238746 | H6=1.00213978556 | minE=20.1485 | Js=['0.00056892959409961', '0.0004602805538469', '0.00056892959409961', '0.0004602805538469']
+  Other (try 3224): HOLDS | B/err=54747.7022846 | err=1.015297983087e-7 | B=0.0055585231708235 | maxJ=0.010723 | dTheta=1.60366e-50 | wErr=1.60366e-50
+    params=(c=0.221643, beta=1.964147, m=103.496359, delta=157.856046, p0=-0.910536, p1=0.081302, p2=-0.077104)
+    I=3.69522720365691929 | Theta=3.69522710212712098 | H6=1.00899365874 | minE=19.7527 | Js=['0.00030686320644682', '0.010723250319944', '0.00030686320644682', '0.010723250319944']
+  Other (try 2059): HOLDS | B/err=51309.9065176 | err=1.4525004688578e-6 | B=0.074527663273911 | maxJ=0.128020 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=1.618399, beta=1.906318, m=54.101176, delta=626.907891, p0=-1.139751, p1=0.499126, p2=-0.066274)
+    I=12.4221455344592948 | Theta=12.4221469869597637 | H6=1.00668267607 | minE=20.6307 | Js=['0.12802047131895', '0.0075490301394384', '0.12802047131895', '0.0075490301394384']
+  Other (try 1180): HOLDS | B/err=58620.4752362 | err=5.7809138997772e-6 | B=0.33887992010425 | maxJ=0.405576 | dTheta=6.94919e-50 | wErr=6.94919e-50
+    params=(c=0.849859, beta=0.333704, m=21.749507, delta=44.491940, p0=-0.810005, p1=0.140649, p2=-0.139067)
+    I=2.60260083501631892 | Theta=2.60259505410241915 | H6=1.00499607906 | minE=8.73592 | Js=['0.094952954988737', '0.40557640504089', '0.094952954988737', '0.40557640504089']
+  Other (try 3866): HOLDS | B/err=61276.3241778 | err=1.3619936814198e-6 | B=0.083457966350784 | maxJ=0.145806 | dTheta=6.41464e-50 | wErr=6.41464e-50
+    params=(c=0.805676, beta=0.258587, m=45.680682, delta=336.277995, p0=-0.922820, p1=0.199603, p2=-0.001785)
+    I=9.99944997755986092 | Theta=9.99945133955354234 | H6=1.01187716292 | minE=15.8772 | Js=['0.003432610923096', '0.14580612447061', '0.003432610923096', '0.14580612447061']
+  Other (try 1583): HOLDS | B/err=60028.5551986 | err=6.7769047765547e-6 | B=0.4068078024548 | maxJ=0.392979 | dTheta=1.06911e-49 | wErr=1.06911e-49
+    params=(c=1.388285, beta=2.327481, m=36.304692, delta=281.125781, p0=-1.141192, p1=0.530107, p2=-0.003904)
+    I=9.10993906304039575 | Theta=9.10993228613561919 | H6=1.01770374025 | minE=11.6366 | Js=['0.39297920484039', '0.22023307644665', '0.39297920484039', '0.22023307644665']
+  Other (try 5936): HOLDS | B/err=55116.6528522 | err=9.0569861700763e-7 | B=0.049919076262351 | maxJ=0.092870 | dTheta=4.91789e-49 | wErr=4.91789e-49
+    params=(c=1.224824, beta=1.515684, m=70.688818, delta=638.748035, p0=-0.895542, p1=0.395994, p2=-0.092829)
+    I=10.1139210587906949 | Theta=10.1139219644893119 | H6=1.00132521674 | minE=32.9942 | Js=['0.092869744439642', '7.1892385483641e-5', '0.092869744439642', '7.1892385483641e-5']
+  Other (try 708): HOLDS | B/err=59492.5800537 | err=2.3088019424339e-7 | B=0.01373565843884 | maxJ=0.026911 | dTheta=5.13171e-49 | wErr=5.13171e-49
+    params=(c=0.222874, beta=1.063464, m=106.106938, delta=1022.643090, p0=-0.409684, p1=0.107358, p2=-0.018441)
+    I=26.1436893021857192 | Theta=26.1436890713055249 | H6=1.01050542419 | minE=18.8408 | Js=['7.2374183752244e-6', '0.026910999608496', '7.2374183752244e-6', '0.026910999608496']
+  Other (try 851): HOLDS | B/err=62966.0099718 | err=3.9185065885374e-8 | B=0.0024673272492839 | maxJ=0.003334 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.801155, beta=0.875347, m=54.155920, delta=785.274875, p0=-0.849414, p1=0.557325, p2=0.065194)
+    I=22.2879932633999698 | Theta=22.2879933025850357 | H6=1.00398529889 | minE=19.8409 | Js=['0.0015902985386647', '0.003334101411578', '0.0015902985386647', '0.003334101411578']
+  Other (try 1619): HOLDS | B/err=65080.2939709 | err=6.1530800521435e-6 | B=0.40044425862015 | maxJ=0.466669 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=1.903421, beta=1.723227, m=47.974941, delta=472.192960, p0=-1.277900, p1=0.447489, p2=-0.111371)
+    I=9.63000995340488195 | Theta=9.63001610648493409 | H6=1.0116930568 | minE=17.2289 | Js=['0.46666934801925', '0.088839846046508', '0.46666934801925', '0.088839846046508']
+  Other (try 2675): HOLDS | B/err=67001.9354772 | err=1.4845531485611e-7 | B=0.0099467934272354 | maxJ=0.019031 | dTheta=2.56585e-49 | wErr=2.56585e-49
+    params=(c=0.185675, beta=0.878168, m=118.284622, delta=1343.287807, p0=-0.483896, p1=0.155146, p2=0.130575)
+    I=34.0702026570342587 | Theta=34.0702025085789439 | H6=1.00831607529 | minE=20.3929 | Js=['0.00058716605062253', '0.019031034856496', '0.00058716605062253', '0.019031034856496']
+  Other (try 4919): HOLDS | B/err=88250.1549405 | err=4.7124509729908e-7 | B=0.041587452851585 | maxJ=0.076505 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.864183, beta=1.822095, m=66.211379, delta=567.521747, p0=-0.991708, p1=0.281702, p2=-0.076537)
+    I=11.6272508321078306 | Theta=11.6272513033529279 | H6=1.01236152807 | minE=18.6514 | Js=['0.002040489482613', '0.076505145682532', '0.002040489482613', '0.076505145682532']
+  Other (try 2543): HOLDS | B/err=81654.0482448 | err=2.1776359750366e-7 | B=0.017781279296528 | maxJ=0.032286 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=1.468411, beta=2.243580, m=83.174030, delta=1304.842357, p0=-1.240839, p1=0.444459, p2=-0.065947)
+    I=17.3793710032636751 | Theta=17.3793712210272726 | H6=1.01010019212 | minE=24.8793 | Js=['0.0024734478855356', '0.032285538675496', '0.0024734478855356', '0.032285538675496']
+  Other (try 4883): HOLDS | B/err=76410.9051399 | err=2.9028639874862e-9 | B=0.00022181046478185 | maxJ=0.000274 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.522452, beta=2.040918, m=134.067963, delta=1244.264129, p0=-0.861435, p1=0.213297, p2=0.081399)
+    I=15.5799848457216863 | Theta=15.5799848428188223 | H6=1.00153143943 | minE=39.0903 | Js=['0.00027428013919783', '0.00016926286798704', '0.00027428013919783', '0.00016926286798704']
+  Other (try 2204): HOLDS | B/err=68712.9848989 | err=7.3640005720569e-8 | B=0.0050600246010304 | maxJ=0.010042 | dTheta=6.84228e-49 | wErr=6.84228e-49
+    params=(c=0.346470, beta=0.496613, m=85.619836, delta=2149.796471, p0=-0.254477, p1=0.467144, p2=-0.104604)
+    I=60.9309590353519601 | Theta=60.9309589617119543 | H6=1.0078155913 | minE=18.9287 | Js=['1.4103683687392e-6', '0.010042490202422', '1.4103683687392e-6', '0.010042490202422']
+  Other (try 4407): HOLDS | B/err=68405.5625962 | err=3.852530217569e-7 | B=0.026353449695152 | maxJ=0.049166 | dTheta=1.28293e-49 | wErr=1.28293e-49
+    params=(c=0.273907, beta=2.408091, m=123.923855, delta=569.472059, p0=-0.685485, p1=0.038950, p2=0.030875)
+    I=10.6192065994328202 | Theta=10.6192062141797985 | H6=1.00506897931 | minE=24.165 | Js=['0.049165609190532', '0.0016647603335368', '0.049165609190532', '0.0016647603335368']
+  Other (try 2955): HOLDS | B/err=80904.6594295 | err=5.3616335184584e-7 | B=0.043378113379648 | maxJ=0.081030 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=1.725478, beta=1.285223, m=57.061472, delta=1305.122058, p0=-0.900896, p1=0.721775, p2=-0.033916)
+    I=28.3406242590369864 | Theta=28.3406237228736346 | H6=1.00290718042 | minE=21.945 | Js=['0.081029920405173', '0.00051995266646944', '0.081029920405173', '0.00051995266646944']
+  Other (try 1156): HOLDS | B/err=92221.4501028 | err=3.2434554211231e-7 | B=0.029911616227985 | maxJ=0.055119 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.127041, beta=0.440861, m=26.646316, delta=19.409855, p0=-0.022432, p1=-0.177408, p2=-0.103776)
+    I=2.31734207406412637 | Theta=2.31734174971858426 | H6=1.01394638305 | minE=7.31327 | Js=['0.0023348109524588', '0.05511873727082', '0.0023348109524588', '0.05511873727082']
+  Other (try 5252): HOLDS | B/err=89449.2402396 | err=1.4271694113958e-10 | B=1.2765921954249e-5 | maxJ=0.000015 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.998719, beta=0.228729, m=98.151445, delta=5235.984623, p0=-0.748534, p1=0.678407, p2=0.103650)
+    I=88.5700102248045956 | Theta=88.5700102249473125 | H6=1.00040848012 | minE=39.1042 | Js=['1.0741051118282e-5', '1.4790542190241e-5', '1.0741051118282e-5', '1.4790542190241e-5']
+  Other (try 137): HOLDS | B/err=98050.3423183 | err=1.6891310218106e-8 | B=0.0016561987490892 | maxJ=0.003014 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.370947, beta=0.279135, m=24.784318, delta=230.667884, p0=0.012427, p1=0.434391, p2=-0.051372)
+    I=21.7607183825771522 | Theta=21.7607183994684624 | H6=1.00516050904 | minE=9.44884 | Js=['0.00029158389317057', '0.0030139233091847', '0.00029158389317057', '0.0030139233091847']
+  Other (try 3507): HOLDS | B/err=100485.59962 | err=3.0374167136054e-7 | B=0.030521663976395 | maxJ=0.054666 | dTheta=2.56585e-49 | wErr=2.56585e-49
+    params=(c=1.524616, beta=0.843474, m=36.014928, delta=551.140516, p0=-0.936684, p1=0.696833, p2=0.011557)
+    I=19.9657974309762899 | Theta=19.9657971272346185 | H6=1.00442229085 | minE=14.8086 | Js=['0.054665622988058', '0.0040393106195943', '0.054665622988058', '0.0040393106195943']
+  Other (try 1980): HOLDS | B/err=118259.45008 | err=7.0536693683128e-7 | B=0.083416306054404 | maxJ=0.148253 | dTheta=1.60366e-49 | wErr=1.60366e-49
+    params=(c=0.867290, beta=2.594665, m=74.507732, delta=421.114900, p0=-0.893447, p1=0.336133, p2=-0.036152)
+    I=7.33738140634351005 | Theta=7.33738211171044688 | H6=1.00282515413 | minE=26.6183 | Js=['0.14825345308026', '0.00027930759655388', '0.14825345308026', '0.00027930759655388']
+  Other (try 5819): HOLDS | B/err=97505.7705454 | err=8.4173118998581e-8 | B=0.0082073648271658 | maxJ=0.015849 | dTheta=5.13171e-49 | wErr=5.13171e-49
+    params=(c=1.668016, beta=2.787527, m=122.704558, delta=3650.256907, p0=-1.126920, p1=0.622791, p2=0.074240)
+    I=33.6419022568687213 | Theta=33.6419021726956023 | H6=1.00313786617 | minE=35.3356 | Js=['0.015848926163114', '0.0003752940093426', '0.015848926163114', '0.0003752940093426']
+  Other (try 2923): HOLDS | B/err=118286.622837 | err=1.4704295440404e-7 | B=0.017393214488397 | maxJ=0.033750 | dTheta=0.0 | wErr=0.0
+    params=(c=2.004926, beta=1.938187, m=86.035530, delta=1738.926591, p0=-1.349552, p1=0.608011, p2=0.133037)
+    I=20.0236261395253287 | Theta=20.0236262865682831 | H6=1.00110647546 | minE=37.2403 | Js=['0.033749990781697', '0.00016244309222772', '0.033749990781697', '0.00016244309222772']
+  Other (try 2972): HOLDS | B/err=121593.190577 | err=2.4786276903622e-7 | B=0.030138424912476 | maxJ=0.057203 | dTheta=0.0 | wErr=0.0
+    params=(c=1.766044, beta=2.329335, m=142.080548, delta=2037.615999, p0=-1.463760, p1=0.275952, p2=0.075151)
+    I=13.2362282825364872 | Theta=13.2362285303992563 | H6=1.00185283414 | minE=52.5159 | Js=['0.057203268256868', '0.00052178547223811', '0.057203268256868', '0.00052178547223811']
+  Other (try 1908): HOLDS | B/err=101262.615697 | err=9.4052094474562e-7 | B=0.095239610982566 | maxJ=0.128000 | dTheta=6.41464e-50 | wErr=6.41464e-50
+    params=(c=1.371240, beta=2.188844, m=48.057772, delta=477.775763, p0=-0.932276, p1=0.651125, p2=-0.038958)
+    I=11.6275010653907348 | Theta=11.6275020059116795 | H6=1.00626169021 | minE=17.4567 | Js=['0.12800039575948', '0.047307176239349', '0.12800039575948', '0.047307176239349']
+  Other (try 3831): HOLDS | B/err=121642.034299 | err=4.6298651598477e-10 | B=5.631862165735e-5 | maxJ=0.000092 | dTheta=2.56585e-49 | wErr=2.56585e-49
+    params=(c=0.449730, beta=0.389030, m=99.075320, delta=2349.165845, p0=-0.554937, p1=0.420182, p2=0.044916)
+    I=45.788932051564698 | Theta=45.7889320520276845 | H6=1.00102727736 | minE=37.3909 | Js=['2.0865550474722e-5', '9.1765050302303e-5', '2.0865550474722e-5', '9.1765050302303e-5']
+  Other (try 6016): HOLDS | B/err=136246.110768 | err=5.0429869147775e-10 | B=6.8708735379367e-5 | maxJ=0.000107 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.446504, beta=0.456137, m=121.182720, delta=1221.026869, p0=-0.724615, p1=0.127660, p2=0.065637)
+    I=17.6227837247445939 | Theta=17.6227837242402953 | H6=1.00109019238 | minE=44.7495 | Js=['3.0181132721141e-5', '0.00010722703100466', '3.0181132721141e-5', '0.00010722703100466']
+  Other (try 2679): HOLDS | B/err=161116.714752 | err=8.5477184389549e-6 | B=1.3771803135076 | maxJ=0.901545 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=0.946914, beta=2.706414, m=62.400564, delta=584.658209, p0=-1.050536, p1=0.333499, p2=0.086119)
+    I=12.9027904236009354 | Theta=12.9027818758824964 | H6=1.0163164091 | minE=15.4468 | Js=['0.90154450776576', '0.11273454997344', '0.90154450776576', '0.11273454997344']
+  Other (try 3983): HOLDS | B/err=167351.55028 | err=3.2326024032139e-8 | B=0.0054098102361688 | maxJ=0.010388 | dTheta=1.28293e-49 | wErr=1.28293e-49
+    params=(c=0.922462, beta=2.563153, m=142.506148, delta=1928.961988, p0=-1.131016, p1=0.189432, p2=-0.058659)
+    I=17.423990007623887 | Theta=17.423990039949911 | H6=1.0076983319 | minE=35.349 | Js=['0.00035002305180537', '0.010388007957973', '0.00035002305180537', '0.010388007957973']
+  Other (try 3963): HOLDS | B/err=166528.130984 | err=1.2620115282925e-6 | B=0.21016042108672 | maxJ=0.320448 | dTheta=5.13171e-49 | wErr=5.13171e-49
+    params=(c=1.287134, beta=0.876593, m=103.864522, delta=4778.239063, p0=-1.103050, p1=0.590286, p2=0.129377)
+    I=66.4073224819145777 | Theta=66.4073212199030495 | H6=1.00964031547 | minE=22.3341 | Js=['0.0016597188562905', '0.32044752018129', '0.0016597188562905', '0.32044752018129']
+  Other (try 324): HOLDS | B/err=174490.725729 | err=6.0617068501891e-7 | B=0.10577116274459 | maxJ=0.182431 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=1.566120, beta=1.471545, m=94.266676, delta=1074.374670, p0=-1.170007, p1=0.266750, p2=-0.081851)
+    I=11.2328082995520368 | Theta=11.2328089057227219 | H6=1.00283256309 | minE=37.6118 | Js=['0.18243057652764', '0.00067557886227182', '0.18243057652764', '0.00067557886227182']
+  Other (try 3416): HOLDS | B/err=143965.612179 | err=1.1556420237455e-7 | B=0.016637271140874 | maxJ=0.021677 | dTheta=3.42114e-49 | wErr=3.42114e-49
+    params=(c=0.995608, beta=0.650755, m=88.256982, delta=4064.163281, p0=-0.566289, p1=0.520006, p2=0.058797)
+    I=80.7122944874711572 | Theta=80.7122943719069549 | H6=1.0091735553 | minE=19.4374 | Js=['0.011146367479964', '0.021676716046647', '0.011146367479964', '0.021676716046647']
+  Other (try 5407): HOLDS | B/err=191121.047175 | err=9.4588007653124e-7 | B=0.18077759072855 | maxJ=0.279348 | dTheta=1.06911e-50 | wErr=1.06911e-50
+    params=(c=0.573821, beta=1.355342, m=39.374578, delta=186.483877, p0=-0.755886, p1=0.220332, p2=-0.047043)
+    I=7.7963455472898315 | Theta=7.79634649316990803 | H6=1.01160644385 | minE=11.179 | Js=['0.010071364216229', '0.27934757499793', '0.010071364216229', '0.27934757499793']
+  Other (try 5271): HOLDS | B/err=186004.291585 | err=6.6561336998671e-11 | B=1.238069433541e-5 | maxJ=0.000023 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.746913, beta=0.642582, m=196.641282, delta=11050.119031, p0=-0.566886, p1=0.325521, p2=-0.068133)
+    I=89.011058947877122 | Theta=89.0110589479436834 | H6=1.00077793481 | minE=64.7343 | Js=['1.606024872109e-6', '2.3154959743894e-5', '1.606024872109e-6', '2.3154959743894e-5']
+  Other (try 539): HOLDS | B/err=189131.989639 | err=3.6753727818172e-8 | B=0.0069513056688972 | maxJ=0.013649 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=2.092695, beta=0.380047, m=54.435852, delta=2376.085499, p0=-0.812715, p1=1.078391, p2=0.109979)
+    I=84.2730112595615337 | Theta=84.2730112228078059 | H6=1.00103201786 | minE=15.9631 | Js=['0.013648579653793', '0.00011302600472644', '0.013648579653793', '0.00011302600472644']
+  Other (try 5832): HOLDS | B/err=218056.392857 | err=3.1069052608232e-9 | B=0.00067748055412388 | maxJ=0.001223 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=0.722559, beta=0.605024, m=67.146271, delta=431.659930, p0=-0.880501, p1=0.295477, p2=0.132597)
+    I=8.9336792999711466 | Theta=8.93367930307805186 | H6=1.00094961737 | minE=28.7425 | Js=['0.0012230876065203', '0.00013073780825442', '0.0012230876065203', '0.00013073780825442']
+  Other (try 4343): HOLDS | B/err=211847.60174 | err=7.9982433577659e-7 | B=0.16944086734779 | maxJ=0.271344 | dTheta=5.13171e-49 | wErr=5.13171e-49
+    params=(c=0.328314, beta=0.883204, m=194.945677, delta=7726.042956, p0=-0.392488, p1=0.611451, p2=0.005187)
+    I=99.6411770248715793 | Theta=99.6411762250472435 | H6=1.0079441942 | minE=21.6269 | Js=['5.780413023511e-7', '0.27134395987073', '5.780413023511e-7', '0.27134395987073']
+  Other (try 4956): HOLDS | B/err=224619.895233 | err=1.2216489592427e-7 | B=0.027440666123624 | maxJ=0.051950 | dTheta=1.28293e-49 | wErr=1.28293e-49
+    params=(c=2.246585, beta=1.044661, m=172.962086, delta=3524.384061, p0=-1.580473, p1=0.221120, p2=0.044342)
+    I=16.8450292601817141 | Theta=16.84502938234661 | H6=1.00243061044 | minE=61.6131 | Js=['0.051950436621015', '0.00083353290978797', '0.051950436621015', '0.00083353290978797']
+  Other (try 2604): HOLDS | B/err=231282.452324 | err=1.4996532409051e-8 | B=0.0034684347919218 | maxJ=0.006890 | dTheta=3.84878e-49 | wErr=3.84878e-49
+    params=(c=2.046729, beta=2.806289, m=162.891374, delta=5150.934492, p0=-1.272840, p1=0.568684, p2=0.004353)
+    I=30.2875525929154525 | Theta=30.2875526079119849 | H6=1.00057667495 | minE=66.931 | Js=['0.0068904204744649', '1.0676253059884e-5', '0.0068904204744649', '1.0676253059884e-5']
+  Other (try 1735): HOLDS | B/err=233196.84728 | err=2.2302710358543e-9 | B=0.00052009217414012 | maxJ=0.001029 | dTheta=6.84228e-49 | wErr=6.84228e-49
+    params=(c=1.173476, beta=1.334252, m=163.889140, delta=8781.393543, p0=-0.999320, p1=0.590653, p2=-0.009352)
+    I=74.5456783709281966 | Theta=74.5456783686979256 | H6=1.00319605074 | minE=42.7833 | Js=['1.025768176312e-5', '0.0010291317081782', '1.025768176312e-5', '0.0010291317081782']
+  Other (try 3663): HOLDS | B/err=224705.599008 | err=5.8648289754419e-6 | B=1.3178599080065 | maxJ=0.902021 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.141695, beta=0.830535, m=105.004124, delta=1039.641757, p0=-0.081308, p1=0.248433, p2=0.121570)
+    I=35.3897273146344012 | Theta=35.3897214498054258 | H6=0.980771226449 | minE=11.0361 | Js=['2.2542760232086e-5', '0.90202089977543', '2.2542760232086e-5', '0.90202089977543']
+  Other (try 5844): HOLDS | B/err=223345.058873 | err=3.043870913561e-9 | B=0.00067983352839088 | maxJ=0.000883 | dTheta=5.98699e-49 | wErr=5.98699e-49
+    params=(c=1.483107, beta=1.526126, m=120.008411, delta=4202.616138, p0=-0.842805, p1=0.757298, p2=0.003190)
+    I=41.9354066014900667 | Theta=41.9354065984461958 | H6=1.00058282534 | minE=47.311 | Js=['0.00047622869222269', '0.00088268352348958', '0.00047622869222269', '0.00088268352348958']
+  Other (try 5492): HOLDS | B/err=243568.459887 | err=2.4922328823004e-7 | B=0.060702932482136 | maxJ=0.110066 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=1.023636, beta=1.526217, m=165.318340, delta=5364.476581, p0=-1.232021, p1=0.291252, p2=0.127265)
+    I=42.6096248091427285 | Theta=42.6096245599194402 | H6=1.0114042609 | minE=35.9811 | Js=['0.0015304298882264', '0.11006619254914', '0.0015304298882264', '0.11006619254914']
+  Other (try 1251): HOLDS | B/err=243420.122125 | err=2.6926873584409e-8 | B=0.0065545428563501 | maxJ=0.012978 | dTheta=3.84878e-49 | wErr=3.84878e-49
+    params=(c=0.932784, beta=0.443167, m=57.338261, delta=1159.310852, p0=-0.372527, p1=0.527571, p2=-0.088070)
+    I=29.7701880111402914 | Theta=29.7701880380671649 | H6=1.00036318198 | minE=30.1771 | Js=['0.012978025159276', '3.6359073593417e-6', '0.012978025159276', '3.6359073593417e-6']
+  Other (try 431): HOLDS | B/err=323858.899722 | err=4.1322727505132e-6 | B=1.338273306334 | maxJ=0.905883 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.394689, beta=2.701358, m=197.936905, delta=1848.460143, p0=-1.303706, p1=0.170028, p2=0.064472)
+    I=18.0816653003475283 | Theta=18.0816611680747778 | H6=0.996488004718 | minE=25.8669 | Js=['0.0048847068858223', '0.90588319718405', '0.0048847068858223', '0.90588319718405']
+  Other (try 3451): HOLDS | B/err=275917.544722 | err=3.8013838117993e-10 | B=0.00010488684878991 | maxJ=0.000205 | dTheta=8.55285e-49 | wErr=8.55285e-49
+    params=(c=1.508993, beta=0.604032, m=194.481203, delta=11700.993178, p0=-1.104117, p1=0.423957, p2=0.129569)
+    I=69.5916701333057558 | Theta=69.5916701336858942 | H6=1.00025456071 | minE=82.9042 | Js=['0.00020536472845663', '4.3773194174787e-6', '0.00020536472845663', '4.3773194174787e-6']
+  Other (try 3715): HOLDS | B/err=284923.346281 | err=7.0764446992891e-8 | B=0.020162443034907 | maxJ=0.039144 | dTheta=8.55285e-49 | wErr=8.55285e-49
+    params=(c=0.264372, beta=0.327025, m=97.468690, delta=3334.807865, p0=0.099649, p1=0.257245, p2=-0.025833)
+    I=99.0192985902904449 | Theta=99.0192985195259979 | H6=1.01078447516 | minE=17.2991 | Js=['1.1564856005446e-6', '0.039143736166049', '1.1564856005446e-6', '0.039143736166049']
+  Other (try 3930): HOLDS | B/err=308975.711916 | err=2.0794530507647e-7 | B=0.064250048675692 | maxJ=0.091200 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=1.612111, beta=0.215016, m=53.206387, delta=1048.299409, p0=-1.078973, p1=0.397164, p2=0.027914)
+    I=23.0584128148711548 | Theta=23.0584130228164599 | H6=1.00867272824 | minE=19.1743 | Js=['0.091200204977908', '0.029969653302103', '0.091200204977908', '0.029969653302103']
+  Other (try 4756): HOLDS | B/err=398631.754457 | err=3.0800354410016e-7 | B=0.12277999316363 | maxJ=0.199227 | dTheta=2.56585e-49 | wErr=2.56585e-49
+    params=(c=1.329868, beta=0.561384, m=29.019412, delta=423.414728, p0=-0.707274, p1=0.650274, p2=-0.055745)
+    I=21.4370623924628788 | Theta=21.4370620844593347 | H6=1.00702651678 | minE=11.0243 | Js=['0.19922651603951', '0.011870716113522', '0.19922651603951', '0.011870716113522']
+  Other (try 92): HOLDS | B/err=393554.138479 | err=1.5356843865588e-11 | B=6.0437494572817e-6 | maxJ=0.000012 | dTheta=6.84228e-49 | wErr=6.84228e-49
+    params=(c=0.295979, beta=0.434257, m=144.500808, delta=3333.217157, p0=0.165667, p1=0.260756, p2=-0.134325)
+    I=52.8352581964916032 | Theta=52.8352581965069601 | H6=1.00008437526 | minE=63.6178 | Js=['1.1981468031105e-5', '1.0592320750093e-7', '1.1981468031105e-5', '1.0592320750093e-7']
+  Other (try 1739): HOLDS | B/err=416142.970429 | err=8.5893888191654e-8 | B=0.035744137773761 | maxJ=0.061447 | dTheta=0.0 | wErr=0.0
+    params=(c=0.279869, beta=0.428265, m=42.833369, delta=417.104048, p0=-0.099159, p1=0.124380, p2=0.027366)
+    I=24.4976576547085683 | Theta=24.4976575688146801 | H6=1.01161163798 | minE=11.4928 | Js=['0.0070507625238067', '0.061447107070822', '0.0070507625238067', '0.061447107070822']
+  Other (try 6172): HOLDS | B/err=431684.139255 | err=1.6273301949779e-8 | B=0.0070249263450256 | maxJ=0.013449 | dTheta=1.28293e-49 | wErr=1.28293e-49
+    params=(c=1.131535, beta=2.755059, m=137.797460, delta=2785.554631, p0=-1.168675, p1=0.325924, p2=-0.028430)
+    I=24.9988466066655106 | Theta=24.9988466229388126 | H6=1.00814372468 | minE=33.86 | Js=['0.00046416817704991', '0.013448645761374', '0.00046416817704991', '0.013448645761374']
+  Other (try 136): HOLDS | B/err=462757.500223 | err=7.7410300344597e-8 | B=0.035822197078945 | maxJ=0.067996 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=0.102261, beta=0.773080, m=84.864972, delta=284.882175, p0=-0.339095, p1=0.024699, p2=-0.048284)
+    I=12.6078569904141768 | Theta=12.6078569130038764 | H6=1.01243273681 | minE=13.6465 | Js=['1.5339877321886e-5', '0.067996489053433', '1.5339877321886e-5', '0.067996489053433']
+  Other (try 2255): HOLDS | B/err=443021.450572 | err=2.6089042244233e-9 | B=0.0011558005339079 | maxJ=0.002246 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.850641, beta=0.810419, m=127.230539, delta=3520.557692, p0=-0.838404, p1=0.239757, p2=0.006479)
+    I=39.1945176459429779 | Theta=39.1945176485518821 | H6=1.00413097216 | minE=38.6769 | Js=['6.2046944355993e-5', '0.00224576297551', '6.2046944355993e-5', '0.00224576297551']
+  Other (try 1403): HOLDS | B/err=475159.924784 | err=1.6718636688353e-6 | B=0.79440261513232 | maxJ=0.740031 | dTheta=1.92439e-49 | wErr=1.92439e-49
+    params=(c=1.528069, beta=2.210165, m=60.194327, delta=654.277345, p0=-1.026652, p1=0.500305, p2=-0.072166)
+    I=11.6756822176475377 | Theta=11.6756838895112066 | H6=1.00346909671 | minE=24.6008 | Js=['0.74003091821366', '0.00065800338298401', '0.74003091821366', '0.00065800338298401']
+  Other (try 5131): HOLDS | B/err=481968.791459 | err=3.1299397424779e-9 | B=0.0015085332750215 | maxJ=0.002950 | dTheta=3.42114e-49 | wErr=3.42114e-49
+    params=(c=1.896841, beta=1.841450, m=184.649568, delta=11228.568729, p0=-1.356833, p1=0.603533, p2=0.031724)
+    I=68.4455199676463988 | Theta=68.4455199645164591 | H6=1.00433300916 | minE=48.9804 | Js=['6.0491343763687e-5', '0.0029500325798964', '6.0491343763687e-5', '0.0029500325798964']
+  Other (try 492): HOLDS | B/err=752945.932086 | err=5.0870036722009e-7 | B=0.38302387214898 | maxJ=0.460778 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=1.133645, beta=0.660260, m=51.748981, delta=523.387296, p0=-1.002099, p1=0.187431, p2=-0.026853)
+    I=12.1398381839223177 | Theta=12.1398386926226849 | H6=1.00512174596 | minE=15.9452 | Js=['0.069751863589582', '0.46077779610611', '0.069751863589582', '0.46077779610611']
+  Other (try 2636): HOLDS | B/err=534539.060354 | err=5.3165182591996e-6 | B=2.8418866746291 | maxJ=1.056803 | dTheta=1.28293e-49 | wErr=1.28293e-49
+    params=(c=0.887321, beta=0.645424, m=40.159780, delta=557.570239, p0=-0.724613, p1=0.325952, p2=0.041876)
+    I=21.2473749210787009 | Theta=21.2473696045604417 | H6=0.990917108912 | minE=11.0933 | Js=['0.096336422357814', '1.0568027996561', '0.096336422357814', '1.0568027996561']
+  Other (try 1067): HOLDS | B/err=554042.666523 | err=2.5769564850809e-8 | B=0.01427743842509 | maxJ=0.026882 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.362515, beta=1.928641, m=193.776737, delta=2782.010125, p0=-0.808836, p1=0.003631, p2=0.087063)
+    I=29.9799313297655143 | Theta=29.9799313039959495 | H6=1.00948659284 | minE=31.9066 | Js=['0.001120514033865', '0.026881561069365', '0.001120514033865', '0.026881561069365']
+  Other (try 1603): HOLDS | B/err=552146.159846 | err=3.4379352842779e-9 | B=0.0018982427650137 | maxJ=0.003753 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=2.049569, beta=0.703555, m=85.652687, delta=4273.015894, p0=-0.982858, p1=0.805342, p2=0.029023)
+    I=69.1836338420163378 | Theta=69.1836338385784025 | H6=1.00066287281 | minE=32.2322 | Js=['0.0037525008856399', '3.3396372386371e-5', '0.0037525008856399', '3.3396372386371e-5']
+  Other (try 2295): HOLDS | B/err=735054.187614 | err=9.4693048413033e-10 | B=0.00069604521773915 | maxJ=0.001390 | dTheta=5.13171e-49 | wErr=5.13171e-49
+    params=(c=1.542250, beta=0.427492, m=86.641363, delta=3468.595431, p0=-0.644836, p1=0.715735, p2=-0.123561)
+    I=52.5613107946461236 | Theta=52.5613107955930541 | H6=1.00011358839 | minE=45.3195 | Js=['0.0013903443296301', '2.9496767329653e-7', '0.0013903443296301', '2.9496767329653e-7']
+  Other (try 2690): HOLDS | B/err=814956.570706 | err=7.1079619973006e-8 | B=0.057926803340313 | maxJ=0.105224 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=0.350580, beta=0.928733, m=42.414193, delta=147.057447, p0=-0.555319, p1=0.065146, p2=-0.027547)
+    I=7.01821346336181938 | Theta=7.01821339228219941 | H6=1.01306845255 | minE=11.836 | Js=['0.0016949162075373', '0.10522425084412', '0.0016949162075373', '0.10522425084412']
+  Other (try 4764): HOLDS | B/err=874615.929997 | err=4.2818689246624e-11 | B=3.7449907716682e-5 | maxJ=0.000070 | dTheta=2.13821e-49 | wErr=2.13821e-49
+    params=(c=0.450892, beta=0.323275, m=139.662176, delta=2294.666076, p0=-0.759444, p1=0.340790, p2=-0.070929)
+    I=29.0314362638173048 | Theta=29.0314362637744861 | H6=1.00113643867 | minE=49.6729 | Js=['4.5088885649311e-6', '7.0387195678474e-5', '4.5088885649311e-6', '7.0387195678474e-5']
+  Other (try 2443): HOLDS | B/err=780106.823424 | err=3.3379369332269e-11 | B=2.6039473777688e-5 | maxJ=0.000052 | dTheta=8.55285e-49 | wErr=8.55285e-49
+    params=(c=1.511187, beta=0.608328, m=141.111129, delta=9542.448311, p0=-0.638518, p1=0.795206, p2=-0.093597)
+    I=92.2488809823699894 | Theta=92.24888098233661 | H6=1.00007669335 | minE=67.9268 | Js=['5.2010890025966e-5', '6.6028606277931e-8', '5.2010890025966e-5', '6.6028606277931e-8']
+  Other (try 3060): HOLDS | B/err=794309.70531 | err=5.4370462868252e-9 | B=0.0043186986338422 | maxJ=0.008581 | dTheta=4.27642e-49 | wErr=4.27642e-49
+    params=(c=2.164212, beta=1.497671, m=167.233675, delta=6885.394158, p0=-1.087835, p1=0.566750, p2=-0.128809)
+    I=39.4688289397640383 | Theta=39.4688289452010846 | H6=1.00019280585 | minE=81.5801 | Js=['0.0085811618137635', '6.9038171398285e-7', '0.0085811618137635', '6.9038171398285e-7']
+  Other (try 2824): HOLDS | B/err=1115034.48695 | err=3.2493350591675e-8 | B=0.036231206506152 | maxJ=0.068305 | dTheta=0.0 | wErr=0.0
+    params=(c=0.754434, beta=0.331479, m=95.715605, delta=2686.704612, p0=-0.771555, p1=0.186934, p2=0.106651)
+    I=43.1655276435609393 | Theta=43.1655276110675887 | H6=1.01076857058 | minE=25.9898 | Js=['0.00049095537317523', '0.068304893146099', '0.00049095537317523', '0.068304893146099']
+  Other (try 4864): HOLDS | B/err=1508036.80311 | err=9.9784007310472e-8 | B=0.15047795538606 | maxJ=0.246266 | dTheta=6.41464e-50 | wErr=6.41464e-50
+    params=(c=0.379999, beta=2.068914, m=108.232015, delta=190.430333, p0=-1.161086, p1=-0.153731, p2=0.014378)
+    I=3.23358445048613128 | Theta=3.23358435070212397 | H6=1.01191288519 | minE=19.0983 | Js=['0.00019316707604922', '0.24626646231007', '0.00019316707604922', '0.24626646231007']
+  Other (try 751): HOLDS | B/err=1274860.04005 | err=1.1286159859559e-9 | B=0.0014388274210527 | maxJ=0.001776 | dTheta=2.13821e-49 | wErr=2.13821e-49
+    params=(c=0.647126, beta=2.350281, m=187.233857, delta=2740.185883, p0=-0.854211, p1=0.084040, p2=-0.111463)
+    I=22.2986757922719711 | Theta=22.2986757934005871 | H6=1.00394125314 | minE=44.1464 | Js=['0.0017758884992214', '0.0010984925264669', '0.0017758884992214', '0.0010984925264669']
+  Other (try 3047): HOLDS | B/err=1295876.64427 | err=6.6041012529238e-9 | B=0.0085581005700457 | maxJ=0.016891 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=1.418888, beta=1.785541, m=184.329731, delta=5784.130697, p0=-1.122280, p1=0.379726, p2=0.080551)
+    I=34.2260862211785582 | Theta=34.2260862277826595 | H6=1.00037917048 | minE=76.8926 | Js=['0.016891388755791', '8.3850219343113e-6', '0.016891388755791', '8.3850219343113e-6']
+  Other (try 1203): HOLDS | B/err=1346182.50848 | err=7.2473668421875e-8 | B=0.097562784754806 | maxJ=0.170482 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=1.765272, beta=0.724582, m=54.493847, delta=1092.786229, p0=-1.046374, p1=0.671119, p2=0.121377)
+    I=23.0760448539259476 | Theta=23.0760449263996161 | H6=1.00050010683 | minE=27.6148 | Js=['0.17048228113835', '3.591570567931e-5', '0.17048228113835', '3.591570567931e-5']
+  Other (try 2616): HOLDS | B/err=1483385.67133 | err=5.4121792390664e-8 | B=0.080283491339017 | maxJ=0.131289 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=2.162526, beta=2.070654, m=73.607492, delta=1491.208830, p0=-1.428976, p1=0.553236, p2=-0.029037)
+    I=20.334123104323574 | Theta=20.3341230502017816 | H6=1.01167466855 | minE=21.9806 | Js=['0.014937186064691', '0.13128876071946', '0.014937186064691', '0.13128876071946']
+  Other (try 5045): HOLDS | B/err=1551548.29863 | err=2.5458706459493e-7 | B=0.39500412692638 | maxJ=0.470574 | dTheta=6.41464e-50 | wErr=6.41464e-50
+    params=(c=0.350884, beta=0.251728, m=12.992905, delta=60.275408, p0=0.013430, p1=0.282591, p2=-0.020018)
+    I=10.9001346341293346 | Theta=10.9001348887163992 | H6=1.00678292468 | minE=4.69345 | Js=['0.071345657202523', '0.47057381547309', '0.071345657202523', '0.47057381547309']
+  Other (try 1239): HOLDS | B/err=1524936.82877 | err=1.1453464949104e-7 | B=0.17465810517923 | maxJ=0.277942 | dTheta=3.84878e-49 | wErr=3.84878e-49
+    params=(c=2.832841, beta=1.436691, m=84.907704, delta=1919.899505, p0=-1.495266, p1=0.618389, p2=0.041798)
+    I=19.8011873238401394 | Theta=19.8011874383747889 | H6=1.00094794634 | minE=39.8903 | Js=['0.27794196971263', '0.00012178069243963', '0.27794196971263', '0.00012178069243963']
+  Other (try 936): HOLDS | B/err=1157368.63999 | err=1.8052966943478e-7 | B=0.20893937799221 | maxJ=0.316677 | dTheta=5.98699e-49 | wErr=5.98699e-49
+    params=(c=1.350488, beta=0.273487, m=34.971065, delta=825.772873, p0=-0.338297, p1=1.084505, p2=-0.084785)
+    I=41.2146104521939354 | Theta=41.2146102716642659 | H6=1.00046689951 | minE=15.606 | Js=['0.0055784679461364', '0.31667699061374', '0.0055784679461364', '0.31667699061374']
+  Other (try 4347): HOLDS | B/err=1691134.33788 | err=6.4403818778786e-9 | B=0.010891550942709 | maxJ=0.018279 | dTheta=6.41464e-50 | wErr=6.41464e-50
+    params=(c=0.424668, beta=1.116447, m=60.618837, delta=356.713143, p0=-0.664132, p1=0.109733, p2=0.055335)
+    I=11.0293144595837876 | Theta=11.0293144660241695 | H6=1.00831470749 | minE=17.5124 | Js=['0.0032429230138289', '0.018278601517818', '0.0032429230138289', '0.018278601517818']
+  Other (try 2208): HOLDS | B/err=1604375.28017 | err=1.2712995625355e-6 | B=2.0396415918238 | maxJ=1.007782 | dTheta=2.13821e-50 | wErr=2.13821e-50
+    params=(c=1.246506, beta=2.447602, m=62.746370, delta=624.475930, p0=-0.985711, p1=0.413384, p2=-0.052227)
+    I=11.6932897683159733 | Theta=11.6932910396155358 | H6=1.00582282659 | minE=21.8568 | Js=['1.0077822449747', '0.0025356458455439', '1.0077822449747', '0.0025356458455439']
+  Other (try 2883): HOLDS | B/err=1944021.78748 | err=5.5495286345009e-7 | B=1.0788404575734 | maxJ=0.840956 | dTheta=6.41464e-50 | wErr=6.41464e-50
+    params=(c=0.406971, beta=1.397457, m=47.491762, delta=174.430684, p0=-0.893365, p1=0.295975, p2=-0.098262)
+    I=6.97286876835451492 | Theta=6.97286932330737837 | H6=0.993117762853 | minE=10.7284 | Js=['0.0042100567606688', '0.84095644592197', '0.0042100567606688', '0.84095644592197']
+  Other (try 2095): HOLDS | B/err=1808132.56182 | err=1.5676839364824e-8 | B=0.028345803721999 | maxJ=0.035104 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=1.197167, beta=2.376192, m=120.680863, delta=2266.137726, p0=-1.203398, p1=0.251377, p2=0.047270)
+    I=22.4385807458140038 | Theta=22.4385807614908432 | H6=1.00971329451 | minE=31.1143 | Js=['0.020327334744671', '0.035103744085759', '0.020327334744671', '0.035103744085759']
+  Other (try 4655): HOLDS | B/err=1740014.2522 | err=8.3370823610422e-11 | B=0.00014506642129951 | maxJ=0.000290 | dTheta=5.13171e-49 | wErr=5.13171e-49
+    params=(c=0.980003, beta=0.243255, m=119.227715, delta=7310.344436, p0=-0.400307, p1=0.582705, p2=0.051182)
+    I=99.8442893174831372 | Theta=99.8442893175665081 | H6=1.00004921947 | minE=59.6442 | Js=['0.00028998717474117', '8.258623628892e-8', '0.00028998717474117', '8.258623628892e-8']
+  Other (try 224): HOLDS | B/err=2636911.96391 | err=1.0513581332719e-7 | B=0.27723388399806 | maxJ=0.393817 | dTheta=6.41464e-50 | wErr=6.41464e-50
+    params=(c=0.767873, beta=0.585407, m=65.742972, delta=301.659134, p0=-0.968048, p1=-0.085517, p2=-0.057065)
+    I=6.0768537047669617 | Theta=6.07685359963114837 | H6=1.00523804906 | minE=17.4708 | Js=['0.0021291443375643', '0.39381651631983', '0.0021291443375643', '0.39381651631983']
+  Other (try 171): HOLDS | B/err=2422627.23787 | err=8.8877018402162e-9 | B=0.021531588560197 | maxJ=0.041700 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=1.132712, beta=1.831352, m=160.246626, delta=3968.858851, p0=-1.054271, p1=0.348583, p2=0.137308)
+    I=29.8837860576993196 | Theta=29.8837860665870214 | H6=1.00053932437 | minE=62.515 | Js=['0.041700218546128', '2.1448647014046e-5', '0.041700218546128', '2.1448647014046e-5']
+  Other (try 812): HOLDS | B/err=2578483.44083 | err=2.7000146177028e-7 | B=0.69619429817428 | maxJ=0.676826 | dTheta=5.34553e-51 | wErr=5.34553e-51
+    params=(c=0.779996, beta=0.505476, m=74.666821, delta=180.857018, p0=-1.100001, p1=-0.221321, p2=0.097031)
+    I=3.10458773754088166 | Theta=3.10458746753941988 | H6=1.01135401301 | minE=22.022 | Js=['0.67682649518739', '0.066364639384773', '0.67682649518739', '0.066364639384773']
+  Other (try 348): HOLDS | B/err=1872310.49743 | err=1.4420491076461e-8 | B=0.026999636820519 | maxJ=0.051906 | dTheta=2.05268e-48 | wErr=2.05268e-48
+    params=(c=0.944011, beta=0.337483, m=184.546039, delta=17333.308421, p0=-0.306845, p1=0.639983, p2=0.116748)
+    I=156.623908426921158 | Theta=156.623908412500667 | H6=1.00002198335 | minE=91.1837 | Js=['0.051906069756693', '6.8024013271822e-9', '0.051906069756693', '6.8024013271822e-9']
+  Other (try 863): HOLDS | B/err=2569525.20364 | err=1.2039005743949e-7 | B=0.3093452868583 | maxJ=0.426511 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=1.250910, beta=1.919806, m=70.054875, delta=1064.431036, p0=-0.896888, p1=0.524821, p2=0.030982)
+    I=18.6784351756286974 | Theta=18.6784352960187549 | H6=1.00279670762 | minE=25.5693 | Js=['0.42651090350104', '0.00032982632042526', '0.42651090350104', '0.00032982632042526']
+  Other (try 6068): HOLDS | B/err=4582972.45089 | err=1.0996980039173e-10 | B=0.00050398856562493 | maxJ=0.000776 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.616485, beta=1.608906, m=195.995551, delta=2614.048120, p0=-1.345666, p1=0.410072, p2=0.130454)
+    I=20.1789993646604597 | Theta=20.1789993647704295 | H6=1.00122607799 | minE=53.1154 | Js=['0.00077588787622942', '0.00023159728566624', '0.00077588787622942', '0.00023159728566624']
+  Other (try 5295): HOLDS | B/err=4519926.55116 | err=8.3529523660249e-8 | B=0.37754731179771 | maxJ=0.487660 | dTheta=1.28293e-49 | wErr=1.28293e-49
+    params=(c=0.939795, beta=1.870437, m=68.627941, delta=842.157896, p0=-0.835277, p1=0.442778, p2=0.086293)
+    I=16.8769274375389941 | Theta=16.8769275210685177 | H6=1.00359455536 | minE=22.7352 | Js=['0.4876595411659', '0.00060958235431512', '0.4876595411659', '0.00060958235431512']
+  Other (try 5596): HOLDS | B/err=1998590.32872 | err=5.4854716228261e-7 | B=1.0963210533835 | maxJ=0.834729 | dTheta=1.88163e-48 | wErr=1.88163e-48
+    params=(c=1.888822, beta=1.019996, m=123.633911, delta=9207.226448, p0=-0.710528, p1=0.784000, p2=-0.040674)
+    I=113.307417370842384 | Theta=113.307416822295222 | H6=1.00496226145 | minE=25.7136 | Js=['0.83472914727947', '0.076380198233966', '0.83472914727947', '0.076380198233966']
+  Other (try 487): HOLDS | B/err=10376967.3195 | err=2.6691799201264e-8 | B=0.2769799280104 | maxJ=0.394637 | dTheta=3.42114e-49 | wErr=3.42114e-49
+    params=(c=0.437040, beta=1.350394, m=125.568839, delta=1947.123230, p0=-0.851689, p1=0.340133, p2=-0.100445)
+    I=30.1228097032279215 | Theta=30.1228096765361223 | H6=1.00535290625 | minE=21.5897 | Js=['1.9736716455619e-5', '0.39463710432464', '1.9736716455619e-5', '0.39463710432464']
+  Other (try 3407): HOLDS | B/err=12949851.0546 | err=2.239134768474e-8 | B=0.28996461742923 | maxJ=0.403402 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=1.567041, beta=0.206232, m=19.212194, delta=225.240297, p0=-0.889971, p1=0.779395, p2=0.046418)
+    I=17.7907111322736026 | Theta=17.7907111098822549 | H6=1.00448647256 | minE=8.01405 | Js=['0.4034016249322', '0.0086274107570921', '0.4034016249322', '0.0086274107570921']
+  Other (try 5411): HOLDS | B/err=3003757.64869 | err=2.8739961625756e-11 | B=8.6327879556472e-5 | maxJ=0.000172 | dTheta=1.36846e-48 | wErr=1.36846e-48
+    params=(c=2.282867, beta=0.428756, m=163.511958, delta=20519.372221, p0=-0.644565, p1=1.059447, p2=-0.111768)
+    I=221.661740487716668 | Theta=221.661740487687928 | H6=1.00007016433 | minE=55.2609 | Js=['0.00017229714837419', '3.3634336567402e-7', '0.00017229714837419', '3.3634336567402e-7']
+  Other (try 5063): HOLDS | B/err=7207900.58 | err=1.1243531583971e-10 | B=0.00081042257825326 | maxJ=0.001618 | dTheta=1.02634e-48 | wErr=1.02634e-48
+    params=(c=2.210781, beta=0.651295, m=119.777315, delta=8054.096673, p0=-0.894486, p1=0.820826, p2=-0.089339)
+    I=88.2019489565655796 | Theta=88.2019489564531443 | H6=1.00014280692 | minE=51.9312 | Js=['0.0016183570050118', '5.2172008033505e-7', '0.0016183570050118', '5.2172008033505e-7']
+  Other (try 5007): HOLDS | B/err=16652891.6198 | err=1.2155801015702e-7 | B=2.0242923686612 | maxJ=1.006260 | dTheta=4.27642e-50 | wErr=4.27642e-50
+    params=(c=1.432768, beta=0.302627, m=19.329604, delta=212.624820, p0=-0.726962, p1=0.747418, p2=-0.011751)
+    I=16.5082830619855739 | Theta=16.508283183543584 | H6=1.00353362231 | minE=8.63252 | Js=['1.0062604810032', '0.0035642856756816', '1.0062604810032', '0.0035642856756816']
+  Other (try 5560): HOLDS | B/err=7769699.98716 | err=1.0393627159231e-7 | B=0.80755364805583 | maxJ=0.731525 | dTheta=5.13171e-49 | wErr=5.13171e-49
+    params=(c=1.000347, beta=1.174026, m=79.538080, delta=1803.144768, p0=-0.496295, p1=0.622293, p2=0.017854)
+    I=32.3351254207991363 | Theta=32.3351253168628647 | H6=1.00279464696 | minE=25.66 | Js=['0.7315245302691', '0.062773312266795', '0.7315245302691', '0.062773312266795']
+  Other (try 5999): HOLDS | B/err=14542929.7038 | err=4.0057153875452e-8 | B=0.58254837294411 | maxJ=0.632894 | dTheta=0.0 | wErr=0.0
+    params=(c=0.580581, beta=0.406454, m=96.950053, delta=4715.493837, p0=-0.273600, p1=0.512102, p2=-0.080383)
+    I=105.361512548558171 | Theta=105.361512508501017 | H6=0.996923571004 | minE=15.7833 | Js=['1.3099415556731e-6', '0.63289416324749', '1.3099415556731e-6', '0.63289416324749']
+  Other (try 5475): HOLDS | B/err=20432218.115 | err=3.3347627285713e-8 | B=0.68136599431785 | maxJ=0.687186 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=2.443795, beta=2.599345, m=159.128353, delta=8160.141198, p0=-1.161086, p1=0.600385, p2=-0.099123)
+    I=52.3883011739665383 | Theta=52.388301140618911 | H6=1.0015182315 | minE=52.6369 | Js=['0.68718643549235', '6.951606918199e-5', '0.68718643549235', '6.951606918199e-5']
+  Other (try 1623): HOLDS | B/err=91768175.6353 | err=1.0392274654233e-11 | B=0.00095368008572004 | maxJ=0.001902 | dTheta=0.0 | wErr=0.0
+    params=(c=0.414874, beta=0.329891, m=192.660748, delta=8148.529023, p0=-0.210398, p1=0.001009, p2=-0.133362)
+    I=83.3201026129506592 | Theta=83.3201026129610515 | H6=1.00441234166 | minE=46.8618 | Js=['2.9605410322782e-6', '0.0019016838795228', '2.9605410322782e-6', '0.0019016838795228']
+  Other (try 673): HOLDS | B/err=127773983.31 | err=2.1262177098983e-9 | B=0.27167530617762 | maxJ=0.389161 | dTheta=3.84878e-49 | wErr=3.84878e-49
+    params=(c=1.720355, beta=0.322273, m=24.251122, delta=412.998808, p0=-0.555383, p1=1.016695, p2=-0.166864)
+    I=28.7775574789261381 | Theta=28.7775574767999204 | H6=1.00110389561 | minE=9.83802 | Js=['0.38916139896544', '7.077726220729e-5', '0.38916139896544', '7.077726220729e-5']
+  Other (try 2759): HOLDS | B/err=670416618.351 | err=1.2914304003011e-10 | B=0.086579640180564 | maxJ=0.153456 | dTheta=1.88163e-48 | wErr=1.88163e-48
+    params=(c=2.832473, beta=0.638817, m=107.741260, delta=7008.019308, p0=-1.173378, p1=0.769489, p2=-0.003453)
+    I=83.8921412512927066 | Theta=83.8921412514218496 | H6=1.00055648707 | minE=39.1661 | Js=['0.15345560163339', '2.0668202365906e-5', '0.15345560163339', '2.0668202365906e-5']
+  Other (try 3787): HOLDS | B/err=728484692.471 | err=1.6277495755001e-9 | B=1.1857906489279 | maxJ=0.870870 | dTheta=5.13171e-49 | wErr=5.13171e-49
+    params=(c=2.703919, beta=0.299254, m=84.483601, delta=3525.582700, p0=-1.175828, p1=0.690874, p2=-0.018321)
+    I=46.8062938965435281 | Theta=46.8062938949157785 | H6=1.00028661328 | minE=40.074 | Js=['0.87087041211685', '5.1442616602816e-6', '0.87087041211685', '5.1442616602816e-6']
+  Other (try 2099): HOLDS | B/err=896876206.505 | err=1.8423523867637e-10 | B=0.16523620196864 | maxJ=0.265903 | dTheta=2.56585e-49 | wErr=2.56585e-49
+    params=(c=0.181261, beta=0.693292, m=179.521429, delta=2165.609778, p0=-0.397624, p1=-0.201504, p2=0.025876)
+    I=34.078488221170885 | Theta=34.0784882209866497 | H6=1.00872171191 | minE=25.0831 | Js=['5.2702302912049e-6', '0.26590309179728', '5.2702302912049e-6', '0.26590309179728']
+  Other (try 3491): HOLDS | B/err=953852164.133 | err=3.8417277611344e-11 | B=0.036644403389695 | maxJ=0.069479 | dTheta=4.27642e-49 | wErr=4.27642e-49
+    params=(c=0.239733, beta=0.279045, m=73.348700, delta=1181.496426, p0=0.011723, p1=0.007670, p2=-0.049980)
+    I=42.2843599692054978 | Theta=42.284359969243915 | H6=1.01140823968 | minE=17.2662 | Js=['1.3329625605777e-5', '0.069478857537549', '1.3329625605777e-5', '0.069478857537549']
+  Other (try 1516): HOLDS | B/err=1900613434.5 | err=1.1110600885122e-10 | B=0.21116957307587 | maxJ=0.322609 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.295916, beta=0.396085, m=156.485250, delta=1140.875462, p0=-0.499681, p1=-0.362270, p2=-0.135467)
+    I=15.3260057023799232 | Theta=15.3260057022688172 | H6=1.00459425087 | minE=25.1218 | Js=['6.4700337656506e-7', '0.32260941221071', '6.4700337656506e-7', '0.32260941221071']
+  Other (try 4516): HOLDS | B/err=11898142568.8 | err=1.3598070695083e-11 | B=0.16179178379102 | maxJ=0.261413 | dTheta=3.07902e-48 | wErr=3.07902e-48
+    params=(c=1.946155, beta=0.545529, m=193.118425, delta=16291.477417, p0=-0.774678, p1=0.602164, p2=-0.128265)
+    I=99.5554693367871101 | Theta=99.5554693368007081 | H6=1.00004507855 | minE=96.8282 | Js=['0.26141256713111', '2.4406653448389e-8', '0.26141256713111', '2.4406653448389e-8']
+  Other (try 707): HOLDS | B/err=1603566824.16 | err=2.5835420346912e-11 | B=0.041428822956599 | maxJ=0.078027 | dTheta=4.78959e-48 | wErr=4.78959e-48
+    params=(c=2.617427, beta=0.315783, m=192.079116, delta=32490.263493, p0=-0.506831, p1=1.150016, p2=-0.120312)
+    I=380.05905751531356 | Theta=380.059057515287725 | H6=1.00010151968 | minE=46.217 | Js=['0.078027391374953', '1.3012564750037e-5', '0.078027391374953', '1.3012564750037e-5']
+
+=== PHASE 3: ACTIVE MINIMIZATION OF B/error FROM 7 STARTING POINTS ===
+[Phase3] 1/7 done (1232s): OptStart#HighJ_try4168: rejected=None
+[Phase3] 2/7 done (1398s): OptStart#2_try6176: rejected=None
+[Phase3] 3/7 done (1610s): OptStart#LargeM_try3131: rejected=None
+[Phase3] 4/7 done (1653s): OptStart#4_try4171: rejected=None
+[Phase3] 5/7 done (1691s): OptStart#1_try4312: rejected=None
+[Phase3] 6/7 done (1935s): OptStart#5_try140: rejected=None
+[Phase3] 7/7 done (1960s): OptStart#3_try5879: rejected=None
+Phase 3 optimization runtime: 1960.07s
+  OptStart#HighJ_try4168: evals=120, best_screen_B/err=512.146268, params=(0.7257491240085252, 2.7435729103235382, 190.74789519026177, 317.7112346353989, -1.8827440199587604, -0.07361396888429039, 0.13707522925333937)
+  OptStart#2_try6176: evals=120, best_screen_B/err=95.160489, params=(0.10004022662034145, 2.77551084922145, 53.674124444828074, 14.342247885237047, -0.4534190200518863, 0.12932847106260775, -0.11401678763294645)
+  OptStart#LargeM_try3131: evals=120, best_screen_B/err=114.451448, params=(0.13342441909123476, 0.5431917682138048, 44.03482724143105, 209.0969478582548, 0.04386199398535075, 0.476793175557133, -0.19323573895291882)
+  OptStart#4_try4171: evals=120, best_screen_B/err=134.226300, params=(0.2408484339091097, 1.0206832728941935, 35.75950820430989, 134.91973410088997, -0.299921926998317, 0.4785518124363062, -0.1664978055903018)
+  OptStart#1_try4312: evals=120, best_screen_B/err=107.099259, params=(0.1885800783124552, 1.377979003626937, 179.0250929923899, 1963.9538013242054, -0.30874765817828564, 0.31701548537243146, -0.1478923401726114)
+  OptStart#5_try140: evals=120, best_screen_B/err=118.775294, params=(0.49818545912868156, 1.678150564480429, 172.44276367764257, 4771.7612374376495, -0.671915275628743, 0.6272859131010827, -0.20405120080649872)
+  OptStart#3_try5879: evals=120, best_screen_B/err=144.490496, params=(0.8359699665757816, 2.1765138279832357, 103.26631799507453, 2166.9794793883502, -0.8466301250082549, 0.6189660938225461, -0.1504269244494099)
+
+=== PHASE 4: 50-DIGIT VERIFICATION OF 7 OPTIMIZED POINTS ===
+[Phase4] 1/7 done (81s): Opt(OptStart#HighJ_try4168): ok=True B/err=512.146267551 violated=False dTheta=5.88008e-50
+[Phase4] 2/7 done (98s): Opt(OptStart#2_try6176): ok=True B/err=95.8437885672 violated=False dTheta=1.18938e-49
+[Phase4] 3/7 done (103s): Opt(OptStart#4_try4171): ok=True B/err=136.141413292 violated=False dTheta=1.06911e-49
+[Phase4] 4/7 done (105s): Opt(OptStart#LargeM_try3131): ok=True B/err=115.948145129 violated=False dTheta=1.71057e-49
+[Phase4] 5/7 done (117s): Opt(OptStart#1_try4312): ok=True B/err=107.525301855 violated=False dTheta=3.42114e-49
+[Phase4] 6/7 done (129s): Opt(OptStart#3_try5879): ok=True B/err=147.305815481 violated=False dTheta=8.55285e-50
+[Phase4] 7/7 done (130s): Opt(OptStart#5_try140): ok=True B/err=120.854217776 violated=False dTheta=5.98699e-49
+Phase 4 runtime: 129.88s
+  Opt(OptStart#2_try6176): HOLDS | B/err=95.8437885672 | err=6.2067125312454e-5 | B=0.0059487484354187 | maxJ=0.009798 | dTheta=1.18938e-49 | wErr=1.18938e-49
+    params=(c=0.10004023, beta=2.77551085, m=53.67412444, delta=14.34224789, p0=-0.45341902, p1=0.12932847, p2=-0.11401679)
+    I=0.89288144797873004 | Theta=0.892819380853417586 | H6=1.02271662211 | minE=7.91061 | Js=['0.0020240425441985', '0.0097979049231166', '0.0020240425441985', '0.0097979049231166']
+  Opt(OptStart#1_try4312): HOLDS | B/err=107.525301855 | err=9.0273211379856e-8 | B=9.7066543030635e-6 | maxJ=0.000019 | dTheta=3.42114e-49 | wErr=3.42114e-49
+    params=(c=0.18858008, beta=1.37797900, m=179.02509299, delta=1963.95380132, p0=-0.30874766, p1=0.31701549, p2=-0.14789234)
+    I=32.0732488898500711 | Theta=32.0732487995768598 | H6=1.00174479575 | minE=32.1897 | Js=['2.814019340443e-7', '1.9131632094681e-5', '2.814019340443e-7', '1.9131632094681e-5']
+  Opt(OptStart#LargeM_try3131): HOLDS | B/err=115.948145129 | err=3.1262270648951e-6 | B=0.00036248022942706 | maxJ=0.000702 | dTheta=1.71057e-49 | wErr=1.71057e-49
+    params=(c=0.13342442, beta=0.54319177, m=44.03482724, delta=209.09694786, p0=0.04386199, p1=0.47679318, p2=-0.19323574)
+    I=16.7666727076044737 | Theta=16.7666695813774088 | H6=1.00694874191 | minE=10.0087 | Js=['2.278511470288e-5', '0.00070180538376292', '2.278511470288e-5', '0.00070180538376292']
+  Opt(OptStart#5_try140): HOLDS | B/err=120.854217776 | err=2.1809454082848e-6 | B=0.00026357645133132 | maxJ=0.000526 | dTheta=5.98699e-49 | wErr=5.98699e-49
+    params=(c=0.49818546, beta=1.67815056, m=172.44276368, delta=4771.76123744, p0=-0.67191528, p1=0.62728591, p2=-0.20405120)
+    I=54.9454120512053672 | Theta=54.9454098702599589 | H6=1.0059244271 | minE=28.3612 | Js=['9.7378937080491e-7', '0.00052597155524264', '9.7378937080491e-7', '0.00052597155524264']
+  Opt(OptStart#4_try4171): HOLDS | B/err=136.141413292 | err=4.769984199074e-5 | B=0.0064939239024226 | maxJ=0.012472 | dTheta=1.06911e-49 | wErr=1.06911e-49
+    params=(c=0.24084843, beta=1.02068327, m=35.75950820, delta=134.91973410, p0=-0.29992193, p1=0.47855181, p2=-0.16649781)
+    I=9.92603434589071164 | Theta=9.9259866460487209 | H6=1.01880707045 | minE=7.96901 | Js=['0.00039777370775931', '0.012472308065352', '0.00039777370775931', '0.012472308065352']
+  Opt(OptStart#3_try5879): HOLDS | B/err=147.305815481 | err=4.7468012965576e-5 | B=0.0069923143591448 | maxJ=0.013809 | dTheta=8.55285e-50 | wErr=8.55285e-50
+    params=(c=0.83596997, beta=2.17651383, m=103.26631800, delta=2166.97947939, p0=-0.84663013, p1=0.61896609, p2=-0.15042692)
+    I=33.2446798625530711 | Theta=33.2446323945401055 | H6=1.01817083235 | minE=17.9299 | Js=['3.1786496327777e-5', '0.013808506238838', '3.1786496327777e-5', '0.013808506238838']
+  Opt(OptStart#HighJ_try4168): HOLDS | B/err=512.146267551 | err=0.0010342677395648 | B=0.52969636246694 | maxJ=0.535730 | dTheta=5.88008e-50 | wErr=5.88008e-50
+    params=(c=0.72574912, beta=2.74357291, m=190.74789519, delta=317.71123464, p0=-1.88274402, p1=-0.07361397, p2=0.13707523)
+    I=2.18756996266893618 | Theta=2.18653569492937137 | H6=1.01309887795 | minE=26.944 | Js=['0.16225398979783', '0.53572998799781', '0.16225398979783', '0.53572998799781']
+
+TOTAL PART C RUNTIME: 8512.08s

@@ -1,0 +1,51 @@
+--- /workspace/SQ2_review/SQ2_part_cd_input/check_b5_curve.py	2026-12-22 20:07:42.000000000 -0500
++++ /workspace/SQ2_review/SQ2_part_e_input/check_b5_curve_v2.py	2026-12-23 17:28:24.000000000 -0500
+@@ -1,4 +1,4 @@
+-"""check_b5_curve.py -- interval-arithmetic proof that the criterion for H6 holds on one surface.  Needs python-flint (Arb).
++"""check_b5_curve_v2.py -- interval-arithmetic proof that the criterion for H6 holds on one surface.  Needs python-flint (Arb).
+ Surface: c = 3, beta = 3, m = 5, delta = 1.1638833865.   Curve: the straight line C from x0 to i*ystar found by the reviewer (SQ2, B5), where
+ x0 is the smallest positive zero of Q and i*ystar is a zero of g^2 on the imaginary axis.
+ PROVED BY THE RUN, up to the correctness of Arb, python-flint and this file: Q, g^2 and r have no zero on C between its ends, and
+@@ -8,7 +8,8 @@
+ |Im z| <= 0.08 are +-x0.  So the integral of E ds along 0.5 -> 0.5+0.08i -> 0.08i -> midpoint of C gives K and Re xi at the midpoint.
+ (3) From the midpoint towards each end, C is cut into short pieces; the derivative of Re xi is enclosed on each whole piece.
+ (4) Next to an end, z = end + w e with 0 < w <= W.  There Q and g^2 are written as a power of (z - end) times a function without zeros, so
+-w^N * d(Re xi)/dw is a bounded function that can be enclosed on the whole interval 0 < w <= W at once.  It is positive, so Re xi falls towards the end."""
++w^N * d(Re xi)/dw is a bounded function that can be enclosed on the whole interval 0 < w <= W at once.  It is positive, so Re xi falls towards the end.
++VERSION 2 differs from check_b5_curve.py in the places marked [v2], all asked for by the independent review.  No formula changed."""
+ from flint import arb, acb, acb_series, fmpq, ctx
+ ctx.prec = 200
+ c, b, m, d = arb(3), arb(3), arb(5), arb(fmpq(11638833865, 10**10)); PM = arb(0, 1); ORD = 8
+@@ -17,6 +18,7 @@
+     for z in zs[1:]: x, y = x.union(z.real), y.union(z.imag)
+     return acb(x, y)
+ def mid(z): return acb(z.real.mid(), z.imag.mid())
++def larger(x, y): return x if x >= y else y                       # [v2] used only on exact numbers, so the comparison is exact
+ def geometry(z0, n):
+     """Taylor series in z - z0 of r, r', r'', g^2 (z0 may be a box)"""
+     ctx.cap = n; z = acb_series([acb(z0), 1], n); z2 = z*z; e = (-b*z2).exp()
+@@ -68,6 +70,7 @@
+     for k in range(N):
+         u, v = p+(q-p)*k/N, p+(q-p)*(k+1)/N; assert not any(f.contains(0) for f in val(hull(u, v))); w = [t+(B/A).log().imag for t, A, B in zip(w, val(u), val(v))]
+ w = [t/(2*arb.pi()) for t in w]; print('zeros of Q, g^2, r in the rectangle |Re z| <= 0.5, |Im z| <= 0.08:', [t.str(5) for t in w]); assert all(t.contains(k) and t.rad() < 0.1 for t, k in zip(w, (2, 0, 0)))
++assert x0 > 0 and x0 < X and ys > 0 and ys/2 < Y, 'x0 or the midpoint of C is outside the rectangle'       # [v2]
+ A, B1, B2 = acb(X), acb(X, Y), acb(0, Y); zx, zg = acb(x0), acb(0, ys); e = zg-zx; M = (zx+zg)/2; SA = geometry(A, 1); QA = Qof(SA)[0].real; assert QA < 0
+ st = (SA[3][0].real.sqrt()+acb(0), acb(0, (-QA).sqrt())); i1, st = path(A, B1, st, 100); i2, st = path(B1, B2, st, 400); i3, stM = path(B2, M, st, 200)
+ K = (i1+i2).real; xiM = (i1+i2+i3).real; level = K.lower() if K < 0 else arb(0); assert K < 0; print('K = (I0+I2+I4)/2 =', K.str(12), '  Re xi at the midpoint of C =', xiM.str(12))
+@@ -76,8 +79,8 @@
+     ratio = arb(ratio); w = arb('0.5'); st = stM; U = xiM.upper(); top = U; mono = arb('0.5'); n = 0
+     while w > W:
+         w1 = (w/ratio).mid(); F, _, st = piece(end+dirn*w, end+dirn*w1, st); D = (F*dirn).real; dw = w-w1; n += 1    # D encloses d(Re xi)/dw on the whole piece
+-        if not D > 0: top = max(top, (U+(-D).upper()*dw).upper(), key=float); mono = w1
+-        U = (U-D.lower()*dw).upper(); top = max(top, U, key=float); w = w1
++        if not D > 0: top = larger(top, (U+(-D).upper()*dw).upper()); mono = w1
++        U = (U-D.lower()*dw).upper(); top = larger(top, U); w = w1
+     return dict(pieces=n, top=top, mono=mono, w=w, st=st)
+ # (4) next to an end: y_k = zeta^(a_k) * Y_k(zeta), zeta = z - end
+ def end_cover(kind, end, dirn, W, st):
+@@ -101,4 +104,4 @@
+     s = sweep(end, dirn, arb(W), ratio); cover, direct, NN = end_cover(kind, end, dirn, s['w'], s['st']); good = bool(s['top'] < level) and bool(cover > 0); ok &= good; tops.append(s['top'])
+     print('towards %-8s %5d pieces from w = 0.5 to w = %s: Re xi <= %s, and Re xi falls steadily for w < %s' % (name+':', s['pieces'], s['w'].str(5), s['top'].str(9), s['mono'].str(4)))
+     print('   last stretch 0 < w <= %s:  w^(%s) d(Re xi)/dw lies in %s on all of it (direct value at its start: %s)  positive: %s' % (s['w'].str(5), NN, cover.str(5), direct.str(7), bool(cover > 0)))
+-print('RESULT:', 'Re xi <= %s < K = %s on the whole curve C, ends included.  The criterion holds on this surface.' % (max(tops, key=float).str(9), K.str(7)) if ok else 'NOT PROVED')
++print('RESULT:', 'Re xi <= %s < K = %s on the whole curve C, ends included.  The criterion holds on this surface.' % (larger(*tops).str(9), K.str(7)) if ok else 'NOT PROVED')

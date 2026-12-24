@@ -1,0 +1,71 @@
+=== 1. exact() regex edge cases ===
+  VALID   '0'          -> 0 (expected 0, match=True)
+  VALID   '-0'         -> 0 (expected 0, match=True)
+  VALID   '+0'         -> 0 (expected 0, match=True)
+  VALID   '1'          -> 1 (expected 1, match=True)
+  VALID   '+1.5'       -> 3/2 (expected 3/2, match=True)
+  VALID   '-1.5'       -> -3/2 (expected -3/2, match=True)
+  VALID   '1.'         -> 1 (expected 1, match=True)
+  VALID   '.5'         -> 1/2 (expected 1/2, match=True)
+  VALID   '-.5'        -> -1/2 (expected -1/2, match=True)
+  VALID   '+.5'        -> 1/2 (expected 1/2, match=True)
+  VALID   '00.050'     -> 1/20 (expected 1/20, match=True)
+  VALID   0.5          -> 1/2 (expected 1/2, match=True)
+  VALID   80           -> 80 (expected 80, match=True)
+  REJECT  ''           -> ValueError: not a plain decimal number: ''
+  REJECT  '.'          -> ValueError: not a plain decimal number: '.'
+  REJECT  '+.'         -> ValueError: not a plain decimal number: '+.'
+  REJECT  '-.'         -> ValueError: not a plain decimal number: '-.'
+  REJECT  '--1'        -> ValueError: not a plain decimal number: '--1'
+  REJECT  '+-1'        -> ValueError: not a plain decimal number: '+-1'
+  REJECT  '-+1'        -> ValueError: not a plain decimal number: '-+1'
+  REJECT  '++1'        -> ValueError: not a plain decimal number: '++1'
+  REJECT  '1..0'       -> ValueError: not a plain decimal number: '1..0'
+  REJECT  '1.2.3'      -> ValueError: not a plain decimal number: '1.2.3'
+  REJECT  '1e-3'       -> ValueError: not a plain decimal number: '1e-3'
+  REJECT  '1E3'        -> ValueError: not a plain decimal number: '1E3'
+  REJECT  ' 1.0'       -> ValueError: not a plain decimal number: ' 1.0'
+  REJECT  '1.0 '       -> ValueError: not a plain decimal number: '1.0 '
+  REJECT  '1.0\n'      -> ValueError: not a plain decimal number: '1.0\n'
+  REJECT  '\n1.0'      -> ValueError: not a plain decimal number: '\n1.0'
+  REJECT  '1_000'      -> ValueError: not a plain decimal number: '1_000'
+  REJECT  'inf'        -> ValueError: not a plain decimal number: 'inf'
+  REJECT  'nan'        -> ValueError: not a plain decimal number: 'nan'
+  REJECT  'NaN'        -> ValueError: not a plain decimal number: 'NaN'
+  REJECT  '1/2'        -> ValueError: not a plain decimal number: '1/2'
+  REJECT  '١'          -> ValueError: not a plain decimal number: '١'
+  REJECT  '1+2j'       -> ValueError: not a plain decimal number: '1+2j'
+  REJECT  1e-05        -> ValueError: not a plain decimal number: '1e-05'
+  REJECT  inf          -> ValueError: not a plain decimal number: 'inf'
+  REJECT  nan          -> ValueError: not a plain decimal number: 'nan'
+  REJECT  None         -> ValueError: not a plain decimal number: 'None'
+
+=== 2. Parameter domain validation ===
+  REJECTED c=0           : ValueError: need c > 0, beta > 0, m > 0 and delta >= 0
+  REJECTED c=-0.5        : ValueError: need c > 0, beta > 0, m > 0 and delta >= 0
+  REJECTED beta=0        : ValueError: need c > 0, beta > 0, m > 0 and delta >= 0
+  REJECTED beta=-1       : ValueError: need c > 0, beta > 0, m > 0 and delta >= 0
+  REJECTED m=0           : ValueError: need c > 0, beta > 0, m > 0 and delta >= 0
+  REJECTED m=-80         : ValueError: need c > 0, beta > 0, m > 0 and delta >= 0
+  REJECTED delta=-10     : ValueError: need c > 0, beta > 0, m > 0 and delta >= 0
+  REJECTED delta=-1e-50  : ValueError: need c > 0, beta > 0, m > 0 and delta >= 0
+  ACCEPTED delta=0 (B1)  : c=0.5 beta=1 m=80 delta=0 loop=(-0.408, 0.472, -0.072)
+
+=== 3. arb min(), abs_lower(), upper(), larger() behavior ===
+  abs_lower rad: 0 0 exact? True True
+  min(a1, a2): 0.79999999981373548507690429687500000000000000000 min(a2, a1): 0.79999999981373548507690429687500000000000000000
+  inexact b1<b2: False b2<b1: False
+  min([b1,b2]): [1e+0 +/- 0.501] min([b2,b1]): [1e+0 +/- 0.601]
+  min([arb(1), nan]): 1.0000000000000000000000000000000000000000000000 min([nan, arb(1)]): nan
+  acb('nan').contains(0): True
+  upper() is_exact: True True nan.upper(): nan inf.upper(): [+/- inf]
+  larger(u1, u2): 1.3000000002793967723846435546875000000000000000 larger(u2, u1): 1.3000000002793967723846435546875000000000000000
+  larger(arb(1), nan): nan larger(nan, arb(1)): 1.0000000000000000000000000000000000000000000000
+  larger(b1, b2) [inexact]: [1e+0 +/- 0.601] larger(b2, b1): [1e+0 +/- 0.501]
+
+=== 4. Branch undecided check at x+ (line 104-106) ===
+  rg straddles 0    : decided=False
+  iy straddles 0    : decided=False
+  rg is nan         : decided=False
+  iy is nan         : decided=False
+  both decided +,-  : decided=True

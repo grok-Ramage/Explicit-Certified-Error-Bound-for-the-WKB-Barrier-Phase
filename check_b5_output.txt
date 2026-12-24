@@ -1,0 +1,9 @@
+x0 = [0.124528572558208814995524402563 +/- 2.30e-31]   ystar = [0.146756247544454366486256713965 +/- 8.18e-32]
+Q > 0 on [0, x0) and x0 is a simple zero: True
+zeros of Q, g^2, r in the rectangle |Re z| <= 0.5, |Im z| <= 0.08: ['[2.0000 +/- 3e-9]', '[+/- 1.70e-56]', '[+/- 1.89e-57]']
+K = (I0+I2+I4)/2 = [-1.23 +/- 5.82e-3]   Re xi at the midpoint of C = [-18.11 +/- 7.97e-3]
+towards x0:        856 pieces from w = 0.5 to w = [9.9971e-5 +/- 2.5e-12]: Re xi <= [-18.1116673 +/- 1.63e-9], and Re xi falls steadily for w < 0.5000
+   last stretch 0 < w <= [9.9971e-5 +/- 2.5e-12]:  w^(11/2) d(Re xi)/dw lies in [1.24 +/- 8.60e-3] on all of it (direct value at its start: [1.235728 +/- 2.53e-7])  positive: True
+towards i*ystar:  3288 pieces from w = 0.5 to w = [9.9660e-7 +/- 3.23e-12]: Re xi <= [-17.7411773 +/- 2.40e-8], and Re xi falls steadily for w < [0.4747 +/- 1.37e-5]
+   last stretch 0 < w <= [9.9660e-7 +/- 3.23e-12]:  w^(5/2) d(Re xi)/dw lies in [4.6 +/- 0.0413] on all of it (direct value at its start: [4.628998 +/- 3.07e-7])  positive: True
+RESULT: Re xi <= [-17.7411773 +/- 2.40e-8] < K = [-1.23 +/- 5.82e-3] on the whole curve C, ends included.  The criterion holds on this surface.

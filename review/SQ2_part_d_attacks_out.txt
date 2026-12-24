@@ -1,0 +1,20 @@
+=== 1. Geometry of M and C relative to rectangle [-0.5,0.5] x [-0.08,0.08] ===
+0 < x0 < X? True
+0 < ystar/2 < Y? True
+ystar > Y? True (so C exits rectangle above M on its way to i*ystar, which is fine because sweep continues from M to i*ystar checking no zeros on every piece)
+
+=== 2. Independent check of end_cover shift(f) identity ===
+  k=0: true q_k(z0) in f_box[k+1]? True
+  k=1: true q_k(z0) in f_box[k+1]? True
+  k=2: true q_k(z0) in f_box[k+1]? True
+  k=3: true q_k(z0) in f_box[k+1]? True
+  k=4: true q_k(z0) in f_box[k+1]? True
+  k=5: true q_k(z0) in f_box[k+1]? True
+
+=== 3. Line 79/80/104 max(..., key=float) probe ===
+max(a2, a1, key=float) picked a2 < a1? True (a2=[-17.74117730000000000200 +/- 3e-25], a1=[-17.74117730000000000100 +/- 3e-25])
+
+=== 4. Exact leading coefficient at x0 vs check_b5_curve.py ===
+Exact c_left                         = [-0.274587121399634 +/- 4.93e-16]
+Exact lim w^(11/2) d(Re xi)/dw at x0 = [1.23564204629836 +/- 4.79e-15]
+check_b5_curve.py direct at w=1e-4   = 1.235728 +/- 2.53e-7

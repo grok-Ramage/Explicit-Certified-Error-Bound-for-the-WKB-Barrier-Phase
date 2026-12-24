@@ -1,0 +1,395 @@
+random    try 4171                         stored error 8.332076e-05  with 512 points 8.331964e-05  settled (1024 points) 8.331964e-05  bound 1.586733e-02  ratio 190.439  ok
+random    try 1171                         stored error 2.197009e-06  with 512 points 2.197033e-06  settled (1024 points) 2.197033e-06  bound 5.469492e-04  ratio 248.949  ok
+random    try 3131                         stored error 3.619994e-05  with 512 points 3.619753e-05  settled (1024 points) 3.619753e-05  bound 7.180440e-03  ratio 198.368  ok
+random    try 6176                         stored error 7.432206e-04  with 512 points 7.432326e-04  settled (1024 points) 7.432326e-04  bound 1.141048e-01  ratio 153.525  ok
+random    try 971                          stored error 3.372241e-06  with 512 points 3.372213e-06  settled (1024 points) 3.372213e-06  bound 9.212073e-04  ratio 273.176  ok
+random    try 4312                         stored error 1.551470e-05  with 512 points 1.551367e-05  settled (1024 points) 1.551367e-05  bound 2.272143e-03  ratio 146.461  ok
+random    try 140                          stored error 1.861912e-08  with 512 points 1.861896e-08  settled (1024 points) 1.861896e-08  bound 3.658338e-06  ratio 196.484  ok
+random    try 5879                         stored error 2.236733e-05  with 512 points 2.236750e-05  settled (1024 points) 2.236750e-05  bound 3.838187e-03  ratio 171.597  ok
+random    try 96                           stored error 1.934421e-04  with 512 points 1.934482e-04  settled (1024 points) 1.934482e-04  bound 7.579856e-02  ratio 391.829  ok
+random    try 3239                         stored error 5.474726e-06  with 512 points 5.474619e-06  settled (1024 points) 5.474619e-06  bound 2.205673e-03  ratio 402.891  ok
+random    try 4675                         stored error 3.524353e-05  with 512 points 3.524388e-05  settled (1024 points) 3.524388e-05  bound 1.440174e-02  ratio 408.631  ok
+random    try 5580                         stored error 9.677923e-05  with 512 points 9.678129e-05  settled (1024 points) 9.678129e-05  bound 4.019872e-02  ratio 415.356  ok
+random    try 3871                         stored error 5.808521e-07  with 512 points 5.808479e-07  settled (1024 points) 5.808479e-07  bound 2.050398e-04  ratio 353.001  ok
+random    try 5994                         stored error 1.170102e-05  with 512 points 1.170084e-05  settled (1024 points) 1.170084e-05  bound 3.227298e-03  ratio 275.818  ok
+random    try 1069                         stored error 5.979673e-04  with 512 points 5.979538e-04  settled (1024 points) 5.979538e-04  bound 2.551515e-01  ratio 426.708  ok
+random    try 2752                         stored error 1.262559e-05  with 512 points 1.262574e-05  settled (1024 points) 1.262574e-05  bound 5.499567e-03  ratio 435.584  ok
+random    try 756                          stored error 4.605375e-04  with 512 points 4.605349e-04  settled (1024 points) 4.605349e-04  bound 2.332090e-01  ratio 506.387  ok
+random    try 4631                         stored error 1.327970e-05  with 512 points 1.327982e-05  settled (1024 points) 1.327982e-05  bound 6.738743e-03  ratio 507.442  ok
+random    try 799                          stored error 4.578341e-08  with 512 points 4.578364e-08  settled (1024 points) 4.578364e-08  bound 2.000684e-05  ratio 436.987  ok
+random    try 3867                         stored error 3.915240e-05  with 512 points 3.915181e-05  settled (1024 points) 3.915181e-05  bound 1.822833e-02  ratio 465.581  ok
+random    try 6340                         stored error 1.590972e-03  with 512 points 1.590944e-03  settled (1024 points) 1.590944e-03  bound 8.131316e-01  ratio 511.1  ok
+random    try 3                            stored error 1.329388e-06  with 512 points 1.329374e-06  settled (1024 points) 1.329374e-06  bound 6.018753e-04  ratio 452.751  ok
+random    try 2623                         stored error 2.679425e-06  with 512 points 2.679390e-06  settled (1024 points) 2.679390e-06  bound 1.274046e-03  ratio 475.499  ok
+random    try 6516                         stored error 5.681352e-04  with 512 points 5.681370e-04  settled (1024 points) 5.681370e-04  bound 2.837577e-01  ratio 499.453  ok
+random    try 163                          stored error 6.806924e-04  with 512 points 6.806688e-04  settled (1024 points) 6.806688e-04  bound 4.545433e-01  ratio 667.789  ok
+random    try 3814                         stored error 6.469075e-04  with 512 points 6.469094e-04  settled (1024 points) 6.469094e-04  bound 3.916813e-01  ratio 605.465  ok
+random    try 3315                         stored error 9.083554e-08  with 512 points 9.083478e-08  settled (1024 points) 9.083478e-08  bound 4.773051e-05  ratio 525.465  ok
+random    try 4355                         stored error 1.060807e-03  with 512 points 1.060770e-03  settled (1024 points) 1.060770e-03  bound 6.940237e-01  ratio 654.264  ok
+random    try 5839                         stored error 1.452359e-04  with 512 points 1.452366e-04  settled (1024 points) 1.452366e-04  bound 1.039664e-01  ratio 715.842  ok
+random    try 1451                         stored error 9.827858e-07  with 512 points 9.827923e-07  settled (1024 points) 9.827923e-07  bound 6.592774e-04  ratio 670.821  ok
+random    try 4400                         stored error 4.935380e-08  with 512 points 4.935390e-08  settled (1024 points) 4.935390e-08  bound 3.424406e-05  ratio 693.847  ok
+random    try 979                          stored error 5.746401e-04  with 512 points 5.746414e-04  settled (1024 points) 5.746414e-04  bound 4.134839e-01  ratio 719.551  ok
+random    try 4168                         stored error 1.141181e-03  with 512 points 1.141167e-03  settled (1024 points) 1.141167e-03  bound 8.531787e-01  ratio 747.637  ok
+random    try 5933                         stored error 6.091893e-04  with 512 points 6.091839e-04  settled (1024 points) 6.091839e-04  bound 4.733056e-01  ratio 776.95  ok
+random    try 4704                         stored error 6.887895e-04  with 512 points 6.887914e-04  settled (1024 points) 6.887914e-04  bound 5.485536e-01  ratio 796.4  ok
+random    try 5704                         stored error 2.793468e-09  with 512 points 2.793463e-09  settled (1024 points) 2.793463e-09  bound 2.083735e-06  ratio 745.933  ok
+random    try 6215                         stored error 6.678959e-07  with 512 points 6.678868e-07  settled (1024 points) 6.678868e-07  bound 5.097993e-04  ratio 763.302  ok
+random    try 6051                         stored error 8.466912e-04  with 512 points 8.466866e-04  settled (1024 points) 8.466866e-04  bound 6.684774e-01  ratio 789.522  ok
+random    try 5908                         stored error 4.543772e-04  with 512 points 4.543799e-04  settled (1024 points) 4.543799e-04  bound 4.155700e-01  ratio 914.587  ok
+random    try 2091                         stored error 2.865258e-06  with 512 points 2.865385e-06  settled (1024 points) 2.865385e-06  bound 2.358828e-03  ratio 823.215  ok
+random    try 3534                         stored error 2.057206e-04  with 512 points 2.057203e-04  settled (1024 points) 2.057203e-04  bound 1.992956e-01  ratio 968.77  ok
+random    try 5579                         stored error 5.991837e-07  with 512 points 5.991772e-07  settled (1024 points) 5.991772e-07  bound 6.037139e-04  ratio 1007.57  ok
+random    try 2173                         stored error 6.130803e-04  with 512 points 6.130790e-04  settled (1024 points) 6.130790e-04  bound 6.764991e-01  ratio 1103.45  ok
+random    try 1768                         stored error 1.649576e-04  with 512 points 1.649584e-04  settled (1024 points) 1.649584e-04  bound 1.869114e-01  ratio 1133.08  ok
+random    try 1604                         stored error 9.106670e-08  with 512 points 9.106723e-08  settled (1024 points) 9.106723e-08  bound 9.896977e-05  ratio 1086.78  ok
+random    try 3338                         stored error 7.866093e-05  with 512 points 7.866067e-05  settled (1024 points) 7.866067e-05  bound 8.275004e-02  ratio 1051.99  ok
+random    try 663                          stored error 2.842909e-06  with 512 points 2.842924e-06  settled (1024 points) 2.842924e-06  bound 3.132390e-03  ratio 1101.82  ok
+random    try 3687                         stored error 3.599565e-10  with 512 points 3.599567e-10  settled (1024 points) 3.599567e-10  bound 4.070862e-07  ratio 1130.93  ok
+random    try 4971                         stored error 7.089144e-05  with 512 points 7.089031e-05  settled (4096 points) 2.000822e-08  bound 7.248070e-02  ratio 3.62255e+06  ok  <-- STORED ERROR OFF BY MORE THAN 1%
+random    try 6214                         stored error 1.054830e-04  with 512 points 1.054812e-04  settled (1024 points) 1.054812e-04  bound 1.200884e-01  ratio 1138.48  ok
+random    try 4227                         stored error 1.419538e-03  with 512 points 1.419539e-03  settled (1024 points) 1.419539e-03  bound 1.730753e+00  ratio 1219.24  ok
+random    try 1164                         stored error 1.264204e-08  with 512 points 1.264203e-08  settled (1024 points) 1.264203e-08  bound 1.468357e-05  ratio 1161.49  ok
+random    try 1857                         stored error 9.588093e-05  with 512 points 9.587936e-05  settled (1024 points) 9.587936e-05  bound 1.237280e-01  ratio 1290.45  ok
+random    try 1052                         stored error 4.160119e-07  with 512 points 4.160119e-07  settled (1024 points) 4.160119e-07  bound 5.663442e-04  ratio 1361.37  ok
+random    try 4840                         stored error 4.472998e-06  with 512 points 4.472923e-06  settled (1024 points) 4.472923e-06  bound 6.203995e-03  ratio 1387.01  ok
+random    try 182                          stored error 4.179986e-04  with 512 points 4.180166e-04  settled (1024 points) 4.180166e-04  bound 5.861001e-01  ratio 1402.1  ok
+random    try 2711                         stored error 3.007290e-09  with 512 points 3.007264e-09  settled (1024 points) 3.007264e-09  bound 4.001611e-06  ratio 1330.65  ok
+random    try 4125                         stored error 9.927403e-04  with 512 points 9.927269e-04  settled (1024 points) 9.927269e-04  bound 1.565491e+00  ratio 1576.96  ok
+random    try 2364                         stored error 2.858444e-04  with 512 points 2.858453e-04  settled (1024 points) 2.858453e-04  bound 4.802320e-01  ratio 1680.04  ok
+random    try 2159                         stored error 1.009366e-06  with 512 points 1.009363e-06  settled (1024 points) 1.009363e-06  bound 1.676395e-03  ratio 1660.84  ok
+random    try 5332                         stored error 3.231124e-04  with 512 points 3.231160e-04  settled (1024 points) 3.231160e-04  bound 5.888666e-01  ratio 1822.46  ok
+random    try 1580                         stored error 2.026871e-08  with 512 points 2.026869e-08  settled (1024 points) 2.026869e-08  bound 3.511287e-05  ratio 1732.37  ok
+random    try 3056                         stored error 1.109779e-07  with 512 points 1.109780e-07  settled (1024 points) 1.109780e-07  bound 2.063168e-04  ratio 1859.08  ok
+random    try 4122                         stored error 5.400606e-05  with 512 points 5.400556e-05  settled (1024 points) 5.400556e-05  bound 8.792035e-02  ratio 1627.99  ok
+random    try 1014                         stored error 2.184882e-05  with 512 points 2.184859e-05  settled (1024 points) 2.184859e-05  bound 4.461918e-02  ratio 2042.2  ok
+random    try 6246                         stored error 1.680014e-04  with 512 points 1.680009e-04  settled (1024 points) 1.680009e-04  bound 3.741120e-01  ratio 2226.84  ok
+random    try 4948                         stored error 8.102494e-05  with 512 points 8.102343e-05  settled (1024 points) 8.102343e-05  bound 1.881480e-01  ratio 2322.14  ok
+random    try 587                          stored error 3.374383e-06  with 512 points 3.374477e-06  settled (1024 points) 3.374477e-06  bound 7.597375e-03  ratio 2251.42  ok
+random    try 2368                         stored error 1.601964e-08  with 512 points 1.601955e-08  settled (1024 points) 1.601955e-08  bound 3.196283e-05  ratio 1995.24  ok
+random    try 6347                         stored error 6.725482e-08  with 512 points 6.725489e-08  settled (1024 points) 6.725489e-08  bound 1.586596e-04  ratio 2359.08  ok
+random    try 3292                         stored error 2.862452e-07  with 512 points 2.862432e-07  settled (1024 points) 2.862432e-07  bound 7.013994e-04  ratio 2450.36  ok
+random    try 3321                         stored error 8.447040e-08  with 512 points 8.446986e-08  settled (1024 points) 8.446986e-08  bound 2.139930e-04  ratio 2533.37  ok
+random    try 4015                         stored error 3.184028e-07  with 512 points 3.184027e-07  settled (1024 points) 3.184027e-07  bound 7.886022e-04  ratio 2476.74  ok
+random    try 2019                         stored error 5.042166e-05  with 512 points 5.042160e-05  settled (1024 points) 5.042160e-05  bound 1.411579e-01  ratio 2799.55  ok
+random    try 4571                         stored error 5.785491e-06  with 512 points 5.785454e-06  settled (1024 points) 5.785454e-06  bound 1.624521e-02  ratio 2807.94  ok
+random    try 2331                         stored error 3.476337e-10  with 512 points 3.476310e-10  settled (1024 points) 3.476310e-10  bound 9.436475e-07  ratio 2714.51  ok
+random    try 2263                         stored error 1.142196e-05  with 512 points 1.142196e-05  settled (1024 points) 1.142196e-05  bound 3.231782e-02  ratio 2829.45  ok
+random    try 4728                         stored error 7.791193e-05  with 512 points 7.791437e-05  settled (1024 points) 7.791437e-05  bound 2.261817e-01  ratio 2902.95  ok
+random    try 1234                         stored error 9.472729e-06  with 512 points 9.472949e-06  settled (1024 points) 9.472949e-06  bound 2.449358e-02  ratio 2585.63  ok
+random    try 4220                         stored error 1.532140e-05  with 512 points 1.532150e-05  settled (1024 points) 1.532150e-05  bound 4.860856e-02  ratio 3172.57  ok
+random    try 100                          stored error 3.469769e-07  with 512 points 3.469774e-07  settled (1024 points) 3.469774e-07  bound 1.135668e-03  ratio 3273.03  ok
+random    try 6408                         stored error 1.804310e-10  with 512 points 1.804312e-10  settled (1024 points) 1.804312e-10  bound 5.258189e-07  ratio 2914.24  ok
+random    try 2166                         stored error 3.195556e-04  with 512 points 3.195576e-04  settled (1024 points) 3.195576e-04  bound 1.204930e+00  ratio 3770.62  ok
+random    try 2828                         stored error 3.737584e-04  with 512 points 3.737558e-04  settled (1024 points) 3.737558e-04  bound 1.527684e+00  ratio 4087.39  ok
+random    try 6007                         stored error 2.741440e-06  with 512 points 2.741439e-06  settled (1024 points) 2.741439e-06  bound 9.814290e-03  ratio 3579.98  ok
+random    try 2691                         stored error 7.457111e-06  with 512 points 7.457095e-06  settled (1024 points) 7.457095e-06  bound 3.201110e-02  ratio 4292.7  ok
+random    try 288                          stored error 1.551440e-05  with 512 points 1.551451e-05  settled (1024 points) 1.551451e-05  bound 5.422045e-02  ratio 3494.82  ok
+random    try 2637                         stored error 5.375997e-06  with 512 points 5.376010e-06  settled (1024 points) 5.376010e-06  bound 2.329461e-02  ratio 4333.07  ok
+random    try 3375                         stored error 2.241702e-06  with 512 points 2.241711e-06  settled (1024 points) 2.241711e-06  bound 8.352729e-03  ratio 3726.05  ok
+random    try 2654                         stored error 2.326463e-07  with 512 points 2.326369e-07  settled (1024 points) 2.326369e-07  bound 1.041552e-03  ratio 4477.16  ok
+random    try 3015                         stored error 6.600916e-07  with 512 points 6.600956e-07  settled (1024 points) 6.600956e-07  bound 2.983737e-03  ratio 4520.16  ok
+random    try 4317                         stored error 1.076825e-04  with 512 points 1.076823e-04  settled (1024 points) 1.076823e-04  bound 5.029867e-01  ratio 4671.02  ok
+random    try 4283                         stored error 1.479411e-05  with 512 points 1.479416e-05  settled (1024 points) 1.479416e-05  bound 6.948586e-02  ratio 4696.84  ok
+random    try 5867                         stored error 3.342422e-06  with 512 points 3.342414e-06  settled (1024 points) 3.342414e-06  bound 1.638871e-02  ratio 4903.26  ok
+random    try 4904                         stored error 2.063590e-07  with 512 points 2.063574e-07  settled (1024 points) 2.063574e-07  bound 9.848297e-04  ratio 4772.45  ok
+random    try 1528                         stored error 1.933583e-05  with 512 points 1.933596e-05  settled (1024 points) 1.933596e-05  bound 9.391565e-02  ratio 4857.05  ok
+random    try 4132                         stored error 1.381665e-06  with 512 points 1.381666e-06  settled (1024 points) 1.381666e-06  bound 7.113373e-03  ratio 5148.4  ok
+random    try 1012                         stored error 6.943449e-06  with 512 points 6.943470e-06  settled (1024 points) 6.943470e-06  bound 3.727593e-02  ratio 5368.49  ok
+random    try 1572                         stored error 4.551665e-06  with 512 points 4.551660e-06  settled (1024 points) 4.551660e-06  bound 2.422417e-02  ratio 5322.05  ok
+random    try 3704                         stored error 1.414473e-08  with 512 points 1.414469e-08  settled (1024 points) 1.414469e-08  bound 6.934967e-05  ratio 4902.88  ok
+random    try 3618                         stored error 9.497821e-06  with 512 points 9.497657e-06  settled (1024 points) 9.497657e-06  bound 5.615162e-02  ratio 5912.15  ok
+random    try 3084                         stored error 4.653801e-06  with 512 points 4.653876e-06  settled (1024 points) 4.653876e-06  bound 2.983630e-02  ratio 6411.07  ok
+random    try 553                          stored error 6.143220e-07  with 512 points 6.143335e-07  settled (1024 points) 6.143335e-07  bound 3.349734e-03  ratio 5452.63  ok
+random    try 1615                         stored error 2.259146e-08  with 512 points 2.259145e-08  settled (1024 points) 2.259145e-08  bound 1.220815e-04  ratio 5403.88  ok
+random    try 4157                         stored error 3.827132e-05  with 512 points 3.827132e-05  settled (1024 points) 3.827132e-05  bound 2.350092e-01  ratio 6140.61  ok
+random    try 331                          stored error 1.494470e-07  with 512 points 1.494469e-07  settled (1024 points) 1.494469e-07  bound 8.929748e-04  ratio 5975.2  ok
+random    try 2287                         stored error 5.869807e-06  with 512 points 5.869788e-06  settled (1024 points) 5.869788e-06  bound 3.675815e-02  ratio 6262.26  ok
+random    try 2788                         stored error 1.026854e-06  with 512 points 1.026843e-06  settled (1024 points) 1.026843e-06  bound 6.645499e-03  ratio 6471.78  ok
+random    try 4797                         stored error 8.337904e-06  with 512 points 8.337586e-06  settled (1024 points) 8.337586e-06  bound 5.400893e-02  ratio 6477.77  ok
+random    try 3856                         stored error 1.609154e-08  with 512 points 1.609154e-08  settled (1024 points) 1.609154e-08  bound 1.047568e-04  ratio 6510.06  ok
+random    try 1399                         stored error 3.054412e-08  with 512 points 3.054409e-08  settled (1024 points) 3.054409e-08  bound 1.987038e-04  ratio 6505.47  ok
+random    try 2727                         stored error 1.048854e-06  with 512 points 1.048867e-06  settled (1024 points) 1.048867e-06  bound 7.039455e-03  ratio 6711.49  ok
+random    try 2771                         stored error 7.995002e-07  with 512 points 7.995029e-07  settled (1024 points) 7.995029e-07  bound 5.267633e-03  ratio 6588.63  ok
+random    try 4782                         stored error 2.635113e-06  with 512 points 2.635086e-06  settled (1024 points) 2.635086e-06  bound 1.942342e-02  ratio 7371.08  ok
+random    try 3294                         stored error 3.400803e-05  with 512 points 3.400777e-05  settled (1024 points) 3.400777e-05  bound 2.554288e-01  ratio 7510.9  ok
+random    try 2903                         stored error 4.374430e-07  with 512 points 4.374440e-07  settled (1024 points) 4.374440e-07  bound 3.313319e-03  ratio 7574.27  ok
+random    try 1191                         stored error 4.180842e-06  with 512 points 4.180822e-06  settled (1024 points) 4.180822e-06  bound 3.415913e-02  ratio 8170.43  ok
+random    try 5313                         stored error 4.366123e-05  with 512 points 4.366194e-05  settled (1024 points) 4.366194e-05  bound 3.650227e-01  ratio 8360.2  ok
+random    try 5590                         stored error 1.362885e-06  with 512 points 1.362875e-06  settled (1024 points) 1.362875e-06  bound 1.141249e-02  ratio 8373.84  ok
+random    try 1176                         stored error 1.608849e-06  with 512 points 1.608844e-06  settled (1024 points) 1.608844e-06  bound 1.416703e-02  ratio 8805.72  ok
+random    try 5287                         stored error 3.235940e-07  with 512 points 3.235932e-07  settled (1024 points) 3.235932e-07  bound 2.772471e-03  ratio 8567.77  ok
+random    try 5339                         stored error 1.949722e-08  with 512 points 1.949721e-08  settled (1024 points) 1.949721e-08  bound 1.727569e-04  ratio 8860.59  ok
+random    try 1756                         stored error 2.766144e-07  with 512 points 2.766137e-07  settled (2048 points) 2.766137e-07  bound 2.126641e-03  ratio 7688.13  ok
+random    try 6495                         stored error 4.037914e-05  with 512 points 4.037904e-05  settled (1024 points) 4.037904e-05  bound 3.687464e-01  ratio 9132.12  ok
+random    try 6263                         stored error 2.314257e-06  with 512 points 2.314289e-06  settled (1024 points) 2.314289e-06  bound 2.099503e-02  ratio 9071.91  ok
+random    try 6479                         stored error 3.093302e-05  with 512 points 3.093315e-05  settled (1024 points) 3.093315e-05  bound 2.765988e-01  ratio 8941.83  ok
+random    try 2816                         stored error 4.437953e-08  with 512 points 4.437958e-08  settled (1024 points) 4.437958e-08  bound 4.263545e-04  ratio 9607  ok
+random    try 4550                         stored error 3.024265e-07  with 512 points 3.024243e-07  settled (1024 points) 3.024243e-07  bound 2.837504e-03  ratio 9382.53  ok
+random    try 5188                         stored error 7.679468e-07  with 512 points 7.679486e-07  settled (1024 points) 7.679486e-07  bound 7.489769e-03  ratio 9752.96  ok
+random    try 2555                         stored error 2.033519e-06  with 512 points 2.033493e-06  settled (1024 points) 2.033493e-06  bound 2.022419e-02  ratio 9945.54  ok
+random    try 4293                         stored error 2.080822e-06  with 512 points 2.080842e-06  settled (1024 points) 2.080842e-06  bound 2.014622e-02  ratio 9681.76  ok
+random    try 4908                         stored error 9.817729e-09  with 512 points 9.817758e-09  settled (1024 points) 9.817758e-09  bound 9.846879e-05  ratio 10029.7  ok
+random    try 5396                         stored error 1.412815e-11  with 512 points 1.412818e-11  settled (1024 points) 1.412818e-11  bound 1.588272e-07  ratio 11241.9  ok
+random    try 1879                         stored error 5.292400e-08  with 512 points 5.292432e-08  settled (1024 points) 5.292432e-08  bound 5.981495e-04  ratio 11302  ok
+random    try 3308                         stored error 1.851701e-04  with 512 points 1.852191e-04  settled (4096 points) 1.266584e-06  bound 1.951097e+00  ratio 1.54044e+06  ok  <-- STORED ERROR OFF BY MORE THAN 1%
+random    try 271                          stored error 6.560399e-06  with 512 points 6.560706e-06  settled (1024 points) 6.560706e-06  bound 7.729968e-02  ratio 11782.2  ok
+random    try 3887                         stored error 1.156551e-06  with 512 points 1.156505e-06  settled (2048 points) 1.027778e-06  bound 1.266493e-02  ratio 12322.6  ok  <-- STORED ERROR OFF BY MORE THAN 1%
+random    try 2635                         stored error 4.049110e-05  with 512 points 4.048943e-05  settled (1024 points) 4.048943e-05  bound 4.944573e-01  ratio 12212  ok
+random    try 4040                         stored error 1.055569e-09  with 512 points 1.055553e-09  settled (1024 points) 1.055553e-09  bound 1.269624e-05  ratio 12028  ok
+random    try 1252                         stored error 1.614041e-07  with 512 points 1.614038e-07  settled (1024 points) 1.614038e-07  bound 2.010014e-03  ratio 12453.3  ok
+random    try 5360                         stored error 8.588202e-07  with 512 points 8.588174e-07  settled (1024 points) 8.588174e-07  bound 1.106917e-02  ratio 12888.8  ok
+random    try 918                          stored error 2.095831e-04  with 512 points 2.095895e-04  settled (1024 points) 2.095895e-04  bound 2.624844e+00  ratio 12523.7  ok
+random    try 864                          stored error 1.414076e-06  with 512 points 1.413974e-06  settled (1024 points) 1.413974e-06  bound 2.079816e-02  ratio 14709  ok
+random    try 507                          stored error 4.621069e-07  with 512 points 4.621045e-07  settled (1024 points) 4.621045e-07  bound 6.638326e-03  ratio 14365.4  ok
+random    try 5244                         stored error 4.035189e-07  with 512 points 4.035120e-07  settled (1024 points) 4.035120e-07  bound 4.931256e-03  ratio 12220.8  ok
+random    try 2475                         stored error 1.001558e-08  with 512 points 1.001558e-08  settled (1024 points) 1.001558e-08  bound 1.419380e-04  ratio 14171.7  ok
+random    try 3596                         stored error 6.568616e-06  with 512 points 6.568629e-06  settled (1024 points) 6.568629e-06  bound 9.751424e-02  ratio 14845.4  ok
+random    try 2595                         stored error 3.063065e-07  with 512 points 3.063008e-07  settled (1024 points) 3.063008e-07  bound 4.648657e-03  ratio 15176.8  ok
+random    try 4399                         stored error 7.124567e-09  with 512 points 7.124575e-09  settled (1024 points) 7.124575e-09  bound 1.073188e-04  ratio 15063.2  ok
+random    try 511                          stored error 6.287956e-06  with 512 points 6.288214e-06  settled (1024 points) 6.288214e-06  bound 1.012517e-01  ratio 16101.8  ok
+random    try 15                           stored error 5.844268e-06  with 512 points 5.844265e-06  settled (1024 points) 5.844265e-06  bound 9.009598e-02  ratio 15416.1  ok
+random    try 5575                         stored error 1.141199e-06  with 512 points 1.141216e-06  settled (1024 points) 1.141216e-06  bound 1.733774e-02  ratio 15192.3  ok
+random    try 3535                         stored error 1.435732e-06  with 512 points 1.435720e-06  settled (1024 points) 1.435720e-06  bound 2.135522e-02  ratio 14874.2  ok
+random    try 2107                         stored error 5.940257e-06  with 512 points 5.940304e-06  settled (1024 points) 5.940304e-06  bound 8.956208e-02  ratio 15077  ok
+random    try 3487                         stored error 3.324032e-09  with 512 points 3.324031e-09  settled (1024 points) 3.324031e-09  bound 5.595021e-05  ratio 16832  ok
+random    try 64                           stored error 3.439045e-07  with 512 points 3.439046e-07  settled (1024 points) 3.439046e-07  bound 6.216558e-03  ratio 18076.4  ok
+random    try 6440                         stored error 2.432074e-07  with 512 points 2.432074e-07  settled (1024 points) 2.432074e-07  bound 4.071106e-03  ratio 16739.2  ok
+random    try 4304                         stored error 9.611746e-07  with 512 points 9.611711e-07  settled (1024 points) 9.611711e-07  bound 1.780338e-02  ratio 18522.6  ok
+random    try 5721                         stored error 2.264090e-05  with 512 points 2.264090e-05  settled (1024 points) 2.264090e-05  bound 3.894462e-01  ratio 17201  ok
+random    try 6532                         stored error 7.682115e-09  with 512 points 7.682104e-09  settled (1024 points) 7.682104e-09  bound 1.499257e-04  ratio 19516.2  ok
+random    try 526                          stored error 2.600320e-05  with 512 points 2.600261e-05  settled (1024 points) 2.600261e-05  bound 5.128441e-01  ratio 19722.8  ok
+random    try 5299                         stored error 1.161105e-09  with 512 points 1.161103e-09  settled (1024 points) 1.161103e-09  bound 2.421708e-05  ratio 20857  ok
+random    try 2659                         stored error 8.018055e-09  with 512 points 8.018240e-09  settled (1024 points) 8.018240e-09  bound 1.645851e-04  ratio 20526.3  ok
+random    try 4807                         stored error 4.585236e-08  with 512 points 4.585240e-08  settled (1024 points) 4.585240e-08  bound 9.938381e-04  ratio 21674.7  ok
+random    try 6031                         stored error 4.706201e-09  with 512 points 4.706205e-09  settled (1024 points) 4.706205e-09  bound 9.631293e-05  ratio 20465.1  ok
+random    try 4748                         stored error 1.444323e-06  with 512 points 1.444325e-06  settled (1024 points) 1.444325e-06  bound 2.903215e-02  ratio 20100.8  ok
+random    try 4999                         stored error 8.118894e-11  with 512 points 8.118880e-11  settled (1024 points) 8.118880e-11  bound 1.689927e-06  ratio 20814.8  ok
+random    try 3139                         stored error 1.850245e-08  with 512 points 1.850249e-08  settled (1024 points) 1.850249e-08  bound 4.111276e-04  ratio 22220.1  ok
+random    try 3370                         stored error 3.128331e-05  with 512 points 3.128327e-05  settled (1024 points) 3.128327e-05  bound 7.750926e-01  ratio 24776.6  ok
+random    try 3055                         stored error 2.310578e-08  with 512 points 2.310585e-08  settled (2048 points) 2.310489e-08  bound 4.969613e-04  ratio 21508.9  ok
+random    try 4783                         stored error 5.233054e-08  with 512 points 5.233056e-08  settled (1024 points) 5.233056e-08  bound 1.248514e-03  ratio 23858.2  ok
+random    try 2879                         stored error 1.062607e-06  with 512 points 1.062602e-06  settled (1024 points) 1.062602e-06  bound 2.549432e-02  ratio 23992.3  ok
+random    try 4475                         stored error 1.020068e-07  with 512 points 1.020068e-07  settled (1024 points) 1.020068e-07  bound 2.370119e-03  ratio 23234.9  ok
+random    try 993                          stored error 1.365707e-05  with 512 points 1.365726e-05  settled (1024 points) 1.365726e-05  bound 3.860197e-01  ratio 28264.8  ok
+random    try 2968                         stored error 5.023164e-11  with 512 points 5.023191e-11  settled (1024 points) 5.023191e-11  bound 1.191921e-06  ratio 23728.4  ok
+random    try 6547                         stored error 3.979684e-13  with 512 points 3.979497e-13  settled (1024 points) 3.979497e-13  bound 1.003772e-08  ratio 25223.6  ok
+random    try 5812                         stored error 1.092469e-07  with 512 points 1.092469e-07  settled (1024 points) 1.092469e-07  bound 3.234635e-03  ratio 29608.5  ok
+random    try 2024                         stored error 1.269562e-07  with 512 points 1.269574e-07  settled (1024 points) 1.269574e-07  bound 3.955490e-03  ratio 31156  ok
+random    try 1939                         stored error 4.305438e-08  with 512 points 4.305426e-08  settled (1024 points) 4.305426e-08  bound 1.248084e-03  ratio 28988.6  ok
+random    try 5249                         stored error 1.268414e-06  with 512 points 1.268409e-06  settled (1024 points) 1.268409e-06  bound 4.026737e-02  ratio 31746.4  ok
+random    try 6339                         stored error 7.199346e-08  with 512 points 7.199344e-08  settled (1024 points) 7.199344e-08  bound 2.164300e-03  ratio 30062.5  ok
+random    try 5134                         stored error 5.571991e-05  with 512 points 5.572075e-05  settled (1024 points) 5.572075e-05  bound 1.771096e+00  ratio 31785.2  ok
+random    try 3943                         stored error 2.062738e-09  with 512 points 2.062733e-09  settled (1024 points) 2.062733e-09  bound 6.691507e-05  ratio 32440  ok
+random    try 1992                         stored error 1.953110e-06  with 512 points 1.953093e-06  settled (1024 points) 1.953093e-06  bound 6.352954e-02  ratio 32527.6  ok
+random    try 4492                         stored error 8.656356e-06  with 512 points 8.656186e-06  settled (1024 points) 8.656186e-06  bound 2.845985e-01  ratio 32878.1  ok
+random    try 5578                         stored error 1.773412e-06  with 512 points 1.773421e-06  settled (1024 points) 1.773421e-06  bound 5.971358e-02  ratio 33671.4  ok
+random    try 5852                         stored error 4.072065e-06  with 512 points 4.072062e-06  settled (1024 points) 4.072062e-06  bound 1.386366e-01  ratio 34045.8  ok
+random    try 1216                         stored error 2.015073e-08  with 512 points 2.015077e-08  settled (1024 points) 2.015077e-08  bound 7.402207e-04  ratio 36734.1  ok
+random    try 604                          stored error 4.269975e-10  with 512 points 4.269974e-10  settled (1024 points) 4.269974e-10  bound 1.410813e-05  ratio 33040.3  ok
+random    try 5547                         stored error 3.326791e-07  with 512 points 3.326779e-07  settled (1024 points) 3.326779e-07  bound 1.210902e-02  ratio 36398.6  ok
+random    try 2460                         stored error 5.701782e-07  with 512 points 5.701679e-07  settled (1024 points) 5.701679e-07  bound 2.091530e-02  ratio 36682.7  ok
+random    try 3174                         stored error 5.865483e-07  with 512 points 5.865454e-07  settled (1024 points) 5.865454e-07  bound 1.930521e-02  ratio 32913.4  ok
+random    try 4336                         stored error 2.829734e-05  with 512 points 2.829732e-05  settled (1024 points) 2.829732e-05  bound 1.165317e+00  ratio 41181.2  ok
+random    try 811                          stored error 2.039397e-06  with 512 points 2.039414e-06  settled (1024 points) 2.039414e-06  bound 8.246766e-02  ratio 40436.9  ok
+random    try 4688                         stored error 2.761258e-10  with 512 points 2.761256e-10  settled (1024 points) 2.761256e-10  bound 1.068300e-05  ratio 38688.9  ok
+random    try 6359                         stored error 4.138650e-07  with 512 points 4.138782e-07  settled (1024 points) 4.138782e-07  bound 1.717645e-02  ratio 41501.2  ok
+random    try 547                          stored error 5.643380e-06  with 512 points 5.643117e-06  settled (1024 points) 5.643117e-06  bound 2.359278e-01  ratio 41808.1  ok
+random    try 5100                         stored error 9.070716e-08  with 512 points 9.070859e-08  settled (1024 points) 9.070859e-08  bound 3.777790e-03  ratio 41647.5  ok
+random    try 419                          stored error 9.944537e-09  with 512 points 9.944528e-09  settled (1024 points) 9.944528e-09  bound 4.243186e-04  ratio 42668.5  ok
+random    try 2323                         stored error 1.437395e-06  with 512 points 1.437396e-06  settled (1024 points) 1.437396e-06  bound 7.093827e-02  ratio 49351.9  ok
+random    try 2550                         stored error 2.641409e-07  with 512 points 2.641437e-07  settled (1024 points) 2.641437e-07  bound 1.315026e-02  ratio 49784.5  ok
+random    try 4707                         stored error 2.654496e-09  with 512 points 2.654494e-09  settled (1024 points) 2.654494e-09  bound 1.275331e-04  ratio 48044.2  ok
+random    try 3751                         stored error 4.834371e-05  with 512 points 4.834368e-05  settled (2048 points) 4.834368e-05  bound 2.234699e+00  ratio 46225.2  ok
+random    try 3844                         stored error 2.180172e-06  with 512 points 2.180179e-06  settled (1024 points) 2.180179e-06  bound 1.091789e-01  ratio 50077.9  ok
+random    try 4319                         stored error 9.940176e-06  with 512 points 9.939985e-06  settled (1024 points) 9.939985e-06  bound 5.055838e-01  ratio 50863.6  ok
+random    try 1595                         stored error 1.008844e-08  with 512 points 1.008830e-08  settled (1024 points) 1.008830e-08  bound 5.148102e-04  ratio 51030.4  ok
+random    try 3224                         stored error 1.015298e-07  with 512 points 1.015298e-07  settled (1024 points) 1.015298e-07  bound 5.558551e-03  ratio 54748  ok
+random    try 2059                         stored error 1.452500e-06  with 512 points 1.452500e-06  settled (1024 points) 1.452500e-06  bound 7.452823e-02  ratio 51310.3  ok
+random    try 1180                         stored error 5.780914e-06  with 512 points 5.780918e-06  settled (1024 points) 5.780918e-06  bound 3.388797e-01  ratio 58620.4  ok
+random    try 3866                         stored error 1.361994e-06  with 512 points 1.362014e-06  settled (1024 points) 1.362014e-06  bound 8.345674e-02  ratio 61274.5  ok
+random    try 1583                         stored error 6.776905e-06  with 512 points 6.777279e-06  settled (1024 points) 6.777279e-06  bound 4.068043e-01  ratio 60024.7  ok
+random    try 5936                         stored error 9.056986e-07  with 512 points 9.056985e-07  settled (1024 points) 9.056985e-07  bound 4.991995e-02  ratio 55117.6  ok
+random    try 708                          stored error 2.308802e-07  with 512 points 2.308837e-07  settled (1024 points) 2.308837e-07  bound 1.373565e-02  ratio 59491.6  ok
+random    try 851                          stored error 3.918507e-08  with 512 points 3.918540e-08  settled (1024 points) 3.918540e-08  bound 2.467315e-03  ratio 62965.1  ok
+random    try 1619                         stored error 6.153080e-06  with 512 points 6.153081e-06  settled (1024 points) 6.153081e-06  bound 4.004448e-01  ratio 65080.4  ok
+random    try 2675                         stored error 1.484553e-07  with 512 points 1.484578e-07  settled (1024 points) 1.484578e-07  bound 9.947135e-03  ratio 67003.1  ok
+random    try 4919                         stored error 4.712451e-07  with 512 points 4.712456e-07  settled (1024 points) 4.712456e-07  bound 4.158779e-02  ratio 88250.8  ok
+random    try 2543                         stored error 2.177636e-07  with 512 points 2.177635e-07  settled (1024 points) 2.177635e-07  bound 1.778120e-02  ratio 81653.7  ok
+random    try 4883                         stored error 2.902864e-09  with 512 points 2.902829e-09  settled (1024 points) 2.902829e-09  bound 2.218089e-04  ratio 76411.3  ok
+random    try 2204                         stored error 7.364001e-08  with 512 points 7.364163e-08  settled (1024 points) 7.364163e-08  bound 5.060330e-03  ratio 68715.6  ok
+random    try 4407                         stored error 3.852530e-07  with 512 points 3.852485e-07  settled (2048 points) 3.852409e-07  bound 2.635611e-02  ratio 68414.6  ok
+random    try 2955                         stored error 5.361634e-07  with 512 points 5.361657e-07  settled (1024 points) 5.361657e-07  bound 4.337932e-02  ratio 80906.6  ok
+random    try 1156                         stored error 3.243455e-07  with 512 points 3.243468e-07  settled (1024 points) 3.243468e-07  bound 2.991164e-02  ratio 92221.2  ok
+random    try 5252                         stored error 1.427169e-10  with 512 points 1.427168e-10  settled (1024 points) 1.427168e-10  bound 1.276609e-05  ratio 89450.6  ok
+random    try 137                          stored error 1.689131e-08  with 512 points 1.689072e-08  settled (1024 points) 1.689072e-08  bound 1.656216e-03  ratio 98054.8  ok
+random    try 3507                         stored error 3.037417e-07  with 512 points 3.037413e-07  settled (1024 points) 3.037413e-07  bound 3.052174e-02  ratio 100486  ok
+random    try 1980                         stored error 7.053669e-07  with 512 points 7.053661e-07  settled (1024 points) 7.053661e-07  bound 8.341772e-02  ratio 118262  ok
+random    try 5819                         stored error 8.417312e-08  with 512 points 8.417250e-08  settled (1024 points) 8.417250e-08  bound 8.207320e-03  ratio 97506  ok
+random    try 2923                         stored error 1.470430e-07  with 512 points 1.470430e-07  settled (1024 points) 1.470430e-07  bound 1.739336e-02  ratio 118288  ok
+random    try 2972                         stored error 2.478628e-07  with 512 points 2.478627e-07  settled (1024 points) 2.478627e-07  bound 3.013780e-02  ratio 121591  ok
+random    try 1908                         stored error 9.405209e-07  with 512 points 9.405180e-07  settled (1024 points) 9.405180e-07  bound 9.523882e-02  ratio 101262  ok
+random    try 3831                         stored error 4.629865e-10  with 512 points 4.629861e-10  settled (1024 points) 4.629861e-10  bound 5.631798e-05  ratio 121641  ok
+random    try 6016                         stored error 5.042987e-10  with 512 points 5.042984e-10  settled (1024 points) 5.042984e-10  bound 6.870893e-05  ratio 136247  ok
+random    try 2679                         stored error 8.547718e-06  with 512 points 8.547977e-06  settled (1024 points) 8.547977e-06  bound 1.377285e+00  ratio 161124  ok
+random    try 3983                         stored error 3.232602e-08  with 512 points 3.232600e-08  settled (1024 points) 3.232600e-08  bound 5.409847e-03  ratio 167353  ok
+random    try 3963                         stored error 1.262012e-06  with 512 points 1.262001e-06  settled (1024 points) 1.262001e-06  bound 2.101566e-01  ratio 166526  ok
+random    try 324                          stored error 6.061707e-07  with 512 points 6.061702e-07  settled (1024 points) 6.061702e-07  bound 1.057697e-01  ratio 174489  ok
+random    try 3416                         stored error 1.155642e-07  with 512 points 1.155640e-07  settled (1024 points) 1.155640e-07  bound 1.663748e-02  ratio 143968  ok
+random    try 5407                         stored error 9.458801e-07  with 512 points 9.458796e-07  settled (1024 points) 9.458796e-07  bound 1.807790e-01  ratio 191123  ok
+random    try 5271                         stored error 6.656134e-11  with 512 points 6.656120e-11  settled (1024 points) 6.656120e-11  bound 1.238062e-05  ratio 186004  ok
+random    try 539                          stored error 3.675373e-08  with 512 points 3.675348e-08  settled (1024 points) 3.675348e-08  bound 6.951344e-03  ratio 189134  ok
+random    try 5832                         stored error 3.106905e-09  with 512 points 3.106865e-09  settled (1024 points) 3.106865e-09  bound 6.774816e-04  ratio 218060  ok
+random    try 4343                         stored error 7.998243e-07  with 512 points 7.998260e-07  settled (2048 points) 7.997462e-07  bound 1.694523e-01  ratio 211883  ok
+random    try 4956                         stored error 1.221649e-07  with 512 points 1.221649e-07  settled (1024 points) 1.221649e-07  bound 2.744113e-02  ratio 224624  ok
+random    try 2604                         stored error 1.499653e-08  with 512 points 1.499654e-08  settled (1024 points) 1.499654e-08  bound 3.468426e-03  ratio 231282  ok
+random    try 1735                         stored error 2.230271e-09  with 512 points 2.230287e-09  settled (1024 points) 2.230287e-09  bound 5.200874e-04  ratio 233193  ok
+random    try 3663                         stored error 5.864829e-06  with 512 points 5.864698e-06  settled (2048 points) 5.864698e-06  bound 1.317671e+00  ratio 224678  ok
+random    try 5844                         stored error 3.043871e-09  with 512 points 3.043869e-09  settled (2048 points) 3.041415e-09  bound 6.798405e-04  ratio 223528  ok
+random    try 5492                         stored error 2.492233e-07  with 512 points 2.492317e-07  settled (1024 points) 2.492317e-07  bound 6.070422e-02  ratio 243565  ok
+random    try 1251                         stored error 2.692687e-08  with 512 points 2.692688e-08  settled (1024 points) 2.692688e-08  bound 6.554523e-03  ratio 243419  ok
+random    try 431                          stored error 4.132273e-06  with 512 points 4.132467e-06  settled (1024 points) 4.132467e-06  bound 1.338385e+00  ratio 323871  ok
+random    try 3451                         stored error 3.801384e-10  with 512 points 3.801383e-10  settled (1024 points) 3.801383e-10  bound 1.048901e-04  ratio 275926  ok
+random    try 3715                         stored error 7.076445e-08  with 512 points 7.076320e-08  settled (1024 points) 7.076320e-08  bound 2.016330e-02  ratio 284940  ok
+random    try 3930                         stored error 2.079453e-07  with 512 points 2.079427e-07  settled (1024 points) 2.079427e-07  bound 6.425020e-02  ratio 308980  ok
+random    try 4756                         stored error 3.080035e-07  with 512 points 3.080004e-07  settled (1024 points) 3.080004e-07  bound 1.227784e-01  ratio 398631  ok
+random    try 92                           stored error 1.535684e-11  with 512 points 1.535702e-11  settled (1024 points) 1.535702e-11  bound 6.044127e-06  ratio 393574  ok
+random    try 1739                         stored error 8.589389e-08  with 512 points 8.589398e-08  settled (1024 points) 8.589398e-08  bound 3.574395e-02  ratio 416140  ok
+random    try 6172                         stored error 1.627330e-08  with 512 points 1.627327e-08  settled (1024 points) 1.627327e-08  bound 7.024851e-03  ratio 431680  ok
+random    try 136                          stored error 7.741030e-08  with 512 points 7.740975e-08  settled (1024 points) 7.740975e-08  bound 3.582162e-02  ratio 462753  ok
+random    try 2255                         stored error 2.608904e-09  with 512 points 2.608908e-09  settled (1024 points) 2.608908e-09  bound 1.155795e-03  ratio 443019  ok
+random    try 1403                         stored error 1.671864e-06  with 512 points 1.671863e-06  settled (1024 points) 1.671863e-06  bound 7.944177e-01  ratio 475169  ok
+random    try 5131                         stored error 3.129940e-09  with 512 points 3.129944e-09  settled (1024 points) 3.129944e-09  bound 1.508534e-03  ratio 481968  ok
+random    try 492                          stored error 5.087004e-07  with 512 points 5.086949e-07  settled (1024 points) 5.086949e-07  bound 3.830217e-01  ratio 752950  ok
+random    try 2636                         stored error 5.316518e-06  with 512 points 5.316632e-06  settled (1024 points) 5.316632e-06  bound 2.842282e+00  ratio 534602  ok
+random    try 1067                         stored error 2.576956e-08  with 512 points 2.576938e-08  settled (2048 points) 2.576937e-08  bound 1.427714e-02  ratio 554035  ok
+random    try 1603                         stored error 3.437935e-09  with 512 points 3.437940e-09  settled (1024 points) 3.437940e-09  bound 1.898262e-03  ratio 552151  ok
+random    try 2295                         stored error 9.469305e-10  with 512 points 9.469297e-10  settled (1024 points) 9.469297e-10  bound 6.960386e-04  ratio 735048  ok
+random    try 2690                         stored error 7.107962e-08  with 512 points 7.107926e-08  settled (1024 points) 7.107926e-08  bound 5.792664e-02  ratio 814958  ok
+random    try 4764                         stored error 4.281869e-11  with 512 points 4.281871e-11  settled (1024 points) 4.281871e-11  bound 3.745040e-05  ratio 874627  ok
+random    try 2443                         stored error 3.337937e-11  with 512 points 3.337899e-11  settled (1024 points) 3.337899e-11  bound 2.603948e-05  ratio 780116  ok
+random    try 3060                         stored error 5.437046e-09  with 512 points 5.437046e-09  settled (1024 points) 5.437046e-09  bound 4.318648e-03  ratio 794301  ok
+random    try 2824                         stored error 3.249335e-08  with 512 points 3.249369e-08  settled (1024 points) 3.249369e-08  bound 3.623059e-02  ratio 1.115e+06  ok
+random    try 4864                         stored error 9.978401e-08  with 512 points 9.978397e-08  settled (1024 points) 9.978397e-08  bound 1.504794e-01  ratio 1.50805e+06  ok
+random    try 751                          stored error 1.128616e-09  with 512 points 1.128623e-09  settled (1024 points) 1.128623e-09  bound 1.438822e-03  ratio 1.27485e+06  ok
+random    try 3047                         stored error 6.604101e-09  with 512 points 6.604105e-09  settled (1024 points) 6.604105e-09  bound 8.558343e-03  ratio 1.29591e+06  ok
+random    try 1203                         stored error 7.247367e-08  with 512 points 7.247367e-08  settled (1024 points) 7.247367e-08  bound 9.756145e-02  ratio 1.34616e+06  ok
+random    try 2616                         stored error 5.412179e-08  with 512 points 5.413160e-08  settled (1024 points) 5.413160e-08  bound 8.028578e-02  ratio 1.48316e+06  ok
+random    try 5045                         stored error 2.545871e-07  with 512 points 2.545532e-07  settled (1024 points) 2.545532e-07  bound 3.950173e-01  ratio 1.55181e+06  ok
+random    try 1239                         stored error 1.145346e-07  with 512 points 1.145347e-07  settled (1024 points) 1.145347e-07  bound 1.746607e-01  ratio 1.52496e+06  ok
+random    try 936                          stored error 1.805297e-07  with 512 points 1.804929e-07  settled (2048 points) 4.423553e-09  bound 2.089723e-01  ratio 4.72408e+07  ok  <-- STORED ERROR OFF BY MORE THAN 1%
+random    try 4347                         stored error 6.440382e-09  with 512 points 6.441314e-09  settled (1024 points) 6.441314e-09  bound 1.089143e-02  ratio 1.69087e+06  ok
+random    try 2208                         stored error 1.271300e-06  with 512 points 1.271299e-06  settled (1024 points) 1.271299e-06  bound 2.039937e+00  ratio 1.60461e+06  ok
+random    try 2883                         stored error 5.549529e-07  with 512 points 5.549728e-07  settled (1024 points) 5.549728e-07  bound 1.078785e+00  ratio 1.94385e+06  ok
+random    try 2095                         stored error 1.567684e-08  with 512 points 1.567718e-08  settled (1024 points) 1.567718e-08  bound 2.834584e-02  ratio 1.8081e+06  ok
+random    try 4655                         stored error 8.337082e-11  with 512 points 8.337077e-11  settled (1024 points) 8.337077e-11  bound 1.450626e-04  ratio 1.73997e+06  ok
+random    try 224                          stored error 1.051358e-07  with 512 points 1.051358e-07  settled (1024 points) 1.051358e-07  bound 2.772353e-01  ratio 2.63693e+06  ok
+random    try 171                          stored error 8.887702e-09  with 512 points 8.887697e-09  settled (1024 points) 8.887697e-09  bound 2.153112e-02  ratio 2.42258e+06  ok
+random    try 812                          stored error 2.700015e-07  with 512 points 2.700011e-07  settled (2048 points) 2.700009e-07  bound 6.960893e-01  ratio 2.5781e+06  ok
+random    try 348                          stored error 1.442049e-08  with 512 points 1.441023e-08  settled (2048 points) 4.207080e-12  bound 2.699364e-02  ratio 6.41624e+09  ok  <-- STORED ERROR OFF BY MORE THAN 1%
+random    try 863                          stored error 1.203901e-07  with 512 points 1.203899e-07  settled (1024 points) 1.203899e-07  bound 3.093324e-01  ratio 2.56942e+06  ok
+random    try 6068                         stored error 1.099698e-10  with 512 points 1.099674e-10  settled (1024 points) 1.099674e-10  bound 5.039933e-04  ratio 4.58312e+06  ok
+random    try 5295                         stored error 8.352952e-08  with 512 points 8.352925e-08  settled (1024 points) 8.352925e-08  bound 3.775300e-01  ratio 4.51973e+06  ok
+random    try 5596                         stored error 5.485472e-07  with 512 points 5.485569e-07  settled (2048 points) 5.832044e-07  bound 1.096139e+00  ratio 1.87951e+06  ok  <-- STORED ERROR OFF BY MORE THAN 1%
+random    try 487                          stored error 2.669180e-08  with 512 points 2.669153e-08  settled (1024 points) 2.669153e-08  bound 2.769806e-01  ratio 1.03771e+07  ok
+random    try 3407                         stored error 2.239135e-08  with 512 points 2.238169e-08  settled (1024 points) 2.238169e-08  bound 2.899674e-01  ratio 1.29556e+07  ok
+random    try 5411                         stored error 2.873996e-11  with 512 points 2.873965e-11  settled (1024 points) 2.873965e-11  bound 8.632974e-05  ratio 3.00385e+06  ok
+random    try 5063                         stored error 1.124353e-10  with 512 points 1.124352e-10  settled (1024 points) 1.124352e-10  bound 8.104256e-04  ratio 7.20794e+06  ok
+random    try 5007                         stored error 1.215580e-07  with 512 points 1.215572e-07  settled (1024 points) 1.215572e-07  bound 2.024319e+00  ratio 1.66532e+07  ok
+random    try 5560                         stored error 1.039363e-07  with 512 points 1.039596e-07  settled (2048 points) 6.567133e-10  bound 8.075833e-01  ratio 1.22973e+09  ok  <-- STORED ERROR OFF BY MORE THAN 1%
+random    try 5999                         stored error 4.005715e-08  with 512 points 4.005626e-08  settled (1024 points) 4.005626e-08  bound 5.825432e-01  ratio 1.45431e+07  ok
+random    try 5475                         stored error 3.334763e-08  with 512 points 3.334760e-08  settled (1024 points) 3.334760e-08  bound 6.813536e-01  ratio 2.04319e+07  ok
+random    try 1623                         stored error 1.039227e-11  with 512 points 1.039222e-11  settled (1024 points) 1.039222e-11  bound 9.537288e-04  ratio 9.17734e+07  ok
+random    try 673                          stored error 2.126218e-09  with 512 points 2.126135e-09  settled (1024 points) 2.126135e-09  bound 2.716729e-01  ratio 1.27778e+08  ok
+random    try 2759                         stored error 1.291430e-10  with 512 points 1.291432e-10  settled (1024 points) 1.291432e-10  bound 8.657651e-02  ratio 6.70391e+08  ok
+random    try 3787                         stored error 1.627750e-09  with 512 points 1.627750e-09  settled (1024 points) 1.627750e-09  bound 1.185886e+00  ratio 7.28543e+08  ok
+random    try 2099                         stored error 1.842352e-10  with 512 points 1.842348e-10  settled (1024 points) 1.842348e-10  bound 1.652337e-01  ratio 8.96865e+08  ok
+random    try 3491                         stored error 3.841728e-11  with 512 points 3.841786e-11  settled (1024 points) 3.841786e-11  bound 3.664507e-02  ratio 9.53855e+08  ok
+random    try 1516                         stored error 1.111060e-10  with 512 points 1.111062e-10  settled (1024 points) 1.111062e-10  bound 2.111654e-01  ratio 1.90057e+09  ok
+random    try 4516                         stored error 1.359807e-11  with 512 points 1.359809e-11  settled (1024 points) 1.359809e-11  bound 1.617920e-01  ratio 1.18981e+10  ok
+random    try 707                          stored error 2.583542e-11  with 512 points 2.583604e-11  settled (2048 points) 2.586409e-11  bound 4.142967e-02  ratio 1.60182e+09  ok
+end point Opt(OptStart#2_try6176)          stored error 6.206713e-05  with 512 points 6.206713e-05  settled (1024 points) 6.206713e-05  bound 5.947969e-03  ratio 95.8312  ok
+end point Opt(OptStart#1_try4312)          stored error 9.027321e-08  with 512 points 9.027321e-08  settled (1024 points) 9.027321e-08  bound 9.704973e-06  ratio 107.507  ok
+end point Opt(OptStart#LargeM_try3131)     stored error 3.126227e-06  with 512 points 3.126227e-06  settled (1024 points) 3.126227e-06  bound 3.625082e-04  ratio 115.957  ok
+end point Opt(OptStart#5_try140)           stored error 2.180945e-06  with 512 points 2.180945e-06  settled (1024 points) 2.180945e-06  bound 2.634234e-04  ratio 120.784  ok
+end point Opt(OptStart#4_try4171)          stored error 4.769984e-05  with 512 points 4.769984e-05  settled (1024 points) 4.769984e-05  bound 6.493759e-03  ratio 136.138  ok
+end point Opt(OptStart#3_try5879)          stored error 4.746801e-05  with 512 points 4.746801e-05  settled (1024 points) 4.746801e-05  bound 6.989383e-03  ratio 147.244  ok
+end point Opt(OptStart#HighJ_try4168)      stored error 1.034268e-03  with 512 points 1.034268e-03  settled (1024 points) 1.034268e-03  bound 5.296964e-01  ratio 512.146  ok
+near 0    Claude, near delta=0             stored error 6.182395e-04  with 512 points 6.182395e-04  settled (1024 points) 6.182395e-04  bound 7.579026e-01  ratio 1225.9  ok
+near 0    Claude, near delta=0             stored error 1.254150e-06  with 512 points 1.254150e-06  settled (1024 points) 1.254150e-06  bound 8.001193e-03  ratio 6379.77  ok
+near 0    Claude, near delta=0             stored error 1.296854e-04  with 512 points 1.296854e-04  settled (1024 points) 1.296854e-04  bound 1.098648e+00  ratio 8471.64  ok
+near 0    Claude, near delta=0             stored error 1.242612e-04  with 512 points 1.242612e-04  settled (1024 points) 1.242612e-04  bound 1.689067e-01  ratio 1359.29  ok
+near 0    Claude, near delta=0             stored error 1.698340e-07  with 512 points 1.698340e-07  settled (1024 points) 1.698340e-07  bound 1.612575e-03  ratio 9495.01  ok
+near 0    Claude, near delta=0             stored error 8.387833e-09  with 512 points 4.153368e-06  settled (4096 points) 8.387833e-09  bound 1.454906e-03  ratio 173454  ok
+near 0    Claude, near delta=0             stored error 5.850982e-06  with 512 points 5.850982e-06  settled (1024 points) 5.850982e-06  bound 2.910591e-01  ratio 49745.3  ok
+near 0    Claude, near delta=0             stored error 3.657027e-08  with 512 points 3.657027e-08  settled (1024 points) 3.657027e-08  bound 3.898813e-05  ratio 1066.12  ok
+near 0    Claude, near delta=0             stored error 1.672725e-04  with 512 points 1.672725e-04  settled (1024 points) 1.672725e-04  bound 8.697209e-01  ratio 5199.43  ok
+near 0    Claude, near delta=0             stored error 9.905824e-05  with 512 points 9.905824e-05  settled (1024 points) 9.905824e-05  bound 9.886583e-02  ratio 998.058  ok
+near 0    Claude, near delta=0             stored error 3.667271e-06  with 512 points 3.667271e-06  settled (1024 points) 3.667271e-06  bound 1.273976e-02  ratio 3473.91  ok
+near 0    Claude, near delta=0             stored error 5.599932e-05  with 512 points 5.599932e-05  settled (1024 points) 5.599932e-05  bound 4.325201e-02  ratio 772.367  ok
+near 0    Claude, near delta=0             stored error 1.589556e-07  with 512 points 1.589556e-07  settled (1024 points) 1.589556e-07  bound 6.386698e-04  ratio 4017.91  ok
+near 0    Claude, near delta=0             stored error 1.685003e-08  with 512 points 1.685003e-08  settled (1024 points) 1.685003e-08  bound 4.115384e-05  ratio 2442.36  ok
+near 0    Claude, near delta=0             stored error 5.833815e-05  with 512 points 5.833815e-05  settled (1024 points) 5.833815e-05  bound 4.582176e-02  ratio 785.451  ok
+near 0    Claude, near delta=0             stored error 1.389935e-04  with 512 points 1.389935e-04  settled (1024 points) 1.389935e-04  bound 2.583991e-01  ratio 1859.07  ok
+near 0    Claude, near delta=0             stored error 2.094031e-04  with 512 points 2.094031e-04  settled (1024 points) 2.094031e-04  bound 1.381728e-01  ratio 659.841  ok
+near 0    Claude, near delta=0             stored error 1.322783e-07  with 512 points 1.322783e-07  settled (1024 points) 1.322783e-07  bound 9.032019e-04  ratio 6828.04  ok
+near 0    Claude, near delta=0             stored error 1.046138e-04  with 512 points 1.046138e-04  settled (1024 points) 1.046138e-04  bound 1.489691e-01  ratio 1423.99  ok
+near 0    Claude, near delta=0             stored error 1.566007e-05  with 512 points 1.566007e-05  settled (1024 points) 1.566007e-05  bound 3.411831e+00  ratio 217868  ok
+near 0    Claude, near delta=0             stored error 2.088479e-04  with 512 points 2.088479e-04  settled (1024 points) 2.088479e-04  bound 1.852979e-01  ratio 887.239  ok
+near 0    Claude, near delta=0             stored error 3.463103e-05  with 512 points 3.463103e-05  settled (1024 points) 3.463103e-05  bound 5.801334e-02  ratio 1675.18  ok
+near 0    Claude, near delta=0             stored error 1.367508e-05  with 512 points 1.367508e-05  settled (1024 points) 1.367508e-05  bound 1.286166e-02  ratio 940.518  ok
+near 0    Claude, near delta=0             stored error 2.082702e-04  with 512 points 2.082702e-04  settled (1024 points) 2.082702e-04  bound 3.199011e-01  ratio 1535.99  ok
+near 0    Claude, near delta=0             stored error 5.129905e-08  with 512 points 5.129905e-08  settled (1024 points) 5.129905e-08  bound 2.981054e-05  ratio 581.113  ok
+near 0    Claude, near delta=0             stored error 5.675375e-10  with 512 points 5.675375e-10  settled (1024 points) 5.675375e-10  bound 2.273725e-06  ratio 4006.3  ok
+near 0    Claude, near delta=0             stored error 2.046032e-07  with 512 points 2.046032e-07  settled (1024 points) 2.046032e-07  bound 1.165007e-04  ratio 569.398  ok
+near 0    Claude, near delta=0             stored error 3.470155e-07  with 512 points 3.470154e-07  settled (1024 points) 3.470154e-07  bound 1.525899e-04  ratio 439.721  ok
+near 0    Claude, near delta=0             stored error 1.894465e-06  with 512 points 1.894465e-06  settled (1024 points) 1.894465e-06  bound 9.589418e-04  ratio 506.181  ok
+near 0    Claude, near delta=0             stored error 1.832824e-06  with 512 points 1.832824e-06  settled (1024 points) 1.832824e-06  bound 7.702170e-04  ratio 420.235  ok
+near 0    Claude, near delta=0             stored error 9.626553e-08  with 512 points 9.626805e-08  settled (2048 points) 9.626553e-08  bound 5.271123e-02  ratio 547561  ok
+near 0    Claude, near delta=0             stored error 9.654443e-06  with 512 points 9.654447e-06  settled (2048 points) 9.654443e-06  bound 3.585339e-01  ratio 37136.7  ok
+near 0    Claude, near delta=0             stored error 3.293108e-06  with 512 points 3.293108e-06  settled (1024 points) 3.293108e-06  bound 4.195864e-03  ratio 1274.13  ok
+near 0    Claude, near delta=0             stored error 2.171789e-11  with 512 points 2.171789e-11  settled (1024 points) 2.171789e-11  bound 4.778105e-09  ratio 220.008  ok
+near 0    Claude, near delta=0             stored error 1.310348e-06  with 512 points 1.310348e-06  settled (1024 points) 1.310348e-06  bound 3.536517e-04  ratio 269.891  ok
+near 0    Claude, near delta=0             stored error 2.055937e-08  with 512 points 2.055937e-08  settled (1024 points) 2.055937e-08  bound 6.082138e-06  ratio 295.833  ok
+near 0    Claude, near delta=0             stored error 6.385081e-06  with 512 points 6.385081e-06  settled (1024 points) 6.385081e-06  bound 1.745004e-02  ratio 2732.94  ok
+near 0    Claude, near delta=0             stored error 9.585731e-07  with 512 points 9.585731e-07  settled (1024 points) 9.585731e-07  bound 1.339384e+00  ratio 1.39727e+06  ok
+near 0    Claude, near delta=0             stored error 2.047411e-04  with 512 points 2.047411e-04  settled (1024 points) 2.047411e-04  bound 6.448085e-01  ratio 3149.38  ok
+near 0    Claude, near delta=0             stored error 2.406793e-05  with 512 points 2.406793e-05  settled (1024 points) 2.406793e-05  bound 2.493458e-02  ratio 1036.01  ok
+near 0    Claude, near delta=0             stored error 3.227336e-05  with 512 points 3.227336e-05  settled (1024 points) 3.227336e-05  bound 1.092198e-01  ratio 3384.21  ok
+near 0    Claude, near delta=0             stored error 8.145411e-06  with 512 points 8.145411e-06  settled (1024 points) 8.145411e-06  bound 1.797430e-02  ratio 2206.68  ok
+near 0    Claude, near delta=0             stored error 1.259496e-07  with 512 points 1.259497e-07  settled (1024 points) 1.259497e-07  bound 3.585728e-03  ratio 28469.5  ok
+near 0    Claude, near delta=0             stored error 2.253889e-07  with 512 points 2.253889e-07  settled (1024 points) 2.253889e-07  bound 8.049801e-05  ratio 357.152  ok
+near 0    Claude, near delta=0             stored error 4.640176e-08  with 512 points 4.640176e-08  settled (1024 points) 4.640176e-08  bound 2.846511e-05  ratio 613.449  ok
+near 0    Claude, near delta=0             stored error 9.338153e-08  with 512 points 9.338153e-08  settled (1024 points) 9.338153e-08  bound 5.387463e-04  ratio 5769.3  ok
+near 0    Claude, near delta=0             stored error 3.016355e-05  with 512 points 3.016355e-05  settled (1024 points) 3.016355e-05  bound 3.903880e-01  ratio 12942.4  ok
+near 0    Claude, near delta=0             stored error 1.093094e-04  with 512 points 1.093094e-04  settled (1024 points) 1.093094e-04  bound 5.326229e-02  ratio 487.262  ok
+near 0    Claude, near delta=0             stored error 4.349920e-05  with 512 points 4.349920e-05  settled (1024 points) 4.349920e-05  bound 2.456957e-02  ratio 564.828  ok
+near 0    Claude, near delta=0             stored error 6.353097e-06  with 512 points 6.353097e-06  settled (1024 points) 6.353097e-06  bound 9.247494e-03  ratio 1455.59  ok
+near 0    Claude, near delta=0             stored error 5.913265e-06  with 512 points 5.913265e-06  settled (1024 points) 5.913265e-06  bound 3.007890e-03  ratio 508.668  ok
+near 0    Claude, near delta=0             stored error 6.670823e-07  with 512 points 6.670823e-07  settled (1024 points) 6.670823e-07  bound 2.303612e-04  ratio 345.326  ok
+near 0    Claude, near delta=0             stored error 1.887794e-05  with 512 points 1.887794e-05  settled (1024 points) 1.887794e-05  bound 1.940113e-02  ratio 1027.71  ok
+near 0    Claude, near delta=0             stored error 1.719459e-04  with 512 points 1.719459e-04  settled (1024 points) 1.719459e-04  bound 1.558826e-01  ratio 906.58  ok
+near 0    Claude, near delta=0             stored error 1.460395e-05  with 512 points 1.460395e-05  settled (1024 points) 1.460395e-05  bound 1.133946e-01  ratio 7764.65  ok
+near 0    Claude, near delta=0             stored error 5.293063e-07  with 512 points 5.293063e-07  settled (1024 points) 5.293063e-07  bound 1.004310e-03  ratio 1897.41  ok
+near 0    Claude, near delta=0             stored error 1.350225e-04  with 512 points 1.350225e-04  settled (1024 points) 1.350225e-04  bound 1.537060e-01  ratio 1138.37  ok
+near 0    Claude, near delta=0             stored error 1.137807e-05  with 512 points 1.137807e-05  settled (1024 points) 1.137807e-05  bound 3.359658e-02  ratio 2952.75  ok
+near 0    Claude, near delta=0             stored error 3.305790e-06  with 512 points 3.305790e-06  settled (1024 points) 3.305790e-06  bound 1.773741e-02  ratio 5365.56  ok
+near 0    Claude, near delta=0             stored error 2.872994e-07  with 512 points 2.872994e-07  settled (1024 points) 2.872994e-07  bound 1.856254e-03  ratio 6461.04  ok
+
+settings: {'random': 310, 'end point': 7, 'near 0': 60};  failing a test or not computed: 0;  smallest ratio of bound to true error: {'random': '146.46', 'end point': '95.831', 'near 0': '220.01'}
+smallest |E/y0| at a sample point: 0.9282
+stored errors off by more than 1%: 7
+  try 4971   stored 7.0891e-05  recomputed with 512 points 7.0890e-05  settled 2.0008e-08  bound 7.2481e-02
+  try 348    stored 1.4420e-08  recomputed with 512 points 1.4410e-08  settled 4.2071e-12  bound 2.6994e-02
+  try 5560   stored 1.0394e-07  recomputed with 512 points 1.0396e-07  settled 6.5671e-10  bound 8.0758e-01
+  try 3308   stored 1.8517e-04  recomputed with 512 points 1.8522e-04  settled 1.2666e-06  bound 1.9511e+00
+  try 936    stored 1.8053e-07  recomputed with 512 points 1.8049e-07  settled 4.4236e-09  bound 2.0897e-01
+  try 3887   stored 1.1566e-06  recomputed with 512 points 1.1565e-06  settled 1.0278e-06  bound 1.2665e-02
+  try 5596   stored 5.4855e-07  recomputed with 512 points 5.4856e-07  settled 5.8320e-07  bound 1.0961e+00
+
+other loops for c = 0.5, beta = 1, m = 20, delta = 0
+  (-0.408, 0.472, -0.072)  I0+I2+I4 -0.021183367634  changed by 0.0e+00   Theta -0.021441706143  changed by +0.00e+00   true error 2.583385e-04  bound 0.119625  ok
+  (-0.40, 0.45, -0.07)  I0+I2+I4 -0.021183367634  changed by 2.9e-70   Theta -0.021441706228  changed by -8.47e-11   true error 2.583386e-04  bound 0.152401  ok
+  (-0.45, 0.47, -0.06)  I0+I2+I4 -0.021183367634  changed by 6.8e-69   Theta -0.021441705730  changed by +4.13e-10   true error 2.583381e-04  bound 0.142703  ok
+  (-0.35, 0.45, -0.08)  I0+I2+I4 -0.021183367634  changed by 5.8e-66   Theta -0.021441706252  changed by -1.09e-10   true error 2.583386e-04  bound 0.341597  ok
+  (-0.42, 0.50, -0.05)  I0+I2+I4 -0.021183367634  changed by 4.1e-69   Theta -0.021441705765  changed by +3.78e-10   true error 2.583381e-04  bound 0.132064  ok

@@ -1,0 +1,35 @@
+== python check_h6_curve.py
+Exact largest value on C: turning points merged -0.970147, turning points far apart -0.880194
+Parabola model, computed:
+  parabola a=1e-06                             x0 0.00100  largest Re xi on C -0.970147 at 0.8100+0.8100i  must be below 0.000000  C ends: far at 34.014+34.014i (Re xi -1.16e+03)  self-check 1e-06  CRITERION MET
+  parabola a=0.02                              x0 0.14142  largest Re xi on C -0.962628 at 0.8232+0.7975i  must be below 0.000000  C ends: far at 34.015+34.014i (Re xi -1.16e+03)  self-check 1e-06  CRITERION MET
+  parabola a=0.1                               x0 0.31623  largest Re xi on C -0.938907 at 0.8795+0.7543i  must be below 0.000000  C ends: far at 33.963+33.954i (Re xi -1.15e+03)  self-check 1e-06  CRITERION MET
+  parabola a=0.3                               x0 0.54772  largest Re xi on C -0.909742 at 1.0191+0.6876i  must be below 0.000000  C ends: far at 34.072+34.048i (Re xi -1.16e+03)  self-check 1e-06  CRITERION MET
+  parabola a=1                                 x0 1.00000  largest Re xi on C -0.889134 at 1.3846+0.5991i  must be below 0.000000  C ends: far at 33.978+33.904i (Re xi -1.15e+03)  self-check 1e-06  CRITERION MET
+  parabola a=3                                 x0 1.73205  largest Re xi on C -0.882835 at 2.0488+0.5165i  must be below 0.000000  C ends: far at 34.055+33.856i (Re xi -1.15e+03)  self-check 1e-06  CRITERION MET
+  parabola a=10                                x0 3.16228  largest Re xi on C -0.880823 at 3.4185+0.4308i  must be below 0.000000  C ends: far at 34.262+33.686i (Re xi -1.15e+03)  self-check 1e-06  CRITERION MET
+  parabola a=100                               x0 10.00000  largest Re xi on C -0.880227 at 10.1728+0.2972i  must be below 0.000000  C ends: far at 35.942+31.869i (Re xi -1.11e+03)  self-check 1e-06  CRITERION MET
+The nine cases:
+  c=0.5 beta=1 m=20 delta=0                    x0 0.03520  largest Re xi on C -0.973088 at 0.1823+0.1792i  must be below -0.010592  C ends: far at 0.097+8.004i (Re xi -4.21e+30)  self-check 1e-06  CRITERION MET
+  c=0.5 beta=1 m=40 delta=0                    x0 0.01766  largest Re xi on C -0.972219 at 0.1286+0.1275i  must be below -0.005472  C ends: far at 0.097+8.006i (Re xi -8.77e+30)  self-check 1e-06  CRITERION MET
+  c=0.5 beta=1 m=80 delta=0                    x0 0.00884  largest Re xi on C -0.971354 at 0.0908+0.0904i  must be below -0.002755  C ends: far at 0.097+8.002i (Re xi -1.64e+31)  self-check 1e-06  CRITERION MET
+  c=0.5 beta=1 m=160 delta=0                   x0 0.00442  largest Re xi on C -0.970794 at 0.0641+0.0640i  must be below -0.001380  C ends: far at 0.097+8.002i (Re xi -3.25e+31)  self-check 1e-06  CRITERION MET
+  c=1 beta=1 m=40 delta=0                      x0 0.01764  largest Re xi on C -0.971448 at 0.1092+0.1059i  must be below -0.005834  C ends: far at 0.097+8.005i (Re xi -1.71e+31)  self-check 1e-06  CRITERION MET
+  c=1 beta=1 m=80 delta=0                      x0 0.00883  largest Re xi on C -0.971211 at 0.0767+0.0756i  must be below -0.003009  C ends: far at 0.097+8.003i (Re xi -3.34e+31)  self-check 1e-06  CRITERION MET
+  c=1 beta=1 m=160 delta=0                     x0 0.00442  largest Re xi on C -0.970792 at 0.0540+0.0536i  must be below -0.001515  C ends: far at 0.097+8.004i (Re xi -6.75e+31)  self-check 1e-06  CRITERION MET
+  c=0.5 beta=1 m=80 delta=152.8                x0 0.15809  largest Re xi on C -0.885892 at 0.1967+0.0627i  must be below 0.000000  C ends: far at 0.097+8.000i (Re xi -1.57e+31)  self-check 1e-06  CRITERION MET
+  c=1 beta=1 m=80 delta=216.1                  x0 0.13303  largest Re xi on C -0.885882 at 0.1653+0.0516i  must be below 0.000000  C ends: far at 0.097+8.004i (Re xi -3.31e+31)  self-check 1e-06  CRITERION MET
+9 s
+
+== python check_h6_curve.py random 300
+surfaces 300, no turning point 0 | criterion met 300, not decided 0 | first curve enough 300
+largest Re xi on C: from -1.0866 to -0.5733 | must be below: from -0.1362 to 0 | smallest margin 0.5733 | worst self-check 1e-06 | ends {'far': 271, 'zero of g^2': 16, 'zero of Q': 13}
+218 s
+
+== python check_h6_curve.py grid
+surfaces 81, no turning point 0 | criterion met 81, not decided 0 | first curve enough 78
+largest Re xi on C: from -18.6529 to -0.8474 | must be below: from -1.2273 to 0 | smallest margin 0.3671 | worst self-check 2e-06 | ends {'far': 75, 'zero of Q': 6}
+  c=3 beta=1 m=5 delta=1.93507                 x0 0.14247  largest Re xi on C -11.361774 at 0.0613+0.0751i  must be below -0.896869  C ends: zero of Q at 0.045+0.177i (Re xi -1.36e+10)  self-check 2e-06  CRITERION MET (second search)
+  c=3 beta=2 m=5 delta=1.46186                 x0 0.13186  largest Re xi on C -15.323988 at 0.0558+0.0748i  must be below -1.104479  C ends: zero of Q at 0.043+0.171i (Re xi -6.04e+10)  self-check 2e-06  CRITERION MET (second search)
+  c=3 beta=3 m=5 delta=1.16388                 x0 0.12453  largest Re xi on C -18.652919 at 0.0520+0.0742i  must be below -1.227331  C ends: zero of Q at 0.042+0.167i (Re xi -1.25e+11)  self-check 2e-06  CRITERION MET (second search)
+79 s

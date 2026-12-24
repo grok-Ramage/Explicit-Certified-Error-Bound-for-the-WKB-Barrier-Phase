@@ -1,0 +1,31 @@
+=== B1 Comparison (certify_bound.py vs SQ2_output_b1_b3.txt & B4) ===
+  wind(Q)             : overlap=True | ref=[2.0000000000000 +/- 3e-18] | ours=[2.0000000000000 +/- 3.01e-16]
+  wind(g^2)           : overlap=True | ref=[+/- 4.32e-56] | ours=[+/- 1.09e-46]
+  wind(r)             : overlap=True | ref=[+/- 6.88e-57] | ours=[+/- 1.70e-47]
+  E/y0 at x+          : overlap=True | ref=[1.0002123715923 +/- 3.13e-15] | ours=[1.0002123715923 +/- 3.14e-15]
+  t1 sign change      : overlap=True | ref=[0.714 +/- 8.36e-4] | ours=[0.714 +/- 8.36e-4]
+  J1 upper vs our [lo,hi]: ref=[0.0001919488898 +/- 4.11e-14] in our [lo,hi]? True
+  J2 upper vs our [lo,hi]: ref=[1.362101674e-6 +/- 1.09e-16] in our [lo,hi]? True
+  S = I0+I2+I4        : overlap=True | ref=[-0.00551016162418 +/- 9.44e-15] | ours=[-0.0055101616 +/- 8.55e-11]
+  B upper: ref=[9.666931486e-5 +/- 2.63e-15] <= our B_upper=0.000109726352? True
+  Theta_G range       : overlap=True | ref=[-0.006 +/- 5.87e-4] | ours=[-0.006 +/- 6.00e-4]
+  B4 exact Theta_G    : overlap=True | ref=[-0.006 +/- 5.87e-4] | ours=[-0.0055104884493713 +/- 9.92e-18]
+  min|E| lower bounds: ref >= [26.5399 +/- 1.71e-5], ours >= 35.6885 (both valid lower bounds)
+
+=== B2 Comparison (certify_bound.py vs SQ2_output_b1_b3.txt) ===
+  wind(Q)             : overlap=True | ref=[2.0000000000000 +/- 3e-18] | ours=[2.0000000000000 +/- 3.01e-16]
+  wind(g^2)           : overlap=True | ref=[+/- 3.12e-55] | ours=[+/- 2.53e-46]
+  wind(r)             : overlap=True | ref=[+/- 2.71e-56] | ours=[+/- 2.63e-47]
+  E/y0 at x+          : overlap=True | ref=[1.0004208255110 +/- 1.30e-14] | ours=[1.0004208255110 +/- 1.30e-14]
+  t1 sign change      : overlap=True | ref=[0.59 +/- 2.12e-3] | ours=[0.59 +/- 2.12e-3]
+  J1 upper vs our [lo,hi]: ref=[0.08231516576 +/- 2.37e-12] in our [lo,hi]? True
+  J2 upper vs our [lo,hi]: ref=[4.289980141e-5 +/- 1.94e-15] in our [lo,hi]? True
+  S = I0+I2+I4        : overlap=True | ref=[-0.01166854694050 +/- 4.51e-15] | ours=[-0.01166855 +/- 5.88e-9]
+  B upper: ref=[0.04386778583 +/- 1.23e-12] <= our B_upper=0.045348308? True
+  Theta_G range       : overlap=True | ref=[+/- 0.0556] | ours=[+/- 0.0571]
+  min|E| lower bounds: ref >= [5.39955 +/- 7.82e-7], ours >= 16.2169 (both valid lower bounds)
+
+=== B3 Comparison ===
+  certify_bound.py B3 ok=False why=H5 not proved: J1 <= [4.60639 +/- 4.52e-6], J2 <= [0.00282029 +/- 4.89e-9]
+
+ALL C3 OVERLAP CHECKS PASSED!

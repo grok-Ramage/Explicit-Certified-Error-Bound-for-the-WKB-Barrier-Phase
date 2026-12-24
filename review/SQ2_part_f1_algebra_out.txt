@@ -1,0 +1,26 @@
+=== Check 1: y_k = m^(1-k) p_k ===
+  k=0: y_0 - m^(1) p_0 = 0
+  k=1: y_1 - m^(0) p_1 = 0
+  k=2: y_2 - m^(-1) p_2 = 0
+  k=3: y_3 - m^(-2) p_3 = 0
+  k=4: y_4 - m^(-3) p_4 = 0
+
+=== Check 2: (p2/p0)' + 2 p3 ===
+  (p2/p0)' + 2 p3 = 0
+
+=== Check 3: rho - eps^2 R (abstract recursion level, exact rational) ===
+  numerator(rho - eps^2 R) = 0
+  (1 + eps u) - F/p0 = 0
+
+=== Check 4: Series expansion in eps around eps = 0 ===
+  coeff of eps^(-1) in rho: 0
+  coeff of eps^(0)  in rho: 0
+  coeff of eps^(1)  in rho: 0
+  coeff of eps^(2)  in (rho - eps^2 R): 0
+  coeff of eps^(3)  in (rho - eps^2 R): 0
+
+=== Check 5: R at eps = 0 (regularity at eps = 0) ===
+  R(eps=0) = (6*P0(s)*P2(s)*P4(s) + 3*P0(s)*P3(s)**2 - 3*P1(s)**2*P4(s) - 3*P1(s)*Derivative(P4(s), s) + P2(s)**3 - Derivative(P4(s), (s, 2))/2)/P0(s)
+  Denominator of b1: eps*(eps*P4(s) + P2(s)) + P0(s)
+  Denominator of R: 4*(eps**2*P4(s) + eps*P2(s) + P0(s))**2
+  Denominator of R/F: 4*(eps**2*P4(s) + eps*P2(s) + P0(s))**3

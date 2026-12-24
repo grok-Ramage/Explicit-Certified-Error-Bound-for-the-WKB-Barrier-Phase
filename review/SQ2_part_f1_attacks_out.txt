@@ -1,0 +1,69 @@
+=== F1.7: Standalone single-range timings (7-arg CLI) ===
+[F1.7 c=0.5 m>=20 (1 range)] (11.21s, rc=0)
+  STDOUT: c=0.5 beta=1 delta=0 loop=(-0.408, 0.472, -0.072), every real m from 20 to inf | PROVED: H1-H6 hold.  E/y0 at x+ [1.00 +/- 4.75e-3]   sign change of h in t in [0.71 +/- 4.84e-3]   |E|/m >= 4.4508e-1 | m^5 J1, m^5 J3 <= 8.3418e5   m^5 J2, m^5 J4 <= 1.0069e4   error <= C/m^5 with C = 5.2099e5   pieces 188
+  STDERR: 11.1 s
+[F1.7 c=1 m>=40 (1 range)] (14.89s, rc=0)
+  STDOUT: c=1 beta=1 delta=0 loop=(-0.672, 0.670, -0.011), every real m from 40 to inf | PROVED: H1-H6 hold.  E/y0 at x+ [1.000 +/- 7.87e-4]   sign change of h in t in [0.59 +/- 2.12e-3]   |E|/m >= 3.9957e-1 | m^5 J1, m^5 J3 <= 1.0389e7   m^5 J2, m^5 J4 <= 5.3943e3   error <= C/m^5 with C = 5.6210e6   pieces 239
+  STDERR: 14.8 s
+
+=== F1.6(1): Ranges where H5 fails ===
+[H5-fail c=1 m in [20, inf)] (15.17s, rc=0)
+  STDOUT: c=1 beta=1 delta=0 loop=(-0.672, 0.670, -0.011), every real m from 20 to inf | NOT PROVED: H5 not proved: J1 <= [6019.79 +/- 4.15e-3], J2 <= [0.00357162 +/- 2.92e-9]
+  STDERR: 15.1 s
+[H5-fail c=1 m in [20, 25]] (15.41s, rc=0)
+  STDOUT: c=1 beta=1 delta=0 loop=(-0.672, 0.670, -0.011), every real m from 20 to 25 | NOT PROVED: H5 not proved: J1 <= [5.38027 +/- 4.01e-6], J2 <= [0.00300387 +/- 3.75e-9]
+  STDERR: 15.3 s
+[H5-fail c=0.5 m in [10, inf)] (61.91s, rc=0)
+  STDOUT: c=0.5 beta=1 delta=0 loop=(-0.408, 0.472, -0.072), every real m from 10 to inf | NOT PROVED: h and h' both undecided near t = 1.34159
+  STDERR: 61.8 s
+[H5-fail c=0.5 m in [10, 15]] (12.35s, rc=0)
+  STDOUT: c=0.5 beta=1 delta=0 loop=(-0.408, 0.472, -0.072), every real m from 10 to 15 | NOT PROVED: H5 not proved: J1 <= [2.77427e+5 +/- 0.215], J2 <= [0.251852 +/- 4.60e-7]
+  STDERR: 12.3 s
+
+=== F1.6(2): Loops breaking H2, H4, or H6 ===
+[H2-fail large circle p0=0.5] (42.41s, rc=0)
+  STDOUT: c=0.5 beta=1 delta=0 loop=(0.5, 0, 0), every real m from 20 to inf | NOT PROVED: H1/H2: windings ['[+/- 2.99e-43]', '[6.0000 +/- 3e-9]', '[2.0000 +/- 3e-9]']
+  STDERR: 42.3 s
+[H2/Q(x+)-fail tiny circle p0=-3.0] (0.32s, rc=0)
+  STDOUT: c=0.5 beta=1 delta=0 loop=(-3.0, 0, 0), every real m from 20 to inf | NOT PROVED: leading term in denominator is not nonzero near t = 0.00000
+  STDERR: 0.2 s
+[H4-fail 3 sign changes (-0.85,0.30,0.45)] (9.28s, rc=0)
+  STDOUT: c=0.5 beta=1 delta=0 loop=(-0.85, 0.30, 0.45), every real m from 80 to inf | NOT PROVED: H4 not proved: signs of h do not change exactly once
+  STDERR: 9.2 s
+[H5/H6-fail tiny m in [0.5, 1]] (0.33s, rc=0)
+  STDOUT: c=0.5 beta=1 delta=0 loop=(-0.408, 0.472, -0.072), every real m from 0.5 to 1 | NOT PROVED: leading term in denominator is not nonzero near t = 0.00000
+  STDERR: 0.3 s
+
+=== F1.6(3): Extreme / degenerate / invalid ranges and parameters ===
+[Very wide range m in [1, inf)] (0.34s, rc=0)
+  STDOUT: c=0.5 beta=1 delta=0 loop=(-0.408, 0.472, -0.072), every real m from 1 to inf | NOT PROVED: leading term in denominator is not nonzero near t = 0.00000
+  STDERR: 0.3 s
+[Degenerate point range m in [20, 20]] (16.64s, rc=0)
+  STDOUT: c=0.5 beta=1 delta=0 loop=(-0.408, 0.472, -0.072), every real m from 20 to 20 | PROVED: H1-H6 hold.  E/y0 at x+ [1.0033 +/- 4.47e-5]   sign change of h in t in [0.71 +/- 4.84e-3]   |E|/m >= 4.5334e-1 | m^5 J1, m^5 J3 <= 6.5220e5   m^5 J2, m^5 J4 <= 8.1035e3   error <= C/m^5 with C = 3.8790e5   pieces 246
+  STDERR: 16.6 s
+[Invalid m_lo=0] (0.08s, rc=1)
+  STDERR: ValueError: need 0 < m_lo <= m_hi
+[Invalid m_lo=-20] (0.08s, rc=1)
+  STDERR: ValueError: need 0 < m_lo <= m_hi
+[Invalid m_lo > m_hi] (0.08s, rc=1)
+  STDERR: ValueError: need 0 < m_lo <= m_hi
+[Invalid c=-0.5] (0.08s, rc=1)
+  STDERR: ValueError: need c > 0, beta > 0 and 0 <= e0 <= e1, e1 > 0
+[Invalid beta=0] (0.08s, rc=1)
+  STDERR: ValueError: need c > 0, beta > 0 and 0 <= e0 <= e1, e1 > 0
+[Invalid m_hi=INF] (0.08s, rc=1)
+  STDERR: ValueError: not a plain decimal number: 'INF'
+[Invalid m_lo=1e2] (0.08s, rc=1)
+  STDERR: ValueError: not a plain decimal number: '1e2'
+
+=== F1.6(4): Planted-mistake tests on temporary copy SQ2_part_f1_planted.py ===
+[Planted A: wrong OLD patch string] (0.06s, rc=1)
+  STDERR: ModuleNotFoundError: No module named 'certify_bound_v2'
+[Planted B: drop b*b/4 in R] (0.06s, rc=1)
+  STDERR: ModuleNotFoundError: No module named 'certify_bound_v2'
+[Planted C: drop Taylor remainder in spread()] (0.06s, rc=1)
+  STDERR: ModuleNotFoundError: No module named 'certify_bound_v2'
+[Planted D: use s.ec instead of s.eps in wkb()] (0.06s, rc=1)
+  STDERR: ModuleNotFoundError: No module named 'certify_bound_v2'
+
+Done F1.6 & F1.7.

@@ -1,0 +1,57 @@
+SQ1 H6-failure search starting | Seed: 20261223
+Searching for simple symmetric closed curves enclosing 0 meeting H1-H4 with E(x_+)/y0(x_+) < 0
+
+=== FAMILY: exp3 (6.15s) ===
+  Stats: {'tried': 1500, 'no_interval': 18, 'h6_neg_tested': 1482, 'h123_pass': 602, 'h4_pass_512': 0, 'mp50_genuine': 0}
+  H4 turning-point count histogram (among H1-H3 & H6<0 passes): {8: 136, 12: 46, 16: 274, 20: 1, 24: 114, 32: 27, 40: 3, 48: 1}
+  Top reasons: {'H1': 879, 'H4_ntp=16': 274, 'H4_ntp=8': 136, 'H4_ntp=24': 114, 'H4_ntp=12': 46, 'H4_ntp=32': 27, 'H4_ntp=40': 3, 'H4_ntp=48': 1}
+
+=== FAMILY: exp5 (6.02s) ===
+  Stats: {'tried': 1500, 'no_interval': 18, 'h6_neg_tested': 1482, 'h123_pass': 565, 'h4_pass_512': 0, 'mp50_genuine': 0}
+  H4 turning-point count histogram (among H1-H3 & H6<0 passes): {8: 64, 12: 33, 16: 190, 20: 20, 24: 157, 28: 1, 32: 57, 36: 1, 40: 25, 48: 12, 56: 2, 64: 3}
+  Top reasons: {'H1': 909, 'H4_ntp=16': 190, 'H4_ntp=24': 157, 'H4_ntp=8': 64, 'H4_ntp=32': 57, 'H4_ntp=12': 33, 'H4_ntp=40': 25, 'H4_ntp=20': 20}
+
+=== FAMILY: superellipse (6.26s) ===
+  Stats: {'tried': 1500, 'no_interval': 14, 'h6_neg_tested': 1486, 'h123_pass': 605, 'h4_pass_512': 0, 'mp50_genuine': 0}
+  H4 turning-point count histogram (among H1-H3 & H6<0 passes): {8: 132, 12: 40, 16: 314, 24: 86, 32: 28, 40: 5}
+  Top reasons: {'H1': 881, 'H4_ntp=16': 314, 'H4_ntp=8': 132, 'H4_ntp=24': 86, 'H4_ntp=12': 40, 'H4_ntp=32': 28, 'H4_ntp=40': 5}
+
+=== FAMILY: pinched_polar (5.54s) ===
+  Stats: {'tried': 1500, 'no_interval': 19, 'h6_neg_tested': 1481, 'h123_pass': 353, 'h4_pass_512': 0, 'mp50_genuine': 0}
+  H4 turning-point count histogram (among H1-H3 & H6<0 passes): {8: 48, 12: 10, 16: 75, 20: 5, 24: 85, 28: 5, 32: 62, 36: 4, 40: 31, 44: 5, 48: 14, 56: 7, 64: 2}
+  Top reasons: {'H1': 1104, 'H4_ntp=24': 85, 'H4_ntp=16': 75, 'H4_ntp=32': 62, 'H4_ntp=8': 48, 'H4_ntp=40': 31, 'H2': 24, 'H4_ntp=48': 14}
+
+=== FAMILY: fourier_xy (7.58s) ===
+  Stats: {'tried': 1500, 'no_interval': 18, 'h6_neg_tested': 1482, 'h123_pass': 530, 'h4_pass_512': 0, 'mp50_genuine': 0}
+  H4 turning-point count histogram (among H1-H3 & H6<0 passes): {8: 82, 12: 41, 16: 226, 20: 4, 24: 121, 28: 1, 32: 41, 40: 10, 48: 3, 56: 1}
+  Top reasons: {'H1': 740, 'H4_ntp=16': 226, 'NOT_SIMPLE': 210, 'H4_ntp=24': 121, 'H4_ntp=8': 82, 'H4_ntp=32': 41, 'H4_ntp=12': 41, 'H4_ntp=40': 10}
+
+============================================================
+TOTAL GENUINE H1-H4 LOOPS WITH H6 < 0 VERIFIED AT 50 DIGITS: 0
+Total H6-search runtime: 31.55s
+
+============================================================
+PHASE 2: TARGETED DUAL-FLIP SEARCH (E(x_+)/y0(x_+) < 0 AND E(i y_+)/y0(i y_+) < 0)
+============================================================
+
+=== PHASE 2 FAMILY: exp3 (4.97s) ===
+  Stats: {'tried': 1000, 'both_intervals': 166, 'h123_pass': 166, 'h4_pass_512': 0, 'mp50_genuine': 0}
+  H4 turning-point count histogram: {12: 159, 20: 7}
+
+=== PHASE 2 FAMILY: exp5 (4.96s) ===
+  Stats: {'tried': 1000, 'both_intervals': 179, 'h123_pass': 179, 'h4_pass_512': 0, 'mp50_genuine': 0}
+  H4 turning-point count histogram: {12: 121, 20: 44, 28: 12, 36: 2}
+
+=== PHASE 2 FAMILY: superellipse (4.90s) ===
+  Stats: {'tried': 1000, 'both_intervals': 154, 'h123_pass': 154, 'h4_pass_512': 0, 'mp50_genuine': 0}
+  H4 turning-point count histogram: {12: 148, 20: 6}
+
+=== PHASE 2 FAMILY: pinched_polar (4.93s) ===
+  Stats: {'tried': 1000, 'both_intervals': 173, 'h123_pass': 165, 'h4_pass_512': 0, 'mp50_genuine': 0}
+  H4 turning-point count histogram: {12: 100, 20: 51, 28: 13, 36: 1}
+
+=== PHASE 2 FAMILY: fourier_xy (5.20s) ===
+  Stats: {'tried': 1000, 'both_intervals': 180, 'h123_pass': 174, 'h4_pass_512': 0, 'mp50_genuine': 0}
+  H4 turning-point count histogram: {12: 151, 20: 23}
+
+PHASE 2 GENUINE H1-H4 LOOPS WITH H6 < 0 VERIFIED AT 50 DIGITS: 0 (24.96s)

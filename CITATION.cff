@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please credit: Thomas J. Ramage, with the AI systems Claude (Anthropic) and Grok (xAI)."
+title: "An explicit, certified error bound for the WKB barrier phase"
+type: software
+authors:
+  - family-names: Ramage
+    given-names: Thomas J.
+date-released: 2026-12-24
+repository-code: "https://github.com/grok-Ramage/Explicit-Certified-Error-Bound-for-the-WKB-Barrier-Phase"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "We prove an explicit error bound for the phase of a wave at the barrier of a throat-shaped surface of revolution. It covers waves that tunnel through the barrier and waves that pass above it; all certified cases are tunnelling cases. The bound compares an exact phase, defined with a loop in the complex plane, with its three-term WKB value, and is computed from that loop. On two surfaces, at depth δ = 0, one certified check covers every real m from 20 or 40 up, with an error of at most C/m⁵. Nine single cases are certified by two separately written interval-arithmetic programs, and 377 further settings gave no counterexample. No human expert has verified the proof yet, and we invite attempts to break it."
+keywords:
+  - WKB approximation
+  - error bound
+  - Liouville-Green
+  - interval arithmetic
+  - barrier phase
+preferred-citation:
+  type: unpublished
+  title: "An explicit, certified error bound for the WKB barrier phase"
+  authors:
+    - family-names: Ramage
+      given-names: Thomas J.
+  year: 2026
+  month: 12
+  url: "https://github.com/grok-Ramage/Explicit-Certified-Error-Bound-for-the-WKB-Barrier-Phase"
+  license: CC-BY-4.0
+  notes: "Preprint, not peer reviewed. With the AI systems Claude (Anthropic) and Grok (xAI), which did most of the technical work."

@@ -1,0 +1,19 @@
+outside the stated range
+   0.5 1 80 -10 -0.408 0.472 -0.072                               refused: need c > 0, beta > 0, m > 0 and delta >= 0 (0.0 s)
+   0.5 1 -80 0 -0.408 0.472 -0.072                                refused: need c > 0, beta > 0, m > 0 and delta >= 0 (0.0 s)
+   0.5 1 0 0 -0.408 0.472 -0.072                                  refused: need c > 0, beta > 0, m > 0 and delta >= 0 (0.0 s)
+   -0.5 1 80 0 -0.408 0.472 -0.072                                refused: need c > 0, beta > 0, m > 0 and delta >= 0 (0.0 s)
+   0.5 0 80 0 -0.408 0.472 -0.072                                 refused: need c > 0, beta > 0, m > 0 and delta >= 0 (0.0 s)
+not plain decimal numbers
+   0.5 +-1 80 0 -0.408 0.472 -0.072                               refused: not a plain decimal number: '+-1' (0.0 s)
+   0.5 1 80 1e-2 -0.408 0.472 -0.072                              refused: not a plain decimal number: '1e-2' (0.0 s)
+   0.5 1 80 '' -0.408 0.472 -0.072                                refused: not a plain decimal number: '' (0.0 s)
+   0.5 1 0x10 0 -0.408 0.472 -0.072                               refused: not a plain decimal number: '0x10' (0.0 s)
+only H4 fails: h changes sign 12 times (plain floating-point arithmetic finds nothing else wrong)
+   0.5 1 160 0 -0.815 0.279 0.32                                  refused: H4 not proved: signs of h do not change exactly once (6.1 s)
+   0.5 1 160 0 -0.982 0.032 0.182                                 refused: H4 not proved: signs of h do not change exactly once (3.7 s)
+   0.5 1 160 0 -0.848 0.275 0.308                                 refused: H4 not proved: signs of h do not change exactly once (6.4 s)
+   0.5 1 160 0 -0.892 0.212 0.315                                 refused: H4 not proved: signs of h do not change exactly once (6.5 s)
+H3 fails: a circle through a zero of E
+   0.5 1 80 0 -2.055237791044942159234 0 0                        refused: J too wide near t = 0.77265 (336.5 s)
+wrongly certified: 0

@@ -1,0 +1,58 @@
+c=0.5 beta=1 delta=0 loop=(-0.408, 0.472, -0.072), every real m from 20 to inf
+   PROVED: H1-H6 hold.  E/y0 at x+ [1.00 +/- 4.75e-3]   sign change of h in t in [0.71 +/- 4.84e-3]   |E|/m >= 4.4508e-1
+   m^5 J1, m^5 J3 <= 8.3418e5   m^5 J2, m^5 J4 <= 1.0069e4   error <= C/m^5 with C = 5.2099e5   pieces 188
+c=1 beta=1 delta=0 loop=(-0.672, 0.670, -0.011), every real m from 40 to inf
+   PROVED: H1-H6 hold.  E/y0 at x+ [1.000 +/- 7.87e-4]   sign change of h in t in [0.59 +/- 2.12e-3]   |E|/m >= 3.9957e-1
+   m^5 J1, m^5 J3 <= 1.0389e7   m^5 J2, m^5 J4 <= 5.3943e3   error <= C/m^5 with C = 5.6210e6   pieces 239
+c=0.5 beta=1 delta=0 loop=(-0.408, 0.472, -0.072), every real m from 20 to 21
+   PROVED: H1-H6 hold.  E/y0 at x+ [1.003 +/- 4.72e-4]   sign change of h in t in [0.71 +/- 4.84e-3]   |E|/m >= 4.5281e-1
+   m^5 J1, m^5 J3 <= 6.6507e5   m^5 J2, m^5 J4 <= 8.2248e3   error <= C/m^5 with C = 3.9688e5   pieces 204
+c=0.5 beta=1 delta=0 loop=(-0.408, 0.472, -0.072), every real m from 21 to 23
+   PROVED: H1-H6 hold.  E/y0 at x+ [1.003 +/- 6.67e-4]   sign change of h in t in [0.71 +/- 4.84e-3]   |E|/m >= 4.5202e-1
+   m^5 J1, m^5 J3 <= 6.6460e5   m^5 J2, m^5 J4 <= 7.8721e3   error <= C/m^5 with C = 3.8175e5   pieces 200
+c=0.5 beta=1 delta=0 loop=(-0.408, 0.472, -0.072), every real m from 23 to 26
+   PROVED: H1-H6 hold.  E/y0 at x+ [1.002 +/- 7.65e-4]   sign change of h in t in [0.71 +/- 4.84e-3]   |E|/m >= 4.5105e-1
+   m^5 J1, m^5 J3 <= 6.5814e5   m^5 J2, m^5 J4 <= 7.2134e3   error <= C/m^5 with C = 3.5977e5   pieces 198
+c=0.5 beta=1 delta=0 loop=(-0.408, 0.472, -0.072), every real m from 26 to 30
+   PROVED: H1-H6 hold.  E/y0 at x+ [1.002 +/- 7.01e-4]   sign change of h in t in [0.71 +/- 4.84e-3]   |E|/m >= 4.5000e-1
+   m^5 J1, m^5 J3 <= 6.5115e5   m^5 J2, m^5 J4 <= 6.5088e3   error <= C/m^5 with C = 3.4272e5   pieces 197
+c=0.5 beta=1 delta=0 loop=(-0.408, 0.472, -0.072), every real m from 30 to 36
+   PROVED: H1-H6 hold.  E/y0 at x+ [1.001 +/- 6.87e-4]   sign change of h in t in [0.71 +/- 4.84e-3]   |E|/m >= 4.4882e-1
+   m^5 J1, m^5 J3 <= 6.4992e5   m^5 J2, m^5 J4 <= 5.9189e3   error <= C/m^5 with C = 3.3456e5   pieces 195
+c=0.5 beta=1 delta=0 loop=(-0.408, 0.472, -0.072), every real m from 36 to 46
+   PROVED: H1-H6 hold.  E/y0 at x+ [1.001 +/- 5.23e-4]   sign change of h in t in [0.71 +/- 4.84e-3]   |E|/m >= 4.4758e-1
+   m^5 J1, m^5 J3 <= 6.4974e5   m^5 J2, m^5 J4 <= 5.4350e3   error <= C/m^5 with C = 3.3023e5   pieces 194
+c=0.5 beta=1 delta=0 loop=(-0.408, 0.472, -0.072), every real m from 46 to 70
+   PROVED: H1-H6 hold.  E/y0 at x+ [1.000 +/- 7.89e-4]   sign change of h in t in [0.71 +/- 4.84e-3]   |E|/m >= 4.4626e-1
+   m^5 J1, m^5 J3 <= 6.5232e5   m^5 J2, m^5 J4 <= 5.0731e3   error <= C/m^5 with C = 3.2947e5   pieces 192
+c=0.5 beta=1 delta=0 loop=(-0.408, 0.472, -0.072), every real m from 70 to inf
+   PROVED: H1-H6 hold.  E/y0 at x+ [1.000 +/- 3.89e-4]   sign change of h in t in [0.71 +/- 4.84e-3]   |E|/m >= 4.4511e-1
+   m^5 J1, m^5 J3 <= 6.5602e5   m^5 J2, m^5 J4 <= 4.7626e3   error <= C/m^5 with C = 3.3049e5   pieces 187
+c=1 beta=1 delta=0 loop=(-0.672, 0.670, -0.011), every real m from 40 to 42
+   PROVED: H1-H6 hold.  E/y0 at x+ [1.0004 +/- 5.48e-5]   sign change of h in t in [0.59 +/- 2.12e-3]   |E|/m >= 4.0498e-1
+   m^5 J1, m^5 J3 <= 8.6906e6   m^5 J2, m^5 J4 <= 4.4891e3   error <= C/m^5 with C = 4.6408e6   pieces 246
+c=1 beta=1 delta=0 loop=(-0.672, 0.670, -0.011), every real m from 42 to 45
+   PROVED: H1-H6 hold.  E/y0 at x+ [1.000 +/- 4.25e-4]   sign change of h in t in [0.59 +/- 2.12e-3]   |E|/m >= 4.0450e-1
+   m^5 J1, m^5 J3 <= 8.6191e6   m^5 J2, m^5 J4 <= 4.4210e3   error <= C/m^5 with C = 4.5348e6   pieces 245
+c=1 beta=1 delta=0 loop=(-0.672, 0.670, -0.011), every real m from 45 to 50
+   PROVED: H1-H6 hold.  E/y0 at x+ [1.0003 +/- 8.72e-5]   sign change of h in t in [0.59 +/- 2.12e-3]   |E|/m >= 4.0382e-1
+   m^5 J1, m^5 J3 <= 8.5709e6   m^5 J2, m^5 J4 <= 4.3617e3   error <= C/m^5 with C = 4.4417e6   pieces 243
+c=1 beta=1 delta=0 loop=(-0.672, 0.670, -0.011), every real m from 50 to 57
+   PROVED: H1-H6 hold.  E/y0 at x+ [1.000 +/- 3.24e-4]   sign change of h in t in [0.59 +/- 2.12e-3]   |E|/m >= 4.0306e-1
+   m^5 J1, m^5 J3 <= 8.4698e6   m^5 J2, m^5 J4 <= 4.2447e3   error <= C/m^5 with C = 4.3247e6   pieces 243
+c=1 beta=1 delta=0 loop=(-0.672, 0.670, -0.011), every real m from 57 to 68
+   PROVED: H1-H6 hold.  E/y0 at x+ [1.000 +/- 2.61e-4]   sign change of h in t in [0.59 +/- 2.12e-3]   |E|/m >= 4.0219e-1
+   m^5 J1, m^5 J3 <= 8.4149e6   m^5 J2, m^5 J4 <= 4.1534e3   error <= C/m^5 with C = 4.2541e6   pieces 241
+c=1 beta=1 delta=0 loop=(-0.672, 0.670, -0.011), every real m from 68 to 90
+   PROVED: H1-H6 hold.  E/y0 at x+ [1.000 +/- 2.00e-4]   sign change of h in t in [0.59 +/- 2.12e-3]   |E|/m >= 4.0118e-1
+   m^5 J1, m^5 J3 <= 8.4024e6   m^5 J2, m^5 J4 <= 4.0783e3   error <= C/m^5 with C = 4.2216e6   pieces 240
+c=1 beta=1 delta=0 loop=(-0.672, 0.670, -0.011), every real m from 90 to 140
+   PROVED: H1-H6 hold.  E/y0 at x+ [1.000 +/- 1.26e-4]   sign change of h in t in [0.59 +/- 2.12e-3]   |E|/m >= 4.0028e-1
+   m^5 J1, m^5 J3 <= 8.3409e6   m^5 J2, m^5 J4 <= 3.9935e3   error <= C/m^5 with C = 4.1769e6   pieces 238
+c=1 beta=1 delta=0 loop=(-0.672, 0.670, -0.011), every real m from 140 to inf
+   PROVED: H1-H6 hold.  E/y0 at x+ [1.0000 +/- 6.42e-5]   sign change of h in t in [0.59 +/- 2.12e-3]   |E|/m >= 3.9958e-1
+   m^5 J1, m^5 J3 <= 8.2854e6   m^5 J2, m^5 J4 <= 3.9130e3   error <= C/m^5 with C = 4.1452e6   pieces 237
+RESULT c=0.5, 1 range of m: for every real m >= 20,  |Theta - (I0+I2+I4)| <= 5.2099e+05 / m^5
+RESULT c=1, 1 range of m: for every real m >= 40,  |Theta - (I0+I2+I4)| <= 5.621e+06 / m^5
+RESULT c=0.5, 8 ranges of m: for every real m >= 20,  |Theta - (I0+I2+I4)| <= 3.9688e+05 / m^5
+RESULT c=1, 8 ranges of m: for every real m >= 40,  |Theta - (I0+I2+I4)| <= 4.6408e+06 / m^5

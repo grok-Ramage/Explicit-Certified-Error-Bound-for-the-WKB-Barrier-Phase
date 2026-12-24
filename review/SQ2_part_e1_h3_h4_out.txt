@@ -1,0 +1,28 @@
+==========================================================
+E1.4(a): Targeted H4-ONLY failure
+==========================================================
+Loop: c=0.5 beta=1 m=80 delta=0 loop=(-0.85, 0.30, 0.45)
+  ok: False (42.06s)
+  why: H4 not proved: signs of h do not change exactly once
+  wind (H1, H2): ['[2.00000 +/- 3e-10]', '[+/- 6.58e-44]', '[+/- 1.16e-44]']
+  R (H6): [1.000239598 +/- 8.98e-11]
+  Fine sample (N=800): sign_changes=3, min|E|=21.1261, h(0)=-38.5844, h(pi/2)=15.5301
+
+==========================================================
+E1.4(b): Targeted H3-ONLY failure (G passes through a zero of E in Q1)
+==========================================================
+FOUND zero of E in Q1 on c=0.5, beta=1, m=10, delta=0:
+  z* = [0.2578030333843849477937526 +/- 3.82e-26] + [0.2504805527399342255264613 +/- 3.99e-26]i
+  |E(z*)| = [+/- 7.43e-42], |Q(z*)| = [12.9975 +/- 3.19e-5], |g2(z*)| = [1.07282 +/- 2.86e-6], |r(z*)| = [1.01212 +/- 2.04e-6]
+  R* = [0.35944806484816867207 +/- 3.50e-21], t* = [0.77099287010193424748 +/- 4.55e-21] rad (44.1746 deg)
+  Loop passing through z*: p0=-1.040469537844931813274, p1=0.6, p2=0
+  x+ = 0.643734, y+ = 0.193889
+  --> certify_bound_v2 result:
+      ok: False (368.19s)
+      why: J too wide near t = 0.74933
+      R (H6): [1.019488935 +/- 3.73e-10]
+  Nearby loops (verifying H1, H2, H4, H6 hold around z*):
+
+Independent rigorous H1/H2 verification on the exact H3-only loop:
+  wind (Q, g^2, r) = ['[2.00000 +/- 3e-10]', '[+/- 1.46e-45]', '[+/- 5.50e-46]']
+  min|Q| >= 4.718861, min|g^2| >= 0.956249, min|r| >= 0.980198

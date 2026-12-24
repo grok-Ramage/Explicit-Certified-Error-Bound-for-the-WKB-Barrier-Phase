@@ -1,0 +1,28 @@
+=== 1. B3 Refusal Check ===
+[B3 (m=20, loop B)] REFUSED (517.85s): H5 not proved: J1 <= [4.60639 +/- 4.52e-6], J2 <= [0.00282029 +/- 4.89e-9]
+
+=== 2. Invalid Parameter Domain (outside Section 2: c>0, beta>0, m>0, delta>=0) ===
+[delta=-10 (B1 loop)] CERTIFIED (6.70s): S=[-0.201624369549 +/- 2.09e-13] B<=[0.000107223 +/- 1.77e-10] Theta=[-0.202 +/- 4.83e-4] R=[1.0002101 +/- 2.17e-8] pieces=795
+[m=-80 (B1 loop)] CERTIFIED (6.41s): S=[-0.00551016162418 +/- 9.44e-15] B<=[9.66693e-5 +/- 1.49e-11] Theta=[-0.006 +/- 5.87e-4] R=[1.0002124 +/- 2.85e-8] pieces=765
+[c=-0.5 (B1 loop)] REFUSED (0.02s): Q(x+) not negative
+[beta=-1 (B1 loop)] REFUSED (14.35s): H1/H2: windings ['[2.0000 +/- 3e-9]', '[4.0000 +/- 3e-9]', '[+/- 4.86e-44]']
+
+=== 3. Loop Geometry Attacks (violating H1, H2, H4, H6, Q(x+)<0) ===
+[Tiny loop (x+ < x0, Q(x+)>0)] REFUSED (0.02s): H6 fails or is undecided
+[Huge loop (encloses zeros of g^2/r)] REFUSED (8.21s): H1/H2: windings ['[+/- 4.30e-43]', '[6.0000 +/- 3e-9]', '[2.0000 +/- 3e-9]']
+[Wiggly loop (large p2, breaks H4)] REFUSED (29.84s): H1/H2: windings ['[2.0000 +/- 3e-9]', '[4.0000 +/- 3e-9]', '[+/- 6.94e-44]']
+[B5 surface, x+ in (x0, 0.327) where E/y0 < 0] REFUSED (0.02s): H6 fails or is undecided
+[B5 surface, x+ in (0.942, 1.289) where E/y0 < 0] REFUSED (0.03s): H6 fails or is undecided
+
+=== 4. Settings Tampering on B1 (precision, ORD, N0, DEPTH) ===
+[Low prec=30] REFUSED (0.04s): J too wide near t = 0.00000
+[Very low prec=15] REFUSED (0.04s): J too wide near t = 0.00000
+[Low ORD=4] CERTIFIED (10.72s): S=[-0.00551016 +/- 6.14e-9] B<=[9.67610e-5 +/- 2.64e-11] Theta=[-0.006 +/- 5.87e-4] R=[1.0002124 +/- 2.85e-8] pieces=3130
+[Low N0=4] CERTIFIED (6.56s): S=[-0.00551016162418 +/- 9.44e-15] B<=[9.66693e-5 +/- 1.49e-11] Theta=[-0.006 +/- 5.87e-4] R=[1.0002124 +/- 2.85e-8] pieces=765
+[Low DEPTH=1] REFUSED (0.08s): J too wide near t = 0.11045
+
+=== 5. Code Hygiene / Edge-Case Probes ===
+Line 118 min([a2, a1], key=float) picked a2 > a1? True  (a2=[2.000000000000000000020 +/- 1e-26], a1=[2.000000000000000000010 +/- 1e-26])
+exact('+-1') = 1
+exact('-+1') = -1
+exact('1e-2') raised ValueError: invalid literal for int() with base 10: '1e-2'

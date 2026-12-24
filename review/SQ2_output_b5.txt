@@ -1,0 +1,38 @@
+python-flint version: 0.9.0
+============================================================================
+B5: Rigorous test of Claim 5.3 for c=3, beta=3, m=5, delta=1.1638833865
+============================================================================
+1. Smallest positive zero of Q:        x0  = [0.12452857255820881499552440256322975 +/- 3.66e-36]
+   Smallest positive imag zero of g^2: i*y_* with y_* = [0.14675624754445436648625671396508176 +/- 2.55e-36]
+
+2. Rigorous WKB integrals:
+   I0 = [0.39712156450 +/- 3.23e-12]
+   I2 = [-0.4487369 +/- 3.51e-8]
+   I4 = [-2.403 +/- 3.53e-4]
+   K  = (I0+I2+I4)/2 = [-1.227 +/- 4.84e-4]
+   min(0, K) = K < 0? True
+
+3. Straight-line curve C(u) = (1 - u)*x0 + u*(i*y_*):
+   Length L = |i*y_* - x0| = [0.192470157626356 +/- 2.06e-16], angle theta_C = [130.3159433 +/- 3.08e-8] deg
+   At u = 0.5 (z = [0.06226428628 +/- 8.96e-13] + [0.07337812377 +/- 2.23e-12]j): Re xi = [-18.115 +/- 3.36e-4]
+   Downward sweep u in [[0.00188894659315 +/- 2.15e-15], 0.5] (1000 pieces):
+     max Re xi <= [-18.1146647926446459 +/- 3.44e-17],  Re xi(u_lo) = [-4.970766e+11 +/- 5.59e+4]
+   Upward sweep   u in [0.5, [0.998111053407 +/- 1.48e-13]] (1000 pieces):
+     max Re xi <= [-17.7670897017524189 +/- 1.66e-17],  Re xi(u_hi) = [-4e+4 +/- 3.07e+3]
+
+   RIGOROUS UPPER BOUND on exact covered interval C([[0.00188894659315 +/- 2.15e-15], [0.998111053407 +/- 1.48e-13]]) (2000 pieces):
+     max Re xi <= [-17.7670897017524189 +/- 1.66e-17]
+     Strictly < K = [-1.227 +/- 4.84e-4] everywhere on [[0.00188894659315 +/- 2.15e-15], [0.998111053407 +/- 1.48e-13]]? True
+
+4. Exact endpoint asymptotics & numerical agreement at u_lo, u_hi:
+   Left end (u -> 0+, z -> x0):
+     g(x0) = [1.20931289304 +/- 3.23e-12], Q'(x0) = [-44.5236975254 +/- 1.58e-12], a = -Q'(x0)/g(x0) = [36.8173512263 +/- 2.18e-11]
+     sin(9/2 * theta_C) = [-0.724433534821 +/- 1.65e-13] (< 0)
+     Leading coeff c_left = [-0.274587121400 +/- 3.66e-13] (< 0 => Re xi ~ c_left * u^(-9/2) -> -inf)
+     At u_lo = [0.001888946593 +/- 1.48e-13]: actual Re xi = [-4.970766e+11 +/- 5.59e+4], leading term = [-4.96239817144e+11 +/- 0.277], ratio = [1.0016863 +/- 5.95e-8]
+   Right end (eps = 1 - u -> 0+, z -> i*y_*):
+     Leading asymptotic: xi_4(z) ~ -1 / (24 * y0(z)^3 * g(z)^3 * (z - i*y_*)^3) ~ c_right * eps^(-3/2)
+     c_right = [-3.08468245311 +/- 9.44e-13] (< 0 => Re xi ~ c_right * eps^(-3/2) -> -inf)
+     At u_hi = [0.9981110534 +/- 6.86e-12] (eps = [0.001888946593 +/- 1.48e-13]): actual Re xi = [-4e+4 +/- 3.07e+3], leading term = [-37573.4387919 +/- 1.36e-8], ratio = [1.0 +/- 0.0190]
+
+   Elapsed wall time: 2.833s
