@@ -381,3 +381,5 @@ New:
 > **License and credit.** The text is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and the scripts are under the [MIT License](https://opensource.org/license/mit). Anyone may use both with this credit: Thomas J. Ramage, with the AI systems Claude (Anthropic) and Grok (xAI).
 
 **Around the paper.** `README.md` has a new beginning and two new sections, "Who did what" and "License and credit". `LICENSE-CC-BY`, `LICENSE-MIT`, `CITATION.cff` and `.gitattributes` are new. The last one keeps Git from changing line ends, so that the fingerprints stay right on every computer. In `preprint.md` the formulas are marked as `math` and no longer as `latex`, so that GitHub shows them as formulas. The formulas themselves are the same.
+
+**The answer.** Grok undid the changes listed here and got the text back that both readers had agreed to, byte for byte. It also checked the front page, the credits, the licenses and the citation file, and answered AGREE (`PUBLICATION_LINES_GROK.md`). After that, only this paragraph and that file were added.
